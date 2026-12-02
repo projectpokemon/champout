@@ -1383,10 +1383,10 @@
       "Index": 33,
       "LabelName": "BTR_STATE_SYN_18_02",
       "LabelHash": -1529654722,
-      "OriginalText": "Le Pokémon ne peut pas utiliser la même\ncapacité deux fois de suite.",
+      "OriginalText": "La même capacité ne peut pas être sélectionnée\ndeux fois de suite.",
       "TextInfos": [
         {
-          "Text": "Le Pokémon ne peut pas utiliser la même",
+          "Text": "La même capacité ne peut pas être sélectionnée",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1404,7 +1404,7 @@
           }
         },
         {
-          "Text": "capacité deux fois de suite.",
+          "Text": "deux fois de suite.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3533,10 +3533,10 @@
       "Index": 86,
       "LabelName": "BTR_STATE_SYN_54_02",
       "LabelHash": 1071358470,
-      "OriginalText": "Le Pokémon subit des dégâts équivalents à\n1/8 de ses PV max à la fin de chaque tour,\net il ne peut pas quitter le terrain pendant\n4 à 5 tours.",
+      "OriginalText": "Pendant 4 à 5 tours, le Pokémon subit des dégâts\néquivalents à 1/8 de ses PV max à la fin\nde chaque tour.\nDe plus, il ne peut pas quitter le terrain pendant\ncette durée, sauf s’il est de type Spectre.",
       "TextInfos": [
         {
-          "Text": "Le Pokémon subit des dégâts équivalents à",
+          "Text": "Pendant 4 à 5 tours, le Pokémon subit des dégâts",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3554,7 +3554,7 @@
           }
         },
         {
-          "Text": "1/8 de ses PV max à la fin de chaque tour,",
+          "Text": "équivalents à 1/8 de ses PV max à la fin",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3572,7 +3572,7 @@
           }
         },
         {
-          "Text": "et il ne peut pas quitter le terrain pendant",
+          "Text": "de chaque tour.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3590,7 +3590,25 @@
           }
         },
         {
-          "Text": "4 à 5 tours.",
+          "Text": "De plus, il ne peut pas quitter le terrain pendant",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "cette durée, sauf s’il est de type Spectre.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5601,10 +5619,152 @@
       "Index": 153,
       "LabelName": "BTR_STATE_SYN_121_03",
       "LabelHash": 378218492,
-      "OriginalText": "Torche",
+      "OriginalText": "Boost Feu",
       "TextInfos": [
         {
-          "Text": "Torche",
+          "Text": "Boost Feu",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 154,
+      "LabelName": "BTR_STATE_SYN_122_02",
+      "LabelHash": -1187865484,
+      "OriginalText": "Le Pokémon se trouve dans la gueule\nd’un Oyacata et il ne peut ni être touché\npar les capacités ni agir.",
+      "TextInfos": [
+        {
+          "Text": "Le Pokémon se trouve dans la gueule",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "d’un Oyacata et il ne peut ni être touché",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "par les capacités ni agir.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 155,
+      "LabelName": "BTR_STATE_SYN_122_03",
+      "LabelHash": 378218457,
+      "OriginalText": "Commandant",
+      "TextInfos": [
+        {
+          "Text": "Commandant",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 156,
+      "LabelName": "BTR_STATE_SYN_123_02",
+      "LabelHash": -1187865515,
+      "OriginalText": "Le Pokémon a un Nigirigon dans la gueule.\nIl ne peut plus quitter le terrain.",
+      "TextInfos": [
+        {
+          "Text": "Le Pokémon a un Nigirigon dans la gueule.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Il ne peut plus quitter le terrain.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 157,
+      "LabelName": "BTR_STATE_SYN_123_03",
+      "LabelHash": 378218426,
+      "OriginalText": "Commandant",
+      "TextInfos": [
+        {
+          "Text": "Commandant",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

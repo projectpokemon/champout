@@ -648,6 +648,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 15,
+      "LabelName": "TOKUSEIINFO_SYN_016",
+      "LabelHash": 2102945867,
+      "OriginalText": "Le Pokémon prend le même type que celui de la capacité\ndont il a subi des dégâts.",
+      "TextInfos": [
+        {
+          "Text": "Le Pokémon prend le même type que celui de la capacité",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "dont il a subi des dégâts.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 16,
       "LabelName": "TOKUSEIINFO_SYN_017",
       "LabelHash": 2102945868,
@@ -673,7 +713,7 @@
       "Index": 17,
       "LabelName": "TOKUSEIINFO_SYN_018",
       "LabelHash": 2102945861,
-      "OriginalText": "Les capacités de type Feu sont inefficaces sur ce Pokémon\net le font entrer dans l’état « Torche ».",
+      "OriginalText": "Les capacités de type Feu sont inefficaces sur ce Pokémon\net lui font obtenir un boost Feu.",
       "TextInfos": [
         {
           "Text": "Les capacités de type Feu sont inefficaces sur ce Pokémon",
@@ -694,7 +734,7 @@
           }
         },
         {
-          "Text": "et le font entrer dans l’état « Torche ».",
+          "Text": "et lui font obtenir un boost Feu.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -855,10 +895,28 @@
       "Index": 22,
       "LabelName": "TOKUSEIINFO_SYN_023",
       "LabelHash": -625937483,
-      "OriginalText": "Le Pokémon empêche les adversaires de quitter le terrain.",
+      "OriginalText": "Le Pokémon empêche les adversaires de quitter le terrain.\nN’affecte pas les Pokémon de type Spectre.",
       "TextInfos": [
         {
           "Text": "Le Pokémon empêche les adversaires de quitter le terrain.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "N’affecte pas les Pokémon de type Spectre.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1531,6 +1589,28 @@
       "TextInfos": [
         {
           "Text": "Le Pokémon est immunisé contre le gel.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 40,
+      "LabelName": "TOKUSEIINFO_SYN_041",
+      "LabelHash": -1432506539,
+      "OriginalText": "Le Pokémon est immunisé contre la brûlure.",
+      "TextInfos": [
+        {
+          "Text": "Le Pokémon est immunisé contre la brûlure.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3249,7 +3329,7 @@
       "Index": 83,
       "LabelName": "TOKUSEIINFO_SYN_084",
       "LabelHash": 893092284,
-      "OriginalText": "La Vitesse du Pokémon est multipliée par 2 si l’objet\nqu’il tient disparaît.",
+      "OriginalText": "La Vitesse du Pokémon est multipliée par 2 si l’objet\nqu’il tient disparaît.\nQuand le Pokémon revient dans son équipe,\nsa Vitesse revient à la normale.",
       "TextInfos": [
         {
           "Text": "La Vitesse du Pokémon est multipliée par 2 si l’objet",
@@ -3271,6 +3351,42 @@
         },
         {
           "Text": "qu’il tient disparaît.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Quand le Pokémon revient dans son équipe,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "sa Vitesse revient à la normale.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3445,6 +3561,118 @@
         },
         {
           "Text": "il perd 1/8 de ses PV max à la fin de chaque tour.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 87,
+      "LabelName": "TOKUSEIINFO_SYN_088",
+      "LabelHash": 893092280,
+      "OriginalText": "Le Pokémon compare la valeur de la Défense\ndes adversaires avec celle de leur Défense Spéciale.\nSi la valeur de leur Défense est plus élevée,\nl’Attaque Spéciale du Pokémon augmente de 1 cran.\nSi la valeur de leur Défense Spéciale est plus élevée,\nl’Attaque du Pokémon augmente de 1 cran.",
+      "TextInfos": [
+        {
+          "Text": "Le Pokémon compare la valeur de la Défense",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "des adversaires avec celle de leur Défense Spéciale.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Si la valeur de leur Défense est plus élevée,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "l’Attaque Spéciale du Pokémon augmente de 1 cran.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Si la valeur de leur Défense Spéciale est plus élevée,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "l’Attaque du Pokémon augmente de 1 cran.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4354,6 +4582,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 111,
+      "LabelName": "TOKUSEIINFO_SYN_112",
+      "LabelHash": 2102945968,
+      "OriginalText": "Quand le Pokémon arrive sur le terrain, son Attaque\net sa Vitesse sont réduites de moitié pendant 5 tours.",
+      "TextInfos": [
+        {
+          "Text": "Quand le Pokémon arrive sur le terrain, son Attaque",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "et sa Vitesse sont réduites de moitié pendant 5 tours.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 112,
       "LabelName": "TOKUSEIINFO_SYN_113",
       "LabelHash": 2102945967,
@@ -4397,6 +4665,64 @@
         },
         {
           "Text": "immunisé contre l’intimidation.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 113,
+      "LabelName": "TOKUSEIINFO_SYN_114",
+      "LabelHash": 2102945962,
+      "OriginalText": "Le Pokémon attire les capacités de type Eau.\nElles sont inefficaces sur lui et augmentent\nson Attaque Spéciale de 1 cran.",
+      "TextInfos": [
+        {
+          "Text": "Le Pokémon attire les capacités de type Eau.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Elles sont inefficaces sur lui et augmentent",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "son Attaque Spéciale de 1 cran.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4575,7 +4901,7 @@
       "Index": 119,
       "LabelName": "TOKUSEIINFO_SYN_120",
       "LabelHash": -625937389,
-      "OriginalText": "La puissance des capacités infligeant aussi des dégâts\nau Pokémon est multipliée par 1,2.",
+      "OriginalText": "La puissance des capacités infligeant aussi des dégâts\nau Pokémon et de celles lui infligeant des dégâts quand\nelles ratent leur cible est multipliée par 1,2.",
       "TextInfos": [
         {
           "Text": "La puissance des capacités infligeant aussi des dégâts",
@@ -4596,7 +4922,25 @@
           }
         },
         {
-          "Text": "au Pokémon est multipliée par 1,2.",
+          "Text": "au Pokémon et de celles lui infligeant des dégâts quand",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "elles ratent leur cible est multipliée par 1,2.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5077,6 +5421,64 @@
         },
         {
           "Text": "les dégâts qu’il subit sont réduits de moitié.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 136,
+      "LabelName": "TOKUSEIINFO_SYN_137",
+      "LabelHash": 940146549,
+      "OriginalText": "Quand le Pokémon est empoisonné ou gravement\nempoisonné, la puissance de ses capacités physiques\nest multipliée par 2.",
+      "TextInfos": [
+        {
+          "Text": "Quand le Pokémon est empoisonné ou gravement",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "empoisonné, la puissance de ses capacités physiques",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "est multipliée par 2.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7086,6 +7488,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 194,
+      "LabelName": "TOKUSEIINFO_SYN_195",
+      "LabelHash": -1835790975,
+      "OriginalText": "Quand le Pokémon subit des dégâts d’une capacité\nde type Eau, sa Défense augmente de 2 crans.",
+      "TextInfos": [
+        {
+          "Text": "Quand le Pokémon subit des dégâts d’une capacité",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "de type Eau, sa Défense augmente de 2 crans.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 195,
       "LabelName": "TOKUSEIINFO_SYN_196",
       "LabelHash": -1835790972,
@@ -7518,6 +7960,82 @@
       "StyleCode": 69
     },
     {
+      "Index": 209,
+      "LabelName": "TOKUSEIINFO_SYN_210",
+      "LabelHash": 2102945935,
+      "OriginalText": "Quand le Pokémon met un adversaire K.O. avec\nune attaque, son Attaque, son Attaque Spéciale\net sa Vitesse augmentent de 1 cran.\nCe talent ne s’active qu’une seule fois par combat.",
+      "TextInfos": [
+        {
+          "Text": "Quand le Pokémon met un adversaire K.O. avec",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "une attaque, son Attaque, son Attaque Spéciale",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "et sa Vitesse augmentent de 1 cran.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Ce talent ne s’active qu’une seule fois par combat.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 211,
       "LabelName": "TOKUSEIINFO_SYN_212",
       "LabelHash": 2102945933,
@@ -7757,10 +8275,28 @@
       "Index": 221,
       "LabelName": "TOKUSEIINFO_SYN_222",
       "LabelHash": -625937422,
-      "OriginalText": "Le Pokémon obtient le talent d’un allié mis K.O.",
+      "OriginalText": "Quand un allié sur le terrain est mis K.O., le Pokémon obtient\nle même talent que lui.",
       "TextInfos": [
         {
-          "Text": "Le Pokémon obtient le talent d’un allié mis K.O.",
+          "Text": "Quand un allié sur le terrain est mis K.O., le Pokémon obtient",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "le même talent que lui.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7997,7 +8533,7 @@
       "Index": 241,
       "LabelName": "TOKUSEIINFO_SYN_242",
       "LabelHash": -1432506476,
-      "OriginalText": "Le Pokémon ignore les effets des capacités ou des talents\nqui attirent les capacités.",
+      "OriginalText": "Le Pokémon ignore les effets des capacités ou des talents\nqui attirent les capacités.\nIl peut utiliser ses capacités en ignorant les clones de sa cible.",
       "TextInfos": [
         {
           "Text": "Le Pokémon ignore les effets des capacités ou des talents",
@@ -8019,6 +8555,24 @@
         },
         {
           "Text": "qui attirent les capacités.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Il peut utiliser ses capacités en ignorant les clones de sa cible.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -8546,6 +9100,86 @@
       "StyleCode": 69
     },
     {
+      "Index": 261,
+      "LabelName": "TOKUSEIINFO_SYN_262",
+      "LabelHash": 1699661406,
+      "OriginalText": "Multiplie par 1,3 la puissance des capacités de type Électrik\ndu Pokémon.",
+      "TextInfos": [
+        {
+          "Text": "Multiplie par 1,3 la puissance des capacités de type Électrik",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "du Pokémon.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 262,
+      "LabelName": "TOKUSEIINFO_SYN_263",
+      "LabelHash": 1699661407,
+      "OriginalText": "Multiplie par 1,5 la puissance des capacités de type Dragon\ndu Pokémon.",
+      "TextInfos": [
+        {
+          "Text": "Multiplie par 1,5 la puissance des capacités de type Dragon",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "du Pokémon.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 268,
       "LabelName": "TOKUSEIINFO_SYN_269",
       "LabelHash": 1699661401,
@@ -8803,6 +9437,82 @@
         },
         {
           "Text": "il prend sa Forme Super.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 278,
+      "LabelName": "TOKUSEIINFO_SYN_279",
+      "LabelHash": -1029221954,
+      "OriginalText": "Quand le Pokémon arrive sur le terrain et qu’un Oyacata allié\ns’y trouve, il entre dans sa gueule. L’Attaque, la Défense,\nl’Attaque Spéciale, la Défense Spéciale et la Vitesse de\nl’Oyacata augmentent de 2 crans.",
+      "TextInfos": [
+        {
+          "Text": "Quand le Pokémon arrive sur le terrain et qu’un Oyacata allié",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "s’y trouve, il entre dans sa gueule. L’Attaque, la Défense,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "l’Attaque Spéciale, la Défense Spéciale et la Vitesse de",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "l’Oyacata augmentent de 2 crans.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -9079,6 +9789,46 @@
         },
         {
           "Text": "Elle peut augmenter de 50 % au maximum.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 293,
+      "LabelName": "TOKUSEIINFO_SYN_294",
+      "LabelHash": -1835791005,
+      "OriginalText": "Quand le Pokémon arrive sur le terrain, il copie les changements\nde stats de son allié.",
+      "TextInfos": [
+        {
+          "Text": "Quand le Pokémon arrive sur le terrain, il copie les changements",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "de stats de son allié.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -9667,6 +10417,46 @@
         },
         {
           "Text": "sont réduits de moitié.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 319,
+      "LabelName": "TOKUSEIINFO_SYN_320",
+      "LabelHash": -625937323,
+      "OriginalText": "Quand le Pokémon arrive sur le terrain, son Attaque Spéciale\naugmente de 1 cran.",
+      "TextInfos": [
+        {
+          "Text": "Quand le Pokémon arrive sur le terrain, son Attaque Spéciale",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "augmente de 1 cran.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
