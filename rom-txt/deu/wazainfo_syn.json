@@ -2468,64 +2468,6 @@
       "StyleCode": 68
     },
     {
-      "Index": 65,
-      "LabelName": "WAZAINFO_SYN_147",
-      "LabelHash": -822075899,
-      "OriginalText": "Das Ziel wird in Schlaf versetzt.\nDiese Attacke hat keine Wirkung auf Pokémon vom\nTyp Pflanze.",
-      "TextInfos": [
-        {
-          "Text": "Das Ziel wird in Schlaf versetzt.",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        },
-        {
-          "Text": "{0}",
-          "Type": 4,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        },
-        {
-          "Text": "Diese Attacke hat keine Wirkung auf Pokémon vom",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        },
-        {
-          "Text": "{0}",
-          "Type": 4,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        },
-        {
-          "Text": "Typ Pflanze.",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        }
-      ],
-      "GenderCode": 1,
-      "CountabilityCode": 1,
-      "ArticleCode": 0,
-      "InitialSoundCode": 0,
-      "StyleCode": 68
-    },
-    {
       "Index": 66,
       "LabelName": "WAZAINFO_SYN_151",
       "LabelHash": -1628644952,
@@ -2671,10 +2613,50 @@
       "Index": 71,
       "LabelName": "WAZAINFO_SYN_157",
       "LabelHash": -822075898,
-      "OriginalText": "Ziele schrecken mit 30%iger Wahrscheinlichkeit zurück.",
+      "OriginalText": "Ziele schrecken mit 20%iger Wahrscheinlichkeit zurück.",
       "TextInfos": [
         {
-          "Text": "Ziele schrecken mit 30%iger Wahrscheinlichkeit zurück.",
+          "Text": "Ziele schrecken mit 20%iger Wahrscheinlichkeit zurück.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 72,
+      "LabelName": "WAZAINFO_SYN_160",
+      "LabelHash": 1100238400,
+      "OriginalText": "Der Typ des Anwenders wird durch den Typ der Attacke ersetzt,\ndie sich an erster Stelle in seiner Attackenauswahl befindet.",
+      "TextInfos": [
+        {
+          "Text": "Der Typ des Anwenders wird durch den Typ der Attacke ersetzt,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "die sich an erster Stelle in seiner Attackenauswahl befindet.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3107,6 +3089,64 @@
         },
         {
           "Text": "Die Stärke kann zwischen 20 und 200 liegen.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 82,
+      "LabelName": "WAZAINFO_SYN_176",
+      "LabelHash": 1906807455,
+      "OriginalText": "Der Typ des Anwenders wird durch einen Typ ersetzt,\ngegen den die vom Ziel zuletzt eingesetzte Attacke\nnicht sehr effektiv oder wirkungslos ist.",
+      "TextInfos": [
+        {
+          "Text": "Der Typ des Anwenders wird durch einen Typ ersetzt,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "gegen den die vom Ziel zuletzt eingesetzte Attacke",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "nicht sehr effektiv oder wirkungslos ist.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6711,6 +6751,86 @@
         },
         {
           "Text": "Abgetaucht versetzt und greift in der nächsten Runde an.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 168,
+      "LabelName": "WAZAINFO_SYN_295",
+      "LabelHash": 481886013,
+      "OriginalText": "Die Spezial-Verteidigung des Ziels wird mit 50%iger\nWahrscheinlichkeit um 1 Stufe gesenkt.",
+      "TextInfos": [
+        {
+          "Text": "Die Spezial-Verteidigung des Ziels wird mit 50%iger",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Wahrscheinlichkeit um 1 Stufe gesenkt.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 169,
+      "LabelName": "WAZAINFO_SYN_296",
+      "LabelHash": -1084197928,
+      "OriginalText": "Der Spezial-Angriff des Ziels wird mit 50%iger\nWahrscheinlichkeit um 1 Stufe gesenkt.",
+      "TextInfos": [
+        {
+          "Text": "Der Spezial-Angriff des Ziels wird mit 50%iger",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Wahrscheinlichkeit um 1 Stufe gesenkt.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -10549,6 +10669,86 @@
       "TextInfos": [
         {
           "Text": "Der Anwender greift 2-mal in Serie an.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 289,
+      "LabelName": "WAZAINFO_SYN_462",
+      "LabelHash": -801872925,
+      "OriginalText": "Je höher die verbleibenden KP des Ziels, desto höher die\nStärke dieser Attacke.\nDie Stärke kann zwischen 1 und 120 liegen.",
+      "TextInfos": [
+        {
+          "Text": "Je höher die verbleibenden KP des Ziels, desto höher die",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Stärke dieser Attacke.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Die Stärke kann zwischen 1 und 120 liegen.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 290,
+      "LabelName": "WAZAINFO_SYN_463",
+      "LabelHash": 1927010430,
+      "OriginalText": "Das Ziel wird in den Zustand Umschlingung versetzt.",
+      "TextInfos": [
+        {
+          "Text": "Das Ziel wird in den Zustand Umschlingung versetzt.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -17428,6 +17628,86 @@
       "StyleCode": 68
     },
     {
+      "Index": 579,
+      "LabelName": "WAZAINFO_SYN_819",
+      "LabelHash": 1039629479,
+      "OriginalText": "Das Ziel wird in den Zustand Umschlingung versetzt.",
+      "TextInfos": [
+        {
+          "Text": "Das Ziel wird in den Zustand Umschlingung versetzt.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 580,
+      "LabelName": "WAZAINFO_SYN_820",
+      "LabelHash": -1333023519,
+      "OriginalText": "Je geringer die verbleibenden KP des Anwenders,\ndesto niedriger die Stärke dieser Attacke.\nDie Stärke kann zwischen 1 und 150 liegen.",
+      "TextInfos": [
+        {
+          "Text": "Je geringer die verbleibenden KP des Anwenders,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "desto niedriger die Stärke dieser Attacke.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Die Stärke kann zwischen 1 und 150 liegen.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 586,
       "LabelName": "WAZAINFO_SYN_826",
       "LabelHash": -526454465,
@@ -18076,6 +18356,82 @@
       "StyleCode": 68
     },
     {
+      "Index": 617,
+      "LabelName": "WAZAINFO_SYN_856",
+      "LabelHash": -526454466,
+      "OriginalText": "Der Angriff, die Verteidigung oder die Initiative des Anwenders\nwird um 1 Stufe erhöht.\nWelcher der Statuswerte erhöht wird, hängt von der Form des\nNigiragi ab, das der Anwender im Maul trägt.",
+      "TextInfos": [
+        {
+          "Text": "Der Angriff, die Verteidigung oder die Initiative des Anwenders",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "wird um 1 Stufe erhöht.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Welcher der Statuswerte erhöht wird, hängt von der Form des",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Nigiragi ab, das der Anwender im Maul trägt.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 618,
       "LabelName": "WAZAINFO_SYN_858",
       "LabelHash": -1689253880,
@@ -18323,6 +18679,46 @@
         },
         {
           "Text": "Klebenetz und Tarnsteine befreit. Das Ziel wird vergiftet.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 627,
+      "LabelName": "WAZAINFO_SYN_867",
+      "LabelHash": -2092538410,
+      "OriginalText": "Die Fähigkeit des Anwenders und seines Mitstreiters wird\nmit der des Ziels ersetzt.",
+      "TextInfos": [
+        {
+          "Text": "Die Fähigkeit des Anwenders und seines Mitstreiters wird",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "mit der des Ziels ersetzt.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -19797,7 +20193,7 @@
       "Index": 673,
       "LabelName": "WAZAINFO_SYN_918",
       "LabelHash": -385291961,
-      "OriginalText": "Das Ziel schreckt zurück.\nSetzt das Ziel keinen Prioritätsangriff ein, schlägt die\nAttacke fehl.",
+      "OriginalText": "Das Ziel schreckt zurück.\nDiese Attacke gelingt nur, wenn das Ziel in der Runde des\nEinsatzes einen Prioritätsangriff ausgewählt, diesen aber noch\nnicht ausgeführt hat.",
       "TextInfos": [
         {
           "Text": "Das Ziel schreckt zurück.",
@@ -19818,7 +20214,7 @@
           }
         },
         {
-          "Text": "Setzt das Ziel keinen Prioritätsangriff ein, schlägt die",
+          "Text": "Diese Attacke gelingt nur, wenn das Ziel in der Runde des",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -19836,7 +20232,25 @@
           }
         },
         {
-          "Text": "Attacke fehl.",
+          "Text": "Einsatzes einen Prioritätsangriff ausgewählt, diesen aber noch",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "nicht ausgeführt hat.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

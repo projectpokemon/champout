@@ -1401,7 +1401,7 @@
       "Index": 33,
       "LabelName": "BTR_STATE_SYN_18_02",
       "LabelHash": -1529654722,
-      "OriginalText": "Das Pokémon kann dieselbe Attacke nicht\n2-mal in Folge einsetzen.",
+      "OriginalText": "Das Pokémon kann dieselbe Attacke nicht\n2-mal in Folge auswählen.",
       "TextInfos": [
         {
           "Text": "Das Pokémon kann dieselbe Attacke nicht",
@@ -1422,7 +1422,7 @@
           }
         },
         {
-          "Text": "2-mal in Folge einsetzen.",
+          "Text": "2-mal in Folge auswählen.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3587,7 +3587,7 @@
       "Index": 86,
       "LabelName": "BTR_STATE_SYN_54_02",
       "LabelHash": 1071358470,
-      "OriginalText": "Das Pokémon erleidet 4 bis 5 Runden lang am\nEnde jeder Runde Schaden in Höhe von 1/8\nseiner maximalen KP und kann nicht\nausgewechselt werden.",
+      "OriginalText": "Das Pokémon erleidet 4 bis 5 Runden lang am\nEnde jeder Runde Schaden in Höhe von 1/8\nseiner maximalen KP.\nAußerdem kann es nicht ausgewechselt werden,\naußer es ist vom Typ Geist.",
       "TextInfos": [
         {
           "Text": "Das Pokémon erleidet 4 bis 5 Runden lang am",
@@ -3626,7 +3626,7 @@
           }
         },
         {
-          "Text": "seiner maximalen KP und kann nicht",
+          "Text": "seiner maximalen KP.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3644,7 +3644,25 @@
           }
         },
         {
-          "Text": "ausgewechselt werden.",
+          "Text": "Außerdem kann es nicht ausgewechselt werden,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "außer es ist vom Typ Geist.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5583,10 +5601,152 @@
       "Index": 153,
       "LabelName": "BTR_STATE_SYN_121_03",
       "LabelHash": 378218492,
-      "OriginalText": "Feuerfänger",
+      "OriginalText": "Feuer-Boost",
       "TextInfos": [
         {
-          "Text": "Feuerfänger",
+          "Text": "Feuer-Boost",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 154,
+      "LabelName": "BTR_STATE_SYN_122_02",
+      "LabelHash": -1187865484,
+      "OriginalText": "Das Pokémon befindet sich im Maul eines\nHeerashai und kann nicht von Attacken\ngetroffen werden oder selbst handeln.",
+      "TextInfos": [
+        {
+          "Text": "Das Pokémon befindet sich im Maul eines",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Heerashai und kann nicht von Attacken",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "getroffen werden oder selbst handeln.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 155,
+      "LabelName": "BTR_STATE_SYN_122_03",
+      "LabelHash": 378218457,
+      "OriginalText": "Kommandant",
+      "TextInfos": [
+        {
+          "Text": "Kommandant",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 156,
+      "LabelName": "BTR_STATE_SYN_123_02",
+      "LabelHash": -1187865515,
+      "OriginalText": "Das Pokémon hat ein Nigiragi im Maul und kann\nnicht ausgewechselt werden.",
+      "TextInfos": [
+        {
+          "Text": "Das Pokémon hat ein Nigiragi im Maul und kann",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "nicht ausgewechselt werden.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 157,
+      "LabelName": "BTR_STATE_SYN_123_03",
+      "LabelHash": 378218426,
+      "OriginalText": "Kommandant",
+      "TextInfos": [
+        {
+          "Text": "Kommandant",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

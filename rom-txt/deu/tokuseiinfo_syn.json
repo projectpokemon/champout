@@ -684,6 +684,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 15,
+      "LabelName": "TOKUSEIINFO_SYN_016",
+      "LabelHash": 2102945867,
+      "OriginalText": "Erleidet das Pokémon Schaden durch eine Attacke,\nnimmt es deren Typ an.",
+      "TextInfos": [
+        {
+          "Text": "Erleidet das Pokémon Schaden durch eine Attacke,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "nimmt es deren Typ an.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 16,
       "LabelName": "TOKUSEIINFO_SYN_017",
       "LabelHash": 2102945868,
@@ -709,7 +749,7 @@
       "Index": 17,
       "LabelName": "TOKUSEIINFO_SYN_018",
       "LabelHash": 2102945861,
-      "OriginalText": "Feuer-Attacken haben keine Wirkung auf das Pokémon.\nStattdessen versetzen sie es in den Zustand Feuerfänger.",
+      "OriginalText": "Feuer-Attacken haben keine Wirkung auf das Pokémon.\nStattdessen versetzen sie es in den Zustand Feuer-Boost.",
       "TextInfos": [
         {
           "Text": "Feuer-Attacken haben keine Wirkung auf das Pokémon.",
@@ -730,7 +770,7 @@
           }
         },
         {
-          "Text": "Stattdessen versetzen sie es in den Zustand Feuerfänger.",
+          "Text": "Stattdessen versetzen sie es in den Zustand Feuer-Boost.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -909,10 +949,46 @@
       "Index": 22,
       "LabelName": "TOKUSEIINFO_SYN_023",
       "LabelHash": -625937483,
-      "OriginalText": "Das Pokémon hindert Gegner am Auswechseln.",
+      "OriginalText": "Das Pokémon hindert Gegner am Auswechseln.\nDiese Fähigkeit hat keine Wirkung auf Pokémon\nvom Typ Geist.",
       "TextInfos": [
         {
           "Text": "Das Pokémon hindert Gegner am Auswechseln.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Diese Fähigkeit hat keine Wirkung auf Pokémon",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "vom Typ Geist.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1603,6 +1679,28 @@
       "TextInfos": [
         {
           "Text": "Das Pokémon kann nicht eingefroren werden.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 40,
+      "LabelName": "TOKUSEIINFO_SYN_041",
+      "LabelHash": -1432506539,
+      "OriginalText": "Das Pokémon kann keine Verbrennungen erleiden.",
+      "TextInfos": [
+        {
+          "Text": "Das Pokémon kann keine Verbrennungen erleiden.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3429,7 +3527,7 @@
       "Index": 83,
       "LabelName": "TOKUSEIINFO_SYN_084",
       "LabelHash": 893092284,
-      "OriginalText": "Wird das von ihm getragene Item verwendet oder geht\nverloren, wird die Initiative des Pokémon verdoppelt.",
+      "OriginalText": "Wird das von ihm getragene Item verwendet oder geht\nverloren, wird die Initiative des Pokémon verdoppelt.\nWird das Pokémon ausgewechselt, wird die verdoppelte\nInitiative zurückgesetzt.",
       "TextInfos": [
         {
           "Text": "Wird das von ihm getragene Item verwendet oder geht",
@@ -3451,6 +3549,42 @@
         },
         {
           "Text": "verloren, wird die Initiative des Pokémon verdoppelt.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Wird das Pokémon ausgewechselt, wird die verdoppelte",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Initiative zurückgesetzt.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3643,6 +3777,100 @@
         },
         {
           "Text": "es am Ende jeder Runde 1/8 seiner maximalen KP.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 87,
+      "LabelName": "TOKUSEIINFO_SYN_088",
+      "LabelHash": 893092280,
+      "OriginalText": "Das Pokémon vergleicht die Verteidigung und die\nSpezial-Verteidigung von Gegnern miteinander.\nIst die Verteidigung höher, wird der eigene Spezial-Angriff\num 1 Stufe erhöht. Ist die Spezial-Verteidigung höher,\nwird der eigene Angriff um 1 Stufe erhöht.",
+      "TextInfos": [
+        {
+          "Text": "Das Pokémon vergleicht die Verteidigung und die",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Spezial-Verteidigung von Gegnern miteinander.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Ist die Verteidigung höher, wird der eigene Spezial-Angriff",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "um 1 Stufe erhöht. Ist die Spezial-Verteidigung höher,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "wird der eigene Angriff um 1 Stufe erhöht.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4642,6 +4870,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 111,
+      "LabelName": "TOKUSEIINFO_SYN_112",
+      "LabelHash": 2102945968,
+      "OriginalText": "Bei Kampfantritt werden der Angriff und die Initiative des\nPokémon 5 Runden lang halbiert.",
+      "TextInfos": [
+        {
+          "Text": "Bei Kampfantritt werden der Angriff und die Initiative des",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Pokémon 5 Runden lang halbiert.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 112,
       "LabelName": "TOKUSEIINFO_SYN_113",
       "LabelHash": 2102945967,
@@ -4685,6 +4953,64 @@
         },
         {
           "Text": "ihm nicht.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 113,
+      "LabelName": "TOKUSEIINFO_SYN_114",
+      "LabelHash": 2102945962,
+      "OriginalText": "Das Pokémon zieht Wasser-Attacken an, die aber keine\nWirkung auf es haben. Stattdessen erhöhen sie seinen\nSpezial-Angriff um 1 Stufe.",
+      "TextInfos": [
+        {
+          "Text": "Das Pokémon zieht Wasser-Attacken an, die aber keine",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Wirkung auf es haben. Stattdessen erhöhen sie seinen",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Spezial-Angriff um 1 Stufe.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4863,7 +5189,7 @@
       "Index": 119,
       "LabelName": "TOKUSEIINFO_SYN_120",
       "LabelHash": -625937389,
-      "OriginalText": "Die Stärke von Attacken des Pokémon, durch die es selbst\nSchaden erleidet, wird um 20 % erhöht.",
+      "OriginalText": "Die Stärke von Attacken des Pokémon, durch die es selbst\ndurch Rückstoß oder bei Fehlschlag Schaden erleidet,\nwird um 20 % erhöht.",
       "TextInfos": [
         {
           "Text": "Die Stärke von Attacken des Pokémon, durch die es selbst",
@@ -4884,7 +5210,25 @@
           }
         },
         {
-          "Text": "Schaden erleidet, wird um 20 % erhöht.",
+          "Text": "durch Rückstoß oder bei Fehlschlag Schaden erleidet,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "wird um 20 % erhöht.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5347,6 +5691,46 @@
       "TextInfos": [
         {
           "Text": "Bei vollen KP wird der erlittene Schaden des Pokémon halbiert.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 136,
+      "LabelName": "TOKUSEIINFO_SYN_137",
+      "LabelHash": 940146549,
+      "OriginalText": "Ist das Pokémon vergiftet oder schwer vergiftet,\nwird die Stärke seiner physischen Attacken verdoppelt.",
+      "TextInfos": [
+        {
+          "Text": "Ist das Pokémon vergiftet oder schwer vergiftet,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "wird die Stärke seiner physischen Attacken verdoppelt.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7356,6 +7740,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 194,
+      "LabelName": "TOKUSEIINFO_SYN_195",
+      "LabelHash": -1835790975,
+      "OriginalText": "Erleidet das Pokémon Schaden durch eine Wasser-Attacke,\nwird seine Verteidigung um 2 Stufen erhöht.",
+      "TextInfos": [
+        {
+          "Text": "Erleidet das Pokémon Schaden durch eine Wasser-Attacke,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "wird seine Verteidigung um 2 Stufen erhöht.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 195,
       "LabelName": "TOKUSEIINFO_SYN_196",
       "LabelHash": -1835790972,
@@ -7734,6 +8158,82 @@
       "StyleCode": 69
     },
     {
+      "Index": 209,
+      "LabelName": "TOKUSEIINFO_SYN_210",
+      "LabelHash": 2102945935,
+      "OriginalText": "Der Angriff, der Spezial-Angriff und die Initiative des Pokémon\nwerden um 1 Stufe erhöht, wenn es ein anderes Pokémon mit\neinem Angriff besiegt.\nDieser Effekt wird pro Kampf nur ein Mal ausgelöst.",
+      "TextInfos": [
+        {
+          "Text": "Der Angriff, der Spezial-Angriff und die Initiative des Pokémon",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "werden um 1 Stufe erhöht, wenn es ein anderes Pokémon mit",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "einem Angriff besiegt.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Dieser Effekt wird pro Kampf nur ein Mal ausgelöst.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 211,
       "LabelName": "TOKUSEIINFO_SYN_212",
       "LabelHash": 2102945933,
@@ -7973,10 +8473,10 @@
       "Index": 221,
       "LabelName": "TOKUSEIINFO_SYN_222",
       "LabelHash": -625937422,
-      "OriginalText": "Das Pokémon erhält die Fähigkeit eines Mitstreiters,\nwenn dieser besiegt wird.",
+      "OriginalText": "Das Pokémon nimmt die Fähigkeit eines Mitstreiters an,\nwenn dieser auf dem Kampffeld besiegt wird.",
       "TextInfos": [
         {
-          "Text": "Das Pokémon erhält die Fähigkeit eines Mitstreiters,",
+          "Text": "Das Pokémon nimmt die Fähigkeit eines Mitstreiters an,",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7994,7 +8494,7 @@
           }
         },
         {
-          "Text": "wenn dieser besiegt wird.",
+          "Text": "wenn dieser auf dem Kampffeld besiegt wird.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -8213,7 +8713,7 @@
       "Index": 241,
       "LabelName": "TOKUSEIINFO_SYN_242",
       "LabelHash": -1432506476,
-      "OriginalText": "Das Pokémon ignoriert die Effekte von Fähigkeiten und\nAttacken, die Attacken umleiten.",
+      "OriginalText": "Das Pokémon ignoriert die Effekte von Fähigkeiten und\nAttacken, die Attacken umleiten.\nAußerdem ignoriert es beim Einsatz von Attacken die Effekte\nvon Delegator von Zielen.",
       "TextInfos": [
         {
           "Text": "Das Pokémon ignoriert die Effekte von Fähigkeiten und",
@@ -8235,6 +8735,42 @@
         },
         {
           "Text": "Attacken, die Attacken umleiten.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Außerdem ignoriert es beim Einsatz von Attacken die Effekte",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "von Delegator von Zielen.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -8762,6 +9298,86 @@
       "StyleCode": 69
     },
     {
+      "Index": 261,
+      "LabelName": "TOKUSEIINFO_SYN_262",
+      "LabelHash": 1699661406,
+      "OriginalText": "Die Stärke von Elektro-Attacken des Pokémon wird\num 30 % erhöht.",
+      "TextInfos": [
+        {
+          "Text": "Die Stärke von Elektro-Attacken des Pokémon wird",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "um 30 % erhöht.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 262,
+      "LabelName": "TOKUSEIINFO_SYN_263",
+      "LabelHash": 1699661407,
+      "OriginalText": "Die Stärke von Drachen-Attacken des Pokémon wird\num 50 % erhöht.",
+      "TextInfos": [
+        {
+          "Text": "Die Stärke von Drachen-Attacken des Pokémon wird",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "um 50 % erhöht.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 268,
       "LabelName": "TOKUSEIINFO_SYN_269",
       "LabelHash": 1699661401,
@@ -9034,6 +9650,82 @@
       "StyleCode": 69
     },
     {
+      "Index": 278,
+      "LabelName": "TOKUSEIINFO_SYN_279",
+      "LabelHash": -1029221954,
+      "OriginalText": "Befindet sich ein Heerashai auf der Mitstreiterseite, springt das\nPokémon bei Kampfantritt in dessen Maul.\nAngriff, Verteidigung, Spezial-Angriff, Spezial-Verteidigung und\nInitiative von Heerashai werden um 2 Stufen erhöht.",
+      "TextInfos": [
+        {
+          "Text": "Befindet sich ein Heerashai auf der Mitstreiterseite, springt das",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Pokémon bei Kampfantritt in dessen Maul.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Angriff, Verteidigung, Spezial-Angriff, Spezial-Verteidigung und",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Initiative von Heerashai werden um 2 Stufen erhöht.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 279,
       "LabelName": "TOKUSEIINFO_SYN_280",
       "LabelHash": 893092354,
@@ -9277,6 +9969,46 @@
         },
         {
           "Text": "bis zu einem Maximalwert von 50 %.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 293,
+      "LabelName": "TOKUSEIINFO_SYN_294",
+      "LabelHash": -1835791005,
+      "OriginalText": "Das Pokémon kopiert bei Kampfantritt die\nStatuswertänderungen eines Mitstreiters.",
+      "TextInfos": [
+        {
+          "Text": "Das Pokémon kopiert bei Kampfantritt die",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Statuswertänderungen eines Mitstreiters.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -9865,6 +10597,46 @@
         },
         {
           "Text": "erleidet, wird halbiert.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 319,
+      "LabelName": "TOKUSEIINFO_SYN_320",
+      "LabelHash": -625937323,
+      "OriginalText": "Bei Kampfantritt wird der Spezial-Angriff des Pokémon\num 1 Stufe erhöht.",
+      "TextInfos": [
+        {
+          "Text": "Bei Kampfantritt wird der Spezial-Angriff des Pokémon",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "um 1 Stufe erhöht.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

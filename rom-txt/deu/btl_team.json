@@ -297,10 +297,28 @@
       "Index": 9,
       "LabelName": "btl_team_ui_syn_error_10",
       "LabelHash": 2116515705,
-      "OriginalText": "Dein Team enthält zu viele teilnahmebeschränkte Pokémon.",
+      "OriginalText": "Dein Team enthält zu viele Pokémon, deren Anzahl pro Team\nbeschränkt ist.",
       "TextInfos": [
         {
-          "Text": "Dein Team enthält zu viele teilnahmebeschränkte Pokémon.",
+          "Text": "Dein Team enthält zu viele Pokémon, deren Anzahl pro Team",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "beschränkt ist.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
