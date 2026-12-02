@@ -2108,46 +2108,6 @@
       "StyleCode": 68
     },
     {
-      "Index": 65,
-      "LabelName": "WAZAINFO_SYN_147",
-      "LabelHash": -822075899,
-      "OriginalText": "상대를 잠듦 상태로 만든다.\n풀타입 포켓몬에게는 효과가 없다.",
-      "TextInfos": [
-        {
-          "Text": "상대를 잠듦 상태로 만든다.",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        },
-        {
-          "Text": "{0}",
-          "Type": 4,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        },
-        {
-          "Text": "풀타입 포켓몬에게는 효과가 없다.",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        }
-      ],
-      "GenderCode": 0,
-      "CountabilityCode": 0,
-      "ArticleCode": 1,
-      "InitialSoundCode": 0,
-      "StyleCode": 68
-    },
-    {
       "Index": 66,
       "LabelName": "WAZAINFO_SYN_151",
       "LabelHash": -1628644952,
@@ -2275,10 +2235,68 @@
       "Index": 71,
       "LabelName": "WAZAINFO_SYN_157",
       "LabelHash": -822075898,
-      "OriginalText": "30% 확률로 상대를 풀죽게 한다.",
+      "OriginalText": "20% 확률로 상대를 풀죽게 한다.",
       "TextInfos": [
         {
-          "Text": "30% 확률로 상대를 풀죽게 한다.",
+          "Text": "20% 확률로 상대를 풀죽게 한다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 72,
+      "LabelName": "WAZAINFO_SYN_160",
+      "LabelHash": 1100238400,
+      "OriginalText": "자신의 타입을 배운 기술 중\n가장 위에 있는 기술과\n같은 타입으로 바꾼다.",
+      "TextInfos": [
+        {
+          "Text": "자신의 타입을 배운 기술 중",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "가장 위에 있는 기술과",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "같은 타입으로 바꾼다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2675,6 +2693,64 @@
         },
         {
           "Text": "(위력은 20~200)",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 82,
+      "LabelName": "WAZAINFO_SYN_176",
+      "LabelHash": 1906807455,
+      "OriginalText": "자신의 타입을\n상대가 직전에 사용한 기술의 타입에\n효과가 별로거나 효과가 없는 타입으로 바꾼다.",
+      "TextInfos": [
+        {
+          "Text": "자신의 타입을",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "상대가 직전에 사용한 기술의 타입에",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "효과가 별로거나 효과가 없는 타입으로 바꾼다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5730,6 +5806,50 @@
         },
         {
           "Text": "다음 턴에 공격한다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 168,
+      "LabelName": "WAZAINFO_SYN_295",
+      "LabelHash": 481886013,
+      "OriginalText": "50% 확률로 상대의 특수방어를 1단계 떨어뜨린다.",
+      "TextInfos": [
+        {
+          "Text": "50% 확률로 상대의 특수방어를 1단계 떨어뜨린다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 169,
+      "LabelName": "WAZAINFO_SYN_296",
+      "LabelHash": -1084197928,
+      "OriginalText": "50% 확률로 상대의 특수공격을 1단계 떨어뜨린다.",
+      "TextInfos": [
+        {
+          "Text": "50% 확률로 상대의 특수공격을 1단계 떨어뜨린다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -9226,6 +9346,68 @@
       "TextInfos": [
         {
           "Text": "2회 연속으로 공격한다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 289,
+      "LabelName": "WAZAINFO_SYN_462",
+      "LabelHash": -801872925,
+      "OriginalText": "상대의 남은 HP가 많을수록 위력이 올라간다.\n(위력은 1~120)",
+      "TextInfos": [
+        {
+          "Text": "상대의 남은 HP가 많을수록 위력이 올라간다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "(위력은 1~120)",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 290,
+      "LabelName": "WAZAINFO_SYN_463",
+      "LabelHash": 1927010430,
+      "OriginalText": "상대를 바인드 상태로 만든다.",
+      "TextInfos": [
+        {
+          "Text": "상대를 바인드 상태로 만든다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -15133,6 +15315,68 @@
       "StyleCode": 68
     },
     {
+      "Index": 579,
+      "LabelName": "WAZAINFO_SYN_819",
+      "LabelHash": 1039629479,
+      "OriginalText": "상대를 바인드 상태로 만든다.",
+      "TextInfos": [
+        {
+          "Text": "상대를 바인드 상태로 만든다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 580,
+      "LabelName": "WAZAINFO_SYN_820",
+      "LabelHash": -1333023519,
+      "OriginalText": "자신의 남은 HP가 적을수록 위력이 떨어진다.\n(위력은 1~150)",
+      "TextInfos": [
+        {
+          "Text": "자신의 남은 HP가 적을수록 위력이 떨어진다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "(위력은 1~150)",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 586,
       "LabelName": "WAZAINFO_SYN_826",
       "LabelHash": -526454465,
@@ -15745,6 +15989,64 @@
       "StyleCode": 68
     },
     {
+      "Index": 617,
+      "LabelName": "WAZAINFO_SYN_856",
+      "LabelHash": -526454466,
+      "OriginalText": "자신의 공격, 방어, 스피드 중 하나를 1단계 올린다.\n입속에 들어간 싸리용의 폼에 따라\n올라가는 능력이 바뀐다.",
+      "TextInfos": [
+        {
+          "Text": "자신의 공격, 방어, 스피드 중 하나를 1단계 올린다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "입속에 들어간 싸리용의 폼에 따라",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "올라가는 능력이 바뀐다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 618,
       "LabelName": "WAZAINFO_SYN_858",
       "LabelHash": -1689253880,
@@ -16010,6 +16312,46 @@
         },
         {
           "Text": "상대를 독 상태로 만든다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 627,
+      "LabelName": "WAZAINFO_SYN_867",
+      "LabelHash": -2092538410,
+      "OriginalText": "자신과 같은 편의 특성을\n상대의 특성과 같은 특성으로 만든다.",
+      "TextInfos": [
+        {
+          "Text": "자신과 같은 편의 특성을",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "상대의 특성과 같은 특성으로 만든다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -17268,10 +17610,10 @@
       "Index": 673,
       "LabelName": "WAZAINFO_SYN_918",
       "LabelHash": -385291961,
-      "OriginalText": "상대가 선제 공격 기술을 사용하지 않은 경우 실패한다.\n상대를 풀죽게 한다.",
+      "OriginalText": "상대를 풀죽게 한다.\n상대가 선제 공격 기술을 선택하였고\n이 기술을 사용한 턴 동안\n이미 공격하였다면 실패한다.",
       "TextInfos": [
         {
-          "Text": "상대가 선제 공격 기술을 사용하지 않은 경우 실패한다.",
+          "Text": "상대를 풀죽게 한다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -17289,7 +17631,43 @@
           }
         },
         {
-          "Text": "상대를 풀죽게 한다.",
+          "Text": "상대가 선제 공격 기술을 선택하였고",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "이 기술을 사용한 턴 동안",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "이미 공격하였다면 실패한다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

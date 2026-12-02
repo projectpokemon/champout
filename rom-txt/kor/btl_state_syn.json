@@ -1077,10 +1077,10 @@
       "Index": 33,
       "LabelName": "BTR_STATE_SYN_18_02",
       "LabelHash": -1529654722,
-      "OriginalText": "같은 기술을 연속해서 사용할 수 없다.",
+      "OriginalText": "같은 기술을 연속해서 선택할 수 없다.",
       "TextInfos": [
         {
-          "Text": "같은 기술을 연속해서 사용할 수 없다.",
+          "Text": "같은 기술을 연속해서 선택할 수 없다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2987,7 +2987,7 @@
       "Index": 86,
       "LabelName": "BTR_STATE_SYN_54_02",
       "LabelHash": 1071358470,
-      "OriginalText": "4~5턴 동안 턴 종료 시\n최대 HP의 1/8만큼 데미지를 입는다.\n교체할 수 없다.",
+      "OriginalText": "4~5턴 동안 턴 종료 시\n최대 HP의 1/8만큼 데미지를 입는다.\n교체할 수 없다.\n고스트타입 포켓몬에게는 효과가 없다.",
       "TextInfos": [
         {
           "Text": "4~5턴 동안 턴 종료 시",
@@ -3027,6 +3027,24 @@
         },
         {
           "Text": "교체할 수 없다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "고스트타입 포켓몬에게는 효과가 없다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4713,10 +4731,152 @@
       "Index": 153,
       "LabelName": "BTR_STATE_SYN_121_03",
       "LabelHash": 378218492,
-      "OriginalText": "타오르는불꽃 상태",
+      "OriginalText": "불꽃위력업 상태",
       "TextInfos": [
         {
-          "Text": "타오르는불꽃 상태",
+          "Text": "불꽃위력업 상태",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 154,
+      "LabelName": "BTR_STATE_SYN_122_02",
+      "LabelHash": -1187865484,
+      "OriginalText": "어써러셔의 입속에 들어간 상태.\n기술에 맞지 않으며\n행동할 수 없게 된다.",
+      "TextInfos": [
+        {
+          "Text": "어써러셔의 입속에 들어간 상태.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "기술에 맞지 않으며",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "행동할 수 없게 된다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 155,
+      "LabelName": "BTR_STATE_SYN_122_03",
+      "LabelHash": 378218457,
+      "OriginalText": "사령탑 상태",
+      "TextInfos": [
+        {
+          "Text": "사령탑 상태",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 156,
+      "LabelName": "BTR_STATE_SYN_123_02",
+      "LabelHash": -1187865515,
+      "OriginalText": "싸리용을 입속에 넣은 상태.\n교체할 수 없다.",
+      "TextInfos": [
+        {
+          "Text": "싸리용을 입속에 넣은 상태.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "교체할 수 없다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 157,
+      "LabelName": "BTR_STATE_SYN_123_03",
+      "LabelHash": 378218426,
+      "OriginalText": "사령탑 상태",
+      "TextInfos": [
+        {
+          "Text": "사령탑 상태",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

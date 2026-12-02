@@ -576,6 +576,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 15,
+      "LabelName": "TOKUSEIINFO_SYN_016",
+      "LabelHash": 2102945867,
+      "OriginalText": "자신의 타입을 데미지를 입은 기술과\n같은 타입으로 바꾼다.",
+      "TextInfos": [
+        {
+          "Text": "자신의 타입을 데미지를 입은 기술과",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "같은 타입으로 바꾼다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 16,
       "LabelName": "TOKUSEIINFO_SYN_017",
       "LabelHash": 2102945868,
@@ -601,7 +641,7 @@
       "Index": 17,
       "LabelName": "TOKUSEIINFO_SYN_018",
       "LabelHash": 2102945861,
-      "OriginalText": "불꽃타입 기술의 효과를 받지 않으며\n자신은 타오르는불꽃 상태가 된다.",
+      "OriginalText": "불꽃타입 기술의 효과를 받지 않으며\n자신은 불꽃위력업 상태가 된다.",
       "TextInfos": [
         {
           "Text": "불꽃타입 기술의 효과를 받지 않으며",
@@ -622,7 +662,7 @@
           }
         },
         {
-          "Text": "자신은 타오르는불꽃 상태가 된다.",
+          "Text": "자신은 불꽃위력업 상태가 된다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -747,10 +787,28 @@
       "Index": 22,
       "LabelName": "TOKUSEIINFO_SYN_023",
       "LabelHash": -625937483,
-      "OriginalText": "상대는 교체할 수 없게 된다.",
+      "OriginalText": "상대는 교체할 수 없게 된다.\n고스트타입 포켓몬에게는 효과가 없다.",
       "TextInfos": [
         {
           "Text": "상대는 교체할 수 없게 된다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "고스트타입 포켓몬에게는 효과가 없다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1351,6 +1409,28 @@
       "TextInfos": [
         {
           "Text": "얼음 상태가 되지 않는다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 40,
+      "LabelName": "TOKUSEIINFO_SYN_041",
+      "LabelHash": -1432506539,
+      "OriginalText": "화상 상태가 되지 않는다.",
+      "TextInfos": [
+        {
+          "Text": "화상 상태가 되지 않는다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2781,7 +2861,7 @@
       "Index": 83,
       "LabelName": "TOKUSEIINFO_SYN_084",
       "LabelHash": 893092284,
-      "OriginalText": "지니고 있는 도구가 없어지면\n스피드가 2배가 된다.",
+      "OriginalText": "지니고 있는 도구가 없어지면\n스피드가 2배가 된다.\n지닌 포켓몬으로 돌아오면\n2배가 된 스피드가 원래대로 돌아온다.",
       "TextInfos": [
         {
           "Text": "지니고 있는 도구가 없어지면",
@@ -2803,6 +2883,42 @@
         },
         {
           "Text": "스피드가 2배가 된다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "지닌 포켓몬으로 돌아오면",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "2배가 된 스피드가 원래대로 돌아온다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2995,6 +3111,64 @@
         },
         {
           "Text": "최대 HP의 1/8만큼 HP가 줄어든다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 87,
+      "LabelName": "TOKUSEIINFO_SYN_088",
+      "LabelHash": 893092280,
+      "OriginalText": "상대의 방어와 특수방어의 수치를 비교해서\n방어가 높을 경우 자신의 특수공격을\n특수방어가 높을 경우 자신의 공격을 1단계 올린다.",
+      "TextInfos": [
+        {
+          "Text": "상대의 방어와 특수방어의 수치를 비교해서",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "방어가 높을 경우 자신의 특수공격을",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "특수방어가 높을 경우 자신의 공격을 1단계 올린다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3742,6 +3916,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 111,
+      "LabelName": "TOKUSEIINFO_SYN_112",
+      "LabelHash": 2102945968,
+      "OriginalText": "등장 시 5턴 동안\n공격, 스피드가 1/2이 된다.",
+      "TextInfos": [
+        {
+          "Text": "등장 시 5턴 동안",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "공격, 스피드가 1/2이 된다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 112,
       "LabelName": "TOKUSEIINFO_SYN_113",
       "LabelHash": 2102945967,
@@ -3785,6 +3999,64 @@
         },
         {
           "Text": "위협의 효과도 받지 않는다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 113,
+      "LabelName": "TOKUSEIINFO_SYN_114",
+      "LabelHash": 2102945962,
+      "OriginalText": "물타입 기술을 자신에게 끌어모은다.\n그 기술의 효과를 받지 않고\n특수공격이 1단계 올라간다.",
+      "TextInfos": [
+        {
+          "Text": "물타입 기술을 자신에게 끌어모은다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "그 기술의 효과를 받지 않고",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "특수공격이 1단계 올라간다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3945,10 +4217,28 @@
       "Index": 119,
       "LabelName": "TOKUSEIINFO_SYN_120",
       "LabelHash": -625937389,
-      "OriginalText": "자신까지 데미지를 입는 기술의 위력이\n1.2배가 된다.",
+      "OriginalText": "자신까지 데미지를 입거나\n빗나갔을 때 데미지를 입는 기술의 위력이\n1.2배가 된다.",
       "TextInfos": [
         {
-          "Text": "자신까지 데미지를 입는 기술의 위력이",
+          "Text": "자신까지 데미지를 입거나",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "빗나갔을 때 데미지를 입는 기술의 위력이",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4411,6 +4701,46 @@
         },
         {
           "Text": "입는 데미지가 반감된다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 136,
+      "LabelName": "TOKUSEIINFO_SYN_137",
+      "LabelHash": 940146549,
+      "OriginalText": "독, 맹독 상태일 때\n물리 기술의 위력이 2배가 된다.",
+      "TextInfos": [
+        {
+          "Text": "독, 맹독 상태일 때",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "물리 기술의 위력이 2배가 된다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6114,6 +6444,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 194,
+      "LabelName": "TOKUSEIINFO_SYN_195",
+      "LabelHash": -1835790975,
+      "OriginalText": "물타입 기술로 데미지를 입으면\n방어가 2단계 올라간다.",
+      "TextInfos": [
+        {
+          "Text": "물타입 기술로 데미지를 입으면",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "방어가 2단계 올라간다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 195,
       "LabelName": "TOKUSEIINFO_SYN_196",
       "LabelHash": -1835790972,
@@ -6438,6 +6808,64 @@
       "StyleCode": 69
     },
     {
+      "Index": 209,
+      "LabelName": "TOKUSEIINFO_SYN_210",
+      "LabelHash": 2102945935,
+      "OriginalText": "공격으로 상대를 쓰러뜨리면\n공격, 특수공격, 스피드가 1단계 올라간다.\n배틀 중 한 번만 발동한다.",
+      "TextInfos": [
+        {
+          "Text": "공격으로 상대를 쓰러뜨리면",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "공격, 특수공격, 스피드가 1단계 올라간다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "배틀 중 한 번만 발동한다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 211,
       "LabelName": "TOKUSEIINFO_SYN_212",
       "LabelHash": 2102945933,
@@ -6641,10 +7069,28 @@
       "Index": 221,
       "LabelName": "TOKUSEIINFO_SYN_222",
       "LabelHash": -625937422,
-      "OriginalText": "쓰러진 같은 편의 특성과 같은 특성이 된다.",
+      "OriginalText": "필드에 있는 같은 편이 쓰러지면\n그 같은 편의 특성과 같은 특성이 된다.",
       "TextInfos": [
         {
-          "Text": "쓰러진 같은 편의 특성과 같은 특성이 된다.",
+          "Text": "필드에 있는 같은 편이 쓰러지면",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "그 같은 편의 특성과 같은 특성이 된다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6863,7 +7309,7 @@
       "Index": 241,
       "LabelName": "TOKUSEIINFO_SYN_242",
       "LabelHash": -1432506476,
-      "OriginalText": "기술을 끌어모으는\n특성이나 기술의 영향을 무시한다.",
+      "OriginalText": "기술을 끌어모으는\n상대의 대타출동을\n무시하고 기술을 사용할 수 있다.",
       "TextInfos": [
         {
           "Text": "기술을 끌어모으는",
@@ -6884,7 +7330,25 @@
           }
         },
         {
-          "Text": "특성이나 기술의 영향을 무시한다.",
+          "Text": "상대의 대타출동을",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "무시하고 기술을 사용할 수 있다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7322,6 +7786,50 @@
       "StyleCode": 69
     },
     {
+      "Index": 261,
+      "LabelName": "TOKUSEIINFO_SYN_262",
+      "LabelHash": 1699661406,
+      "OriginalText": "전기타입 기술의 위력이 1.3배가 된다.",
+      "TextInfos": [
+        {
+          "Text": "전기타입 기술의 위력이 1.3배가 된다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 262,
+      "LabelName": "TOKUSEIINFO_SYN_263",
+      "LabelHash": 1699661407,
+      "OriginalText": "드래곤타입 기술의 위력이 1.5배가 된다.",
+      "TextInfos": [
+        {
+          "Text": "드래곤타입 기술의 위력이 1.5배가 된다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 268,
       "LabelName": "TOKUSEIINFO_SYN_269",
       "LabelHash": 1699661401,
@@ -7576,6 +8084,64 @@
       "StyleCode": 69
     },
     {
+      "Index": 278,
+      "LabelName": "TOKUSEIINFO_SYN_279",
+      "LabelHash": -1029221954,
+      "OriginalText": "등장 시 같은 편이 어써러셔인 경우\n어써러셔의 입속에 들어가고 공격, 방어,\n특수공격, 특수방어, 스피드를 2단계 올린다.",
+      "TextInfos": [
+        {
+          "Text": "등장 시 같은 편이 어써러셔인 경우",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "어써러셔의 입속에 들어가고 공격, 방어,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "특수공격, 특수방어, 스피드를 2단계 올린다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 279,
       "LabelName": "TOKUSEIINFO_SYN_280",
       "LabelHash": 893092354,
@@ -7783,6 +8349,46 @@
         },
         {
           "Text": "최대 50%까지 올라간다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 293,
+      "LabelName": "TOKUSEIINFO_SYN_294",
+      "LabelHash": -1835791005,
+      "OriginalText": "등장 시 같은 편의 능력 변화를\n자신도 똑같이 만든다.",
+      "TextInfos": [
+        {
+          "Text": "등장 시 같은 편의 능력 변화를",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "자신도 똑같이 만든다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -8335,6 +8941,28 @@
       "TextInfos": [
         {
           "Text": "접촉 기술로 입는 데미지가 반감된다.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 319,
+      "LabelName": "TOKUSEIINFO_SYN_320",
+      "LabelHash": -625937323,
+      "OriginalText": "등장 시 특수공격이 1단계 올라간다.",
+      "TextInfos": [
+        {
+          "Text": "등장 시 특수공격이 1단계 올라간다.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
