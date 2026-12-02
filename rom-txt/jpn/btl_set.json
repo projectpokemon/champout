@@ -18678,7 +18678,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 200,
+      "Index": 202,
       "LabelName": "BTL_STRID_SET_Pressure",
       "LabelHash": 1515909760,
       "OriginalText": "{0}は\nプレッシャーを　放っている！",
@@ -18757,7 +18757,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 201,
+      "Index": 203,
       "LabelName": "BTL_STRID_SET_Pressure_E",
       "LabelHash": 2094772204,
       "OriginalText": "相手の　{0}は\nプレッシャーを　放っている！",
@@ -18865,7 +18865,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 202,
+      "Index": 204,
       "LabelName": "BTL_STRID_SET_Monohiroi",
       "LabelHash": 1138424841,
       "OriginalText": "{0}は\n{1}を　拾ってきた！",
@@ -18956,7 +18956,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 203,
+      "Index": 205,
       "LabelName": "BTL_STRID_SET_Monohiroi_E",
       "LabelHash": -1207645497,
       "OriginalText": "相手の　{0}は\n{1}を　拾ってきた！",
@@ -19076,7 +19076,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 204,
+      "Index": 206,
       "LabelName": "BTL_STRID_SET_Nenchaku",
       "LabelHash": 1736929982,
       "OriginalText": "{0}の\n道具を　奪えない！",
@@ -19175,7 +19175,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 205,
+      "Index": 207,
       "LabelName": "BTL_STRID_SET_Nenchaku_E",
       "LabelHash": -364294310,
       "OriginalText": "相手の　{0}の\n道具を　奪えない！",
@@ -19303,7 +19303,515 @@
       "StyleCode": 3
     },
     {
-      "Index": 216,
+      "Index": 208,
+      "LabelName": "BTL_STRID_SET_SlowStartON",
+      "LabelHash": -1460959439,
+      "OriginalText": "{0}は\n調子が　上がらない！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              8,
+              0,
+              97,
+              48,
+              135,
+              48,
+              70,
+              48,
+              87,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "調子が　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              66,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "上がらない！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 209,
+      "LabelName": "BTL_STRID_SET_SlowStartON_E",
+      "LabelHash": 2138295519,
+      "OriginalText": "相手の　{0}は\n調子が　上がらない！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              8,
+              0,
+              97,
+              48,
+              135,
+              48,
+              70,
+              48,
+              87,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "調子が　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              66,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "上がらない！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 210,
+      "LabelName": "BTL_STRID_SET_SlowStartOFF",
+      "LabelHash": 163250207,
+      "OriginalText": "{0}は\n調子を　取り戻した！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              8,
+              0,
+              97,
+              48,
+              135,
+              48,
+              70,
+              48,
+              87,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "調子を　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              104,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "取り",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              4,
+              0,
+              130,
+              48,
+              105,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "戻した！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 211,
+      "LabelName": "BTL_STRID_SET_SlowStartOFF_E",
+      "LabelHash": 1777899117,
+      "OriginalText": "相手の　{0}は\n調子を　取り戻した！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              8,
+              0,
+              97,
+              48,
+              135,
+              48,
+              70,
+              48,
+              87,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "調子を　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              104,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "取り",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              4,
+              0,
+              130,
+              48,
+              105,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "戻した！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 218,
       "LabelName": "BTL_STRID_SET_SkillSwap",
       "LabelHash": 474192967,
       "OriginalText": "{0}は\nおたがいの　特性を　入れ替えた！",
@@ -19436,7 +19944,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 217,
+      "Index": 219,
       "LabelName": "BTL_STRID_SET_SkillSwap_E",
       "LabelHash": 411015945,
       "OriginalText": "相手の　{0}は\nおたがいの　特性を　入れ替えた！",
@@ -19598,7 +20106,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 218,
+      "Index": 220,
       "LabelName": "BTL_STRID_SET_Koraeru_Ready",
       "LabelHash": 1255305934,
       "OriginalText": "{0}は\nこらえる　体勢に　入った！",
@@ -19708,7 +20216,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 219,
+      "Index": 221,
       "LabelName": "BTL_STRID_SET_Koraeru_Ready_E",
       "LabelHash": 115412102,
       "OriginalText": "相手の　{0}は\nこらえる　体勢に　入った！",
@@ -19847,7 +20355,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 220,
+      "Index": 222,
       "LabelName": "BTL_STRID_SET_Koraeru_Exe",
       "LabelHash": 1526722497,
       "OriginalText": "{0}は\n攻撃を　こらえた！",
@@ -19921,7 +20429,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 221,
+      "Index": 223,
       "LabelName": "BTL_STRID_SET_Koraeru_Exe_E",
       "LabelHash": -472155553,
       "OriginalText": "相手の　{0}は\n攻撃を　こらえた！",
@@ -20024,7 +20532,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 222,
+      "Index": 224,
       "LabelName": "BTL_STRID_SET_MamoruReady",
       "LabelHash": -1466192211,
       "OriginalText": "{0}は\n守りの　体勢に　入った！",
@@ -20152,7 +20660,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 223,
+      "Index": 225,
       "LabelName": "BTL_STRID_SET_MamoruReady_E",
       "LabelHash": -1616892653,
       "OriginalText": "相手の　{0}は\n守りの　体勢に　入った！",
@@ -20309,7 +20817,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 224,
+      "Index": 226,
       "LabelName": "BTL_STRID_SET_MamoruBreak",
       "LabelHash": -309765139,
       "OriginalText": "{0}の\n守りを　打ち破った！",
@@ -20431,7 +20939,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 225,
+      "Index": 227,
       "LabelName": "BTL_STRID_SET_MamoruBreak_E",
       "LabelHash": 1641015447,
       "OriginalText": "相手の　{0}の\n守りを　打ち破った！",
@@ -20582,7 +21090,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 226,
+      "Index": 228,
       "LabelName": "BTL_STRID_SET_Mamoru",
       "LabelHash": 206789564,
       "OriginalText": "{0}は\n攻撃から　身を守った！",
@@ -20708,7 +21216,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 227,
+      "Index": 229,
       "LabelName": "BTL_STRID_SET_Mamoru_E",
       "LabelHash": 438760236,
       "OriginalText": "相手の　{0}は\n攻撃から　身を守った！",
@@ -20863,7 +21371,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 228,
+      "Index": 230,
       "LabelName": "BTL_STRID_SET_Feint",
       "LabelHash": 902295587,
       "OriginalText": "{0}は\nフェイントに　引っかかった！",
@@ -20940,7 +21448,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 229,
+      "Index": 231,
       "LabelName": "BTL_STRID_SET_Feint_E",
       "LabelHash": 1821514337,
       "OriginalText": "相手の　{0}は\nフェイントに　引っかかった！",
@@ -21046,7 +21554,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 230,
+      "Index": 232,
       "LabelName": "BTL_STRID_SET_SoraWoTobu",
       "LabelHash": -759983510,
       "OriginalText": "{0}は\n空高く　飛びあがった！",
@@ -21145,7 +21653,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 231,
+      "Index": 233,
       "LabelName": "BTL_STRID_SET_SoraWoTobu_E",
       "LabelHash": 4738366,
       "OriginalText": "相手の　{0}は\n空高く　飛びあがった！",
@@ -21273,7 +21781,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 232,
+      "Index": 234,
       "LabelName": "BTL_STRID_SET_Diving",
       "LabelHash": 1104185194,
       "OriginalText": "{0}は\n水中に　身を潜めた！",
@@ -21401,7 +21909,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 233,
+      "Index": 235,
       "LabelName": "BTL_STRID_SET_Diving_E",
       "LabelHash": 1036533198,
       "OriginalText": "相手の　{0}は\n水中に　身を潜めた！",
@@ -21558,7 +22066,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 234,
+      "Index": 236,
       "LabelName": "BTL_STRID_SET_AnaWoHoru",
       "LabelHash": 670706309,
       "OriginalText": "{0}は\n地面に　潜った！",
@@ -21657,7 +22165,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 235,
+      "Index": 237,
       "LabelName": "BTL_STRID_SET_AnaWoHoru_E",
       "LabelHash": 2056542027,
       "OriginalText": "相手の　{0}は\n地面に　潜った！",
@@ -21785,7 +22293,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 236,
+      "Index": 238,
       "LabelName": "BTL_STRID_SET_ShadowDive",
       "LabelHash": -680813109,
       "OriginalText": "{0}の姿が\n一瞬にして　消えた！",
@@ -21915,7 +22423,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 237,
+      "Index": 239,
       "LabelName": "BTL_STRID_SET_ShadowDive_E",
       "LabelHash": -2033836051,
       "OriginalText": "相手の　{0}の姿が\n一瞬にして　消えた！",
@@ -22074,7 +22582,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 238,
+      "Index": 240,
       "LabelName": "BTL_STRID_SET_Tobihaneru",
       "LabelHash": 1166193264,
       "OriginalText": "{0}は\n高く　飛び跳ねた！",
@@ -22194,7 +22702,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 239,
+      "Index": 241,
       "LabelName": "BTL_STRID_SET_Tobihaneru_E",
       "LabelHash": 1678081064,
       "OriginalText": "相手の　{0}は\n高く　飛び跳ねた！",
@@ -22343,7 +22851,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 240,
+      "Index": 242,
       "LabelName": "BTL_STRID_SET_GodBird",
       "LabelHash": 1505705972,
       "OriginalText": "{0}を\n激しい光が　包む！",
@@ -22469,7 +22977,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 241,
+      "Index": 243,
       "LabelName": "BTL_STRID_SET_GodBird_E",
       "LabelHash": -1521931376,
       "OriginalText": "相手の　{0}を\n激しい光が　包む！",
@@ -22624,7 +23132,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 242,
+      "Index": 244,
       "LabelName": "BTL_STRID_SET_SolarBeam",
       "LabelHash": -107957645,
       "OriginalText": "{0}は\n光を　吸収した！",
@@ -22731,7 +23239,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 243,
+      "Index": 245,
       "LabelName": "BTL_STRID_SET_SolarBeam_E",
       "LabelHash": 517297213,
       "OriginalText": "相手の　{0}は\n光を　吸収した！",
@@ -22867,7 +23375,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 244,
+      "Index": 246,
       "LabelName": "BTL_STRID_SET_Encore",
       "LabelHash": -754746313,
       "OriginalText": "{0}は\nアンコールを受けた！",
@@ -22944,7 +23452,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 245,
+      "Index": 247,
       "LabelName": "BTL_STRID_SET_Encore_E",
       "LabelHash": 1548784885,
       "OriginalText": "相手の　{0}は\nアンコールを受けた！",
@@ -23050,7 +23558,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 246,
+      "Index": 248,
       "LabelName": "BTL_STRID_SET_EncoreCure",
       "LabelHash": -281636490,
       "OriginalText": "{0}の\nアンコール状態が　解けた！",
@@ -23160,7 +23668,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 247,
+      "Index": 249,
       "LabelName": "BTL_STRID_SET_EncoreCure_E",
       "LabelHash": 1386258486,
       "OriginalText": "相手の　{0}の\nアンコール状態が　解けた！",
@@ -23299,7 +23807,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 248,
+      "Index": 250,
       "LabelName": "BTL_STRID_SET_Ieki",
       "LabelHash": 1291427565,
       "OriginalText": "{0}の\n特性が　効かなくなった！",
@@ -23398,7 +23906,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 249,
+      "Index": 251,
       "LabelName": "BTL_STRID_SET_Ieki_E",
       "LabelHash": 353046287,
       "OriginalText": "相手の　{0}の\n特性が　効かなくなった！",
@@ -23526,7 +24034,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 250,
+      "Index": 252,
       "LabelName": "BTL_STRID_SET_Chouhatu",
       "LabelHash": -2086664076,
       "OriginalText": "{0}は\n挑発に　乗ってしまった！",
@@ -23627,7 +24135,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 251,
+      "Index": 253,
       "LabelName": "BTL_STRID_SET_Chouhatu_E",
       "LabelHash": 2064201576,
       "OriginalText": "相手の　{0}は\n挑発に　乗ってしまった！",
@@ -23757,7 +24265,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 252,
+      "Index": 254,
       "LabelName": "BTL_STRID_SET_ChouhatuWarn",
       "LabelHash": -1689201812,
       "OriginalText": "{0}は　挑発されて\n{1}が　だせない！",
@@ -23854,7 +24362,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 253,
+      "Index": 255,
       "LabelName": "BTL_STRID_SET_ChouhatuWarn_E",
       "LabelHash": -2113724340,
       "OriginalText": "相手の　{0}は　挑発されて\n{1}が　だせない！",
@@ -23980,7 +24488,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 254,
+      "Index": 256,
       "LabelName": "BTL_STRID_SET_ChouhatuCure",
       "LabelHash": -526660365,
       "OriginalText": "{0}は\n挑発の効果が　解けた！",
@@ -24110,7 +24618,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 255,
+      "Index": 257,
       "LabelName": "BTL_STRID_SET_ChouhatuCure_E",
       "LabelHash": 2004716393,
       "OriginalText": "相手の　{0}は\n挑発の効果が　解けた！",
@@ -24269,7 +24777,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 256,
+      "Index": 258,
       "LabelName": "BTL_STRID_SET_Ichamon",
       "LabelHash": -1056805998,
       "OriginalText": "{0}は\nいちゃもんを　つけられた！",
@@ -24321,7 +24829,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 257,
+      "Index": 259,
       "LabelName": "BTL_STRID_SET_Ichamon_E",
       "LabelHash": -729927358,
       "OriginalText": "相手の　{0}は\nいちゃもんを　つけられた！",
@@ -24402,7 +24910,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 258,
+      "Index": 260,
       "LabelName": "BTL_STRID_SET_IchamonWarn",
       "LabelHash": 916038810,
       "OriginalText": "{0}は\nいちゃもんを　つけられたので▽\n続けて　同じ技が　だせない！",
@@ -24553,7 +25061,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 259,
+      "Index": 261,
       "LabelName": "BTL_STRID_SET_IchamonWarn_E",
       "LabelHash": 547591142,
       "OriginalText": "相手の　{0}は\nいちゃもんを　つけられたので▽\n続けて　同じ技が　だせない！",
@@ -24733,7 +25241,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 260,
+      "Index": 262,
       "LabelName": "BTL_STRID_SET_IchamonCure",
       "LabelHash": -260056371,
       "OriginalText": "{0}の\nいちゃもんの　効果が切れた！",
@@ -24839,7 +25347,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 261,
+      "Index": 263,
       "LabelName": "BTL_STRID_SET_IchamonCure_E",
       "LabelHash": -1389995833,
       "OriginalText": "相手の　{0}の\nいちゃもんの　効果が切れた！",
@@ -24974,7 +25482,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 262,
+      "Index": 264,
       "LabelName": "BTL_STRID_SET_Fuuin",
       "LabelHash": -1759588314,
       "OriginalText": "{0}は\n相手の技を　封印した！",
@@ -25104,7 +25612,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 263,
+      "Index": 265,
       "LabelName": "BTL_STRID_SET_Fuuin_E",
       "LabelHash": -739660998,
       "OriginalText": "相手の　{0}は\n相手の技を　封印した！",
@@ -25263,7 +25771,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 264,
+      "Index": 266,
       "LabelName": "BTL_STRID_SET_FuuinWarn",
       "LabelHash": 2060156294,
       "OriginalText": "{0}は　ふういんで\n{1}が　だせない！",
@@ -25327,7 +25835,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 265,
+      "Index": 267,
       "LabelName": "BTL_STRID_SET_FuuinWarn_E",
       "LabelHash": -613359442,
       "OriginalText": "相手の　{0}は　ふういんで\n{1}が　だせない！",
@@ -25420,7 +25928,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 266,
+      "Index": 268,
       "LabelName": "BTL_STRID_SET_Kanasibari",
       "LabelHash": -688788702,
       "OriginalText": "{0}の\n{1}を　封じこめた！",
@@ -25511,7 +26019,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 267,
+      "Index": 269,
       "LabelName": "BTL_STRID_SET_Kanasibari_E",
       "LabelHash": -1940800150,
       "OriginalText": "相手の　{0}の\n{1}を　封じこめた！",
@@ -25631,7 +26139,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 268,
+      "Index": 270,
       "LabelName": "BTL_STRID_SET_KanasibariWarn",
       "LabelHash": -18014942,
       "OriginalText": "{0}は　かなしばりで\n{1}が　だせない！",
@@ -25695,7 +26203,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 269,
+      "Index": 271,
       "LabelName": "BTL_STRID_SET_KanasibariWarn_E",
       "LabelHash": 91116390,
       "OriginalText": "相手の　{0}は　かなしばりで\n{1}が　だせない！",
@@ -25788,7 +26296,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 270,
+      "Index": 272,
       "LabelName": "BTL_STRID_SET_KanasibariCure",
       "LabelHash": 1856986497,
       "OriginalText": "{0}の\nかなしばりが　解けた！",
@@ -25865,7 +26373,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 271,
+      "Index": 273,
       "LabelName": "BTL_STRID_SET_KanasibariCure_E",
       "LabelHash": 465402635,
       "OriginalText": "相手の　{0}の\nかなしばりが　解けた！",
@@ -25971,7 +26479,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 272,
+      "Index": 274,
       "LabelName": "BTL_STRID_SET_AquaRing",
       "LabelHash": -1177058487,
       "OriginalText": "{0}は\n水のリングを　まとった！",
@@ -26041,7 +26549,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 273,
+      "Index": 275,
       "LabelName": "BTL_STRID_SET_AquaRing_E",
       "LabelHash": 1902103679,
       "OriginalText": "相手の　{0}は\n水のリングを　まとった！",
@@ -26140,7 +26648,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 274,
+      "Index": 276,
       "LabelName": "BTL_STRID_SET_AquaRingRecover",
       "LabelHash": 1481011287,
       "OriginalText": "{0}は\n水のリングで　体力を回復！",
@@ -26274,7 +26782,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 275,
+      "Index": 277,
       "LabelName": "BTL_STRID_SET_AquaRingRecover_E",
       "LabelHash": 1037231081,
       "OriginalText": "相手の　{0}は\n水のリングで　体力を回復！",
@@ -26437,7 +26945,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 276,
+      "Index": 278,
       "LabelName": "BTL_STRID_SET_Yadorigi",
       "LabelHash": -253066311,
       "OriginalText": "{0}に\n種を　植えつけた！",
@@ -26532,7 +27040,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 277,
+      "Index": 279,
       "LabelName": "BTL_STRID_SET_Yadorigi_E",
       "LabelHash": -1965892881,
       "OriginalText": "相手の　{0}に\n種を　植えつけた！",
@@ -26656,7 +27164,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 278,
+      "Index": 280,
       "LabelName": "BTL_STRID_SET_YadorigiTurn",
       "LabelHash": 457628086,
       "OriginalText": "やどりぎが　{0}の\n体力を奪う！",
@@ -26768,7 +27276,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 279,
+      "Index": 281,
       "LabelName": "BTL_STRID_SET_YadorigiTurn_E",
       "LabelHash": -229733450,
       "OriginalText": "やどりぎが　相手の　{0}の\n体力を奪う！",
@@ -26909,7 +27417,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 280,
+      "Index": 282,
       "LabelName": "BTL_STRID_SET_Haradaiko",
       "LabelHash": -1767679395,
       "OriginalText": "{0}は\n体力を削って　パワー全開！",
@@ -27043,7 +27551,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 281,
+      "Index": 283,
       "LabelName": "BTL_STRID_SET_Haradaiko_E",
       "LabelHash": -146395101,
       "OriginalText": "相手の　{0}は\n体力を削って　パワー全開！",
@@ -27206,7 +27714,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 282,
+      "Index": 284,
       "LabelName": "BTL_STRID_SET_KiaiPunch",
       "LabelHash": -1401713227,
       "OriginalText": "{0}は\n集中力を　高めている！",
@@ -27317,7 +27825,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 283,
+      "Index": 285,
       "LabelName": "BTL_STRID_SET_KiaiPunch_E",
       "LabelHash": 846941323,
       "OriginalText": "相手の　{0}は\n集中力を　高めている！",
@@ -27457,7 +27965,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 284,
+      "Index": 286,
       "LabelName": "BTL_STRID_SET_Narikiri",
       "LabelHash": -1478968990,
       "OriginalText": "{0}は　{1}の\n{2}を　コピーした！",
@@ -27542,7 +28050,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 285,
+      "Index": 287,
       "LabelName": "BTL_STRID_SET_Narikiri_2E",
       "LabelHash": 1450776338,
       "OriginalText": "{0}は　相手の　{1}の\n{2}を　コピーした！",
@@ -27656,7 +28164,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 286,
+      "Index": 288,
       "LabelName": "BTL_STRID_SET_Narikiri_E",
       "LabelHash": -519496582,
       "OriginalText": "相手の　{0}は　{1}の\n{2}を　コピーした！",
@@ -27770,7 +28278,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 287,
+      "Index": 289,
       "LabelName": "BTL_STRID_SET_Narikiri_E2E",
       "LabelHash": 1884890871,
       "OriginalText": "相手の　{0}は\n相手の　{1}の▽\n{2}を　コピーした！",
@@ -27931,7 +28439,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 288,
+      "Index": 290,
       "LabelName": "BTL_STRID_SET_MichidureReady",
       "LabelHash": -4346922,
       "OriginalText": "{0}は　相手を\n道連れに　しようとしている！",
@@ -28032,7 +28540,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 289,
+      "Index": 291,
       "LabelName": "BTL_STRID_SET_MichidureReady_E",
       "LabelHash": -1185288410,
       "OriginalText": "相手の　{0}は　相手を\n道連れに　しようとしている！",
@@ -28162,7 +28670,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 290,
+      "Index": 292,
       "LabelName": "BTL_STRID_SET_MichidureDone",
       "LabelHash": 1254262443,
       "OriginalText": "{0}は　相手を\n道連れに　した！",
@@ -28263,7 +28771,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 291,
+      "Index": 293,
       "LabelName": "BTL_STRID_SET_MichidureDone_E",
       "LabelHash": -1794283243,
       "OriginalText": "相手の　{0}は　相手を\n道連れに　した！",
@@ -28393,7 +28901,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 292,
+      "Index": 294,
       "LabelName": "BTL_STRID_SET_Nemuru",
       "LabelHash": -1401503209,
       "OriginalText": "{0}は　眠って\n元気に　なった！",
@@ -28492,7 +29000,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 293,
+      "Index": 295,
       "LabelName": "BTL_STRID_SET_Nemuru_E",
       "LabelHash": -1451524075,
       "OriginalText": "相手の　{0}は　眠って\n元気に　なった！",
@@ -28620,7 +29128,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 294,
+      "Index": 296,
       "LabelName": "BTL_STRID_SET_Urami",
       "LabelHash": -1900739231,
       "OriginalText": "{0}の\n{1}を　{2}削った！",
@@ -28723,7 +29231,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 295,
+      "Index": 297,
       "LabelName": "BTL_STRID_SET_Urami_E",
       "LabelHash": -860754785,
       "OriginalText": "相手の　{0}の\n{1}を　{2}削った！",
@@ -28855,7 +29363,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 296,
+      "Index": 298,
       "LabelName": "BTL_STRID_SET_Hensin",
       "LabelHash": 722313836,
       "OriginalText": "{0}は\n{1}に　変身した！",
@@ -28950,7 +29458,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 297,
+      "Index": 299,
       "LabelName": "BTL_STRID_SET_Hensin_2E",
       "LabelHash": 1713490888,
       "OriginalText": "{0}は\n相手の　{1}に　変身した！",
@@ -29074,7 +29582,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 298,
+      "Index": 300,
       "LabelName": "BTL_STRID_SET_Hensin_E",
       "LabelHash": 513111248,
       "OriginalText": "相手の　{0}は\n{1}に　変身した！",
@@ -29198,7 +29706,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 299,
+      "Index": 301,
       "LabelName": "BTL_STRID_SET_Hensin_E2E",
       "LabelHash": -1289037871,
       "OriginalText": "相手の　{0}は\n相手の　{1}に　変身した！",
@@ -29351,7 +29859,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 300,
+      "Index": 302,
       "LabelName": "BTL_STRID_SET_LockOn",
       "LabelHash": 1738339637,
       "OriginalText": "{0}は　{1}に\nねらいを　さだめた！",
@@ -29424,7 +29932,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 301,
+      "Index": 303,
       "LabelName": "BTL_STRID_SET_LockOn_2E",
       "LabelHash": -14087367,
       "OriginalText": "{0}は　相手の{1}に\nねらいを　さだめた！",
@@ -29526,7 +30034,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 302,
+      "Index": 304,
       "LabelName": "BTL_STRID_SET_LockOn_E",
       "LabelHash": -1722494285,
       "OriginalText": "相手の　{0}は　{1}に\nねらいを　さだめた！",
@@ -29628,7 +30136,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 303,
+      "Index": 305,
       "LabelName": "BTL_STRID_SET_LockOn_E2E",
       "LabelHash": -2049576432,
       "OriginalText": "相手の　{0}は\n相手の　{1}に　ねらいを　さだめた！",
@@ -29750,7 +30258,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 304,
+      "Index": 306,
       "LabelName": "BTL_STRID_SET_DenjiFuyu",
       "LabelHash": 1255954280,
       "OriginalText": "{0}は\n電磁力で　浮かびあがった！",
@@ -29853,7 +30361,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 305,
+      "Index": 307,
       "LabelName": "BTL_STRID_SET_DenjiFuyu_E",
       "LabelHash": -367233428,
       "OriginalText": "相手の　{0}は\n電磁力で　浮かびあがった！",
@@ -29985,7 +30493,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 306,
+      "Index": 308,
       "LabelName": "BTL_STRID_SET_DenjiFuyuCure",
       "LabelHash": 342454477,
       "OriginalText": "{0}は\n電磁力が　なくなった！",
@@ -30063,7 +30571,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 307,
+      "Index": 309,
       "LabelName": "BTL_STRID_SET_DenjiFuyuCure_E",
       "LabelHash": -750483961,
       "OriginalText": "相手の　{0}は\n電磁力が　なくなった！",
@@ -30170,7 +30678,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 308,
+      "Index": 310,
       "LabelName": "BTL_STRID_SET_Juuden",
       "LabelHash": -2013279616,
       "OriginalText": "{0}は\n充電を　始めた！",
@@ -30273,7 +30781,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 309,
+      "Index": 311,
       "LabelName": "BTL_STRID_SET_Juuden_E",
       "LabelHash": 1239409576,
       "OriginalText": "相手の　{0}は\n充電を　始めた！",
@@ -30405,7 +30913,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 310,
+      "Index": 312,
       "LabelName": "BTL_STRID_SET_Akubi",
       "LabelHash": -220106769,
       "OriginalText": "{0}の\n眠気を　誘った！",
@@ -30504,7 +31012,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 311,
+      "Index": 313,
       "LabelName": "BTL_STRID_SET_Akubi_E",
       "LabelHash": 1467573777,
       "OriginalText": "相手の　{0}の\n眠気を　誘った！",
@@ -30632,7 +31140,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 312,
+      "Index": 314,
       "LabelName": "BTL_STRID_SET_Konoyubi",
       "LabelHash": 1242789481,
       "OriginalText": "{0}は\n注目の的に　なった！",
@@ -30735,7 +31243,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 313,
+      "Index": 315,
       "LabelName": "BTL_STRID_SET_Konoyubi_E",
       "LabelHash": 152707827,
       "OriginalText": "相手の　{0}は\n注目の的に　なった！",
@@ -30867,7 +31375,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 316,
+      "Index": 318,
       "LabelName": "BTL_STRID_SET_PowerSwap",
       "LabelHash": -1053309855,
       "OriginalText": "{0}は　相手と自分の\n攻撃と　特攻の▽\n能力変化を　入れ替えた！",
@@ -31137,7 +31645,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 317,
+      "Index": 319,
       "LabelName": "BTL_STRID_SET_PowerSwap_E",
       "LabelHash": -1441326669,
       "OriginalText": "相手の　{0}は　相手と自分の\n攻撃と　特攻の▽\n能力変化を　入れ替えた！",
@@ -31436,7 +31944,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 318,
+      "Index": 320,
       "LabelName": "BTL_STRID_SET_GuardSwap",
       "LabelHash": 1812236667,
       "OriginalText": "{0}は　相手と自分の\n防御と　特防の▽\n能力変化を　入れ替えた！",
@@ -31706,7 +32214,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 319,
+      "Index": 321,
       "LabelName": "BTL_STRID_SET_GuardSwap_E",
       "LabelHash": -1273463755,
       "OriginalText": "相手の　{0}は　相手と自分の\n防御と　特防の▽\n能力変化を　入れ替えた！",
@@ -32005,7 +32513,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 320,
+      "Index": 322,
       "LabelName": "BTL_STRID_SET_Trick",
       "LabelHash": -737941022,
       "OriginalText": "{0}は\nおたがいの　道具を入れ替えた！",
@@ -32136,7 +32644,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 321,
+      "Index": 323,
       "LabelName": "BTL_STRID_SET_Trick_E",
       "LabelHash": -578469550,
       "OriginalText": "相手の　{0}は\nおたがいの　道具を入れ替えた！",
@@ -32296,7 +32804,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 322,
+      "Index": 324,
       "LabelName": "BTL_STRID_SET_TrickGetItem",
       "LabelHash": -626165641,
       "OriginalText": "{0}は\n{1}を　手に入れた！",
@@ -32410,7 +32918,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 323,
+      "Index": 325,
       "LabelName": "BTL_STRID_SET_TrickGetItem_E",
       "LabelHash": -1278957615,
       "OriginalText": "相手の　{0}は\n{1}を　手に入れた！",
@@ -32553,7 +33061,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 326,
+      "Index": 328,
       "LabelName": "BTL_STRID_SET_IyasiNoNegai",
       "LabelHash": -142681891,
       "OriginalText": "いやしのねがいが\n{0}に　届いた！",
@@ -32632,7 +33140,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 327,
+      "Index": 329,
       "LabelName": "BTL_STRID_SET_IyasiNoNegai_E",
       "LabelHash": 272074383,
       "OriginalText": "いやしのねがいが\n相手の　{0}に　届いた！",
@@ -32740,7 +33248,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 328,
+      "Index": 330,
       "LabelName": "BTL_STRID_SET_Negaigoto",
       "LabelHash": -1290944434,
       "OriginalText": "{0}の\nねがいごとが　かなった！",
@@ -32792,7 +33300,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 329,
+      "Index": 331,
       "LabelName": "BTL_STRID_SET_Negaigoto_E",
       "LabelHash": -34574846,
       "OriginalText": "相手の　{0}の\nねがいごとが　かなった！",
@@ -32873,7 +33381,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 330,
+      "Index": 332,
       "LabelName": "BTL_STRID_SET_Sawagu",
       "LabelHash": -1124004295,
       "OriginalText": "{0}は\n騒ぎだした！",
@@ -32943,7 +33451,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 331,
+      "Index": 333,
       "LabelName": "BTL_STRID_SET_Sawagu_E",
       "LabelHash": -883994349,
       "OriginalText": "相手の　{0}は\n騒ぎだした！",
@@ -33042,7 +33550,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 332,
+      "Index": 334,
       "LabelName": "BTL_STRID_SET_SawaguSleepless",
       "LabelHash": 2122723043,
       "OriginalText": "しかし　{0}は\n騒がしくて　眠れない！",
@@ -33148,7 +33656,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 333,
+      "Index": 335,
       "LabelName": "BTL_STRID_SET_SawaguSleepless_E",
       "LabelHash": -161794831,
       "OriginalText": "しかし　相手の　{0}は\n騒がしくて　眠れない！",
@@ -33283,7 +33791,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 334,
+      "Index": 336,
       "LabelName": "BTL_STRID_SET_SawaguSleeplessSelf",
       "LabelHash": 340254379,
       "OriginalText": "しかし　{0}は\n騒いでいて　眠れない！",
@@ -33389,7 +33897,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 335,
+      "Index": 337,
       "LabelName": "BTL_STRID_SET_SawaguSleeplessSelf_E",
       "LabelHash": 1240389605,
       "OriginalText": "しかし　相手の　{0}は\n騒いでいて　眠れない！",
@@ -33524,7 +34032,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 336,
+      "Index": 338,
       "LabelName": "BTL_STRID_SET_SawaguCont",
       "LabelHash": 260791583,
       "OriginalText": "{0}は\n騒いでいる！",
@@ -33594,7 +34102,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 337,
+      "Index": 339,
       "LabelName": "BTL_STRID_SET_SawaguCont_E",
       "LabelHash": 701797129,
       "OriginalText": "相手の　{0}は\n騒いでいる！",
@@ -33693,7 +34201,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 338,
+      "Index": 340,
       "LabelName": "BTL_STRID_SET_SawaguCure",
       "LabelHash": -1748724486,
       "OriginalText": "{0}は\nおとなしくなった！",
@@ -33745,7 +34253,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 339,
+      "Index": 341,
       "LabelName": "BTL_STRID_SET_SawaguCure_E",
       "LabelHash": 1379794130,
       "OriginalText": "相手の　{0}は\nおとなしくなった！",
@@ -33826,7 +34334,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 340,
+      "Index": 342,
       "LabelName": "BTL_STRID_SET_Takuwaeru",
       "LabelHash": 796277158,
       "OriginalText": "{0}は\n{1}つ　たくわえた！",
@@ -33890,7 +34398,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 341,
+      "Index": 343,
       "LabelName": "BTL_STRID_SET_Takuwaeru_E",
       "LabelHash": -1341066566,
       "OriginalText": "相手の　{0}は\n{1}つ　たくわえた！",
@@ -33983,7 +34491,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 342,
+      "Index": 344,
       "LabelName": "BTL_STRID_SET_TakuwaeOff",
       "LabelHash": -2051242988,
       "OriginalText": "{0}が\nたくわえていた　効果が切れた！",
@@ -34089,7 +34597,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 343,
+      "Index": 345,
       "LabelName": "BTL_STRID_SET_TakuwaeOff_E",
       "LabelHash": -1176181208,
       "OriginalText": "相手の　{0}が\nたくわえていた　効果が切れた！",
@@ -34224,7 +34732,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 344,
+      "Index": 346,
       "LabelName": "BTL_STRID_SET_Recycle",
       "LabelHash": -2069993668,
       "OriginalText": "{0}は\n{1}を　拾ってきた！",
@@ -34315,7 +34823,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 345,
+      "Index": 347,
       "LabelName": "BTL_STRID_SET_Recycle_E",
       "LabelHash": 1545633848,
       "OriginalText": "相手の　{0}は\n{1}を　拾ってきた！",
@@ -34435,7 +34943,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 346,
+      "Index": 348,
       "LabelName": "BTL_STRID_SET_NeWoHaru",
       "LabelHash": -2136063406,
       "OriginalText": "{0}は　根を　はった！",
@@ -34494,7 +35002,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 347,
+      "Index": 349,
       "LabelName": "BTL_STRID_SET_NeWoHaru_E",
       "LabelHash": 319712406,
       "OriginalText": "相手の　{0}は　根を　はった！",
@@ -34582,7 +35090,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 348,
+      "Index": 350,
       "LabelName": "BTL_STRID_SET_NeWoHaruRecover",
       "LabelHash": -2021991646,
       "OriginalText": "{0}は　根から\n養分を　吸い取った！",
@@ -34731,7 +35239,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 349,
+      "Index": 351,
       "LabelName": "BTL_STRID_SET_NeWoHaruRecover_E",
       "LabelHash": 1402251282,
       "OriginalText": "相手の　{0}は　根から\n養分を　吸い取った！",
@@ -34909,7 +35417,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 350,
+      "Index": 352,
       "LabelName": "BTL_STRID_SET_NeWoHaruStick",
       "LabelHash": 331048342,
       "OriginalText": "{0}は　根をはって\n動かない！",
@@ -35004,7 +35512,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 351,
+      "Index": 353,
       "LabelName": "BTL_STRID_SET_NeWoHaruStick_E",
       "LabelHash": -1819144162,
       "OriginalText": "相手の　{0}は　根をはって\n動かない！",
@@ -35128,7 +35636,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 356,
+      "Index": 358,
       "LabelName": "BTL_STRID_SET_Tonbogaeri",
       "LabelHash": -2094407201,
       "OriginalText": "{0}は\n{1}の元へ　戻っていく！",
@@ -35246,7 +35754,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 357,
+      "Index": 359,
       "LabelName": "BTL_STRID_SET_Tonbogaeri_E",
       "LabelHash": 1694367161,
       "OriginalText": "相手の　{0}は\n{1}の元へ　戻っていく！",
@@ -35393,7 +35901,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 358,
+      "Index": 360,
       "LabelName": "BTL_STRID_SET_PowerTrick",
       "LabelHash": 1077702399,
       "OriginalText": "{0}は\n攻撃と　防御を　入れ替えた！",
@@ -35548,7 +36056,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 359,
+      "Index": 361,
       "LabelName": "BTL_STRID_SET_PowerTrick_E",
       "LabelHash": 1890050269,
       "OriginalText": "相手の　{0}は\n攻撃と　防御を　入れ替えた！",
@@ -35732,7 +36240,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 360,
+      "Index": 362,
       "LabelName": "BTL_STRID_SET_Tuibamu",
       "LabelHash": 860264476,
       "OriginalText": "{0}は\n{1}を　奪って　食べた！",
@@ -35848,7 +36356,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 361,
+      "Index": 363,
       "LabelName": "BTL_STRID_SET_Tuibamu_E",
       "LabelHash": -748514716,
       "OriginalText": "相手の　{0}は\n{1}を　奪って　食べた！",
@@ -35993,7 +36501,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 362,
+      "Index": 364,
       "LabelName": "BTL_STRID_SET_Nagetukeru",
       "LabelHash": 257752736,
       "OriginalText": "{0}は\n{1}を　投げつけた！",
@@ -36082,7 +36590,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 363,
+      "Index": 365,
       "LabelName": "BTL_STRID_SET_Nagetukeru_E",
       "LabelHash": -769703892,
       "OriginalText": "相手の　{0}は\n{1}を　投げつけた！",
@@ -36200,7 +36708,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 364,
+      "Index": 366,
       "LabelName": "BTL_STRID_SET_KousokuSpin",
       "LabelHash": -308939430,
       "OriginalText": "{0}は\n{1}を　吹き飛ばした！",
@@ -36314,7 +36822,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 365,
+      "Index": 367,
       "LabelName": "BTL_STRID_SET_KousokuSpin_E",
       "LabelHash": -1820134518,
       "OriginalText": "相手の　{0}は\n{1}を　吹き飛ばした！",
@@ -36457,7 +36965,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 366,
+      "Index": 368,
       "LabelName": "BTL_STRID_SET_MigawariAppear",
       "LabelHash": 1814662571,
       "OriginalText": "{0}の\n身代わりが　現れた！",
@@ -36556,7 +37064,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 367,
+      "Index": 369,
       "LabelName": "BTL_STRID_SET_MigawariAppear_E",
       "LabelHash": -1287517267,
       "OriginalText": "相手の　{0}の\n身代わりが　現れた！",
@@ -36684,7 +37192,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 368,
+      "Index": 370,
       "LabelName": "BTL_STRID_SET_MigawariExist",
       "LabelHash": -644255985,
       "OriginalText": "しかし　{0}の\n身代わりは　すでに　でていた",
@@ -36763,7 +37271,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 369,
+      "Index": 371,
       "LabelName": "BTL_STRID_SET_MigawariExist_E",
       "LabelHash": -565328827,
       "OriginalText": "しかし　相手の　{0}の\n身代わりは　すでに　でていた",
@@ -36871,7 +37379,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 370,
+      "Index": 372,
       "LabelName": "BTL_STRID_SET_MigawariDamage",
       "LabelHash": -208610169,
       "OriginalText": "{0}に　かわって\n身代わりが　攻撃を　受けた！",
@@ -36997,7 +37505,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 371,
+      "Index": 373,
       "LabelName": "BTL_STRID_SET_MigawariDamage_E",
       "LabelHash": 663959205,
       "OriginalText": "相手の　{0}に　かわって\n身代わりが　攻撃を　受けた！",
@@ -37152,7 +37660,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 372,
+      "Index": 374,
       "LabelName": "BTL_STRID_SET_MigawariDestract",
       "LabelHash": -1211135334,
       "OriginalText": "{0}の\n身代わりは　消えてしまった…",
@@ -37247,7 +37755,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 373,
+      "Index": 375,
       "LabelName": "BTL_STRID_SET_MigawariDestract_E",
       "LabelHash": -627150862,
       "OriginalText": "相手の　{0}の\n身代わりは　消えてしまった…",
@@ -37371,7 +37879,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 374,
+      "Index": 376,
       "LabelName": "BTL_STRID_SET_WideGuard",
       "LabelHash": 2067800297,
       "OriginalText": "{0}は\nワイドガードで　守られた！",
@@ -37450,7 +37958,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 375,
+      "Index": 377,
       "LabelName": "BTL_STRID_SET_WideGuard_E",
       "LabelHash": -1261784729,
       "OriginalText": "相手の　{0}は\nワイドガードで　守られた！",
@@ -37558,7 +38066,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 376,
+      "Index": 378,
       "LabelName": "BTL_STRID_SET_FastGuard",
       "LabelHash": 1779578994,
       "OriginalText": "{0}は\nファストガードで　守られた！",
@@ -37637,7 +38145,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 377,
+      "Index": 379,
       "LabelName": "BTL_STRID_SET_FastGuard_E",
       "LabelHash": 1701881410,
       "OriginalText": "相手の　{0}は\nファストガードで　守られた！",
@@ -37745,7 +38253,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 378,
+      "Index": 380,
       "LabelName": "BTL_STRID_SET_Simetukeru_Start",
       "LabelHash": -962987744,
       "OriginalText": "{0}は\n{1}に　締めつけられた！",
@@ -37834,7 +38342,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 379,
+      "Index": 381,
       "LabelName": "BTL_STRID_SET_Simetukeru_Start_2E",
       "LabelHash": -483455536,
       "OriginalText": "{0}は\n相手の　{1}に　締めつけられた！",
@@ -37952,7 +38460,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 380,
+      "Index": 382,
       "LabelName": "BTL_STRID_SET_Simetukeru_Start_E",
       "LabelHash": 134584424,
       "OriginalText": "相手の　{0}は\n{1}に　締めつけられた！",
@@ -38070,7 +38578,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 381,
+      "Index": 383,
       "LabelName": "BTL_STRID_SET_Simetukeru_Start_E2E",
       "LabelHash": -1702090229,
       "OriginalText": "相手の　{0}は\n相手の　{1}に　締めつけられた！",
@@ -38217,7 +38725,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 382,
+      "Index": 384,
       "LabelName": "BTL_STRID_SET_Makituku_Start",
       "LabelHash": -1776291487,
       "OriginalText": "{0}は\n{1}に　巻きつかれた！",
@@ -38306,7 +38814,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 383,
+      "Index": 385,
       "LabelName": "BTL_STRID_SET_Makituku_Start_2E",
       "LabelHash": -1998442331,
       "OriginalText": "{0}は\n相手の　{1}に　巻きつかれた！",
@@ -38424,7 +38932,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 384,
+      "Index": 386,
       "LabelName": "BTL_STRID_SET_Makituku_Start_E",
       "LabelHash": -692716153,
       "OriginalText": "相手の　{0}は\n{1}に　巻きつかれた！",
@@ -38542,7 +39050,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 385,
+      "Index": 387,
       "LabelName": "BTL_STRID_SET_Makituku_Start_E2E",
       "LabelHash": -2070406148,
       "OriginalText": "相手の　{0}は\n相手の　{1}に　巻きつかれた！",
@@ -38689,7 +39197,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 386,
+      "Index": 388,
       "LabelName": "BTL_STRID_SET_Uzusio_Start",
       "LabelHash": 1870619431,
       "OriginalText": "{0}は\n渦の中に　閉じこめられた！",
@@ -38811,7 +39319,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 387,
+      "Index": 389,
       "LabelName": "BTL_STRID_SET_Uzusio_Start_E",
       "LabelHash": -247509947,
       "OriginalText": "相手の　{0}は\n渦の中に　閉じこめられた！",
@@ -38962,7 +39470,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 388,
+      "Index": 390,
       "LabelName": "BTL_STRID_SET_HonoNoUzu_Start",
       "LabelHash": -934809047,
       "OriginalText": "{0}は\n炎の渦に　閉じこめられた！",
@@ -39086,7 +39594,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 389,
+      "Index": 391,
       "LabelName": "BTL_STRID_SET_HonoNoUzu_Start_E",
       "LabelHash": 2133172475,
       "OriginalText": "相手の　{0}は\n炎の渦に　閉じこめられた！",
@@ -39240,6 +39748,243 @@
     },
     {
       "Index": 392,
+      "LabelName": "BTL_STRID_SET_MagmaStorm_Start",
+      "LabelHash": -674559618,
+      "OriginalText": "{0}は\nマグマの渦に　閉じこめられた！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "マグマの",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              4,
+              0,
+              70,
+              48,
+              90,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "渦に　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              104,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "閉じこめられた！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 393,
+      "LabelName": "BTL_STRID_SET_MagmaStorm_Start_E",
+      "LabelHash": -1471240406,
+      "OriginalText": "相手の　{0}は\nマグマの渦に　閉じこめられた！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "マグマの",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              4,
+              0,
+              70,
+              48,
+              90,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "渦に　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              104,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "閉じこめられた！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 394,
       "LabelName": "BTL_STRID_SET_Sunajigoku_Start",
       "LabelHash": -823112066,
       "OriginalText": "{0}は\n砂じごくに　捕らわれた！",
@@ -39334,7 +40079,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 393,
+      "Index": 395,
       "LabelName": "BTL_STRID_SET_Sunajigoku_Start_E",
       "LabelHash": -2078503986,
       "OriginalText": "相手の　{0}は\n砂じごくに　捕らわれた！",
@@ -39458,7 +40203,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 394,
+      "Index": 396,
       "LabelName": "BTL_STRID_SET_WaruagakiExe",
       "LabelHash": 1651140963,
       "OriginalText": "{0}は\nだすことの　できる技が　ない！",
@@ -39537,7 +40282,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 395,
+      "Index": 397,
       "LabelName": "BTL_STRID_SET_WaruagakiExe_E",
       "LabelHash": 1099635193,
       "OriginalText": "相手の　{0}は\nだすことの　できる技が　ない！",
@@ -39645,7 +40390,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 396,
+      "Index": 398,
       "LabelName": "BTL_STRID_SET_SinpiNoMamori_Exe",
       "LabelHash": 723099737,
       "OriginalText": "{0}は\n神秘のベールに　守られている！",
@@ -39744,7 +40489,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 397,
+      "Index": 399,
       "LabelName": "BTL_STRID_SET_SinpiNoMamori_Exe_E",
       "LabelHash": -1672241561,
       "OriginalText": "相手の　{0}は\n神秘のベールに　守られている！",
@@ -39872,7 +40617,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 398,
+      "Index": 400,
       "LabelName": "BTL_STRID_SET_PushOutChange",
       "LabelHash": -800475047,
       "OriginalText": "{0}は\n戦闘に　引きずりだされた！",
@@ -39971,7 +40716,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 399,
+      "Index": 401,
       "LabelName": "BTL_STRID_SET_PushOutChange_E",
       "LabelHash": -860940565,
       "OriginalText": "相手の　{0}は\n戦闘に　引きずりだされた！",
@@ -40099,7 +40844,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 400,
+      "Index": 402,
       "LabelName": "BTL_STRID_SET_CantAction",
       "LabelHash": -2132009311,
       "OriginalText": "{0}は\n攻撃の　反動で　動けない！",
@@ -40231,7 +40976,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 401,
+      "Index": 403,
       "LabelName": "BTL_STRID_SET_CantAction_E",
       "LabelHash": 1972527275,
       "OriginalText": "相手の　{0}は\n攻撃の　反動で　動けない！",
@@ -40392,7 +41137,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 402,
+      "Index": 404,
       "LabelName": "BTL_STRID_SET_MakibisiDamage",
       "LabelHash": -1679458025,
       "OriginalText": "{0}は\nまきびしの　ダメージを受けた！",
@@ -40469,7 +41214,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 403,
+      "Index": 405,
       "LabelName": "BTL_STRID_SET_MakibisiDamage_E",
       "LabelHash": -629379931,
       "OriginalText": "相手の　{0}は\nまきびしの　ダメージを受けた！",
@@ -40575,7 +41320,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 404,
+      "Index": 406,
       "LabelName": "BTL_STRID_SET_StealthRockDamage",
       "LabelHash": 404159810,
       "OriginalText": "{0}に\nとがった岩が　食いこんだ！",
@@ -40679,7 +41424,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 405,
+      "Index": 407,
       "LabelName": "BTL_STRID_SET_StealthRockDamage_E",
       "LabelHash": -381048462,
       "OriginalText": "相手の　{0}に\nとがった岩が　食いこんだ！",
@@ -40812,7 +41557,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 406,
+      "Index": 408,
       "LabelName": "BTL_STRID_SET_TrickRoom",
       "LabelHash": 1222540511,
       "OriginalText": "{0}は\n時空を　ゆがめた！",
@@ -40884,7 +41629,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 407,
+      "Index": 409,
       "LabelName": "BTL_STRID_SET_TrickRoom_E",
       "LabelHash": 311263857,
       "OriginalText": "相手の　{0}は\n時空を　ゆがめた！",
@@ -40985,7 +41730,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 408,
+      "Index": 410,
       "LabelName": "BTL_STRID_SET_HorobiCountDown",
       "LabelHash": 1422498931,
       "OriginalText": "{0}の\n滅びのカウントが　{1}になった！",
@@ -41076,7 +41821,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 409,
+      "Index": 411,
       "LabelName": "BTL_STRID_SET_HorobiCountDown_E",
       "LabelHash": 1788152401,
       "OriginalText": "相手の　{0}の\n滅びのカウントが　{1}になった！",
@@ -41196,7 +41941,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 414,
+      "Index": 416,
       "LabelName": "BTL_STRID_SET_CantEscWaza",
       "LabelHash": -124738061,
       "OriginalText": "{0}は\nもう　逃げられない！",
@@ -41273,7 +42018,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 415,
+      "Index": 417,
       "LabelName": "BTL_STRID_SET_CantEscWaza_E",
       "LabelHash": -601106511,
       "OriginalText": "相手の　{0}は\nもう　逃げられない！",
@@ -41379,7 +42124,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 416,
+      "Index": 418,
       "LabelName": "BTL_STRID_SET_EscapeFailed",
       "LabelHash": -1183557443,
       "OriginalText": "{0}は\n逃げられない！",
@@ -41447,7 +42192,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 417,
+      "Index": 419,
       "LabelName": "BTL_STRID_SET_KaifukuFuji",
       "LabelHash": 1278258053,
       "OriginalText": "{0}は\n回復動作を　封じられた！",
@@ -41554,7 +42299,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 418,
+      "Index": 420,
       "LabelName": "BTL_STRID_SET_KaifukuFuji_E",
       "LabelHash": -1096536321,
       "OriginalText": "相手の　{0}は\n回復動作を　封じられた！",
@@ -41690,7 +42435,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 419,
+      "Index": 421,
       "LabelName": "BTL_STRID_SET_KaifukuFujiCure",
       "LabelHash": -2007271830,
       "OriginalText": "{0}の\nかいふくふうじの　効果が切れた！",
@@ -41796,7 +42541,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 420,
+      "Index": 422,
       "LabelName": "BTL_STRID_SET_KaifukuFujiCure_E",
       "LabelHash": 483286618,
       "OriginalText": "相手の　{0}の\nかいふくふうじの　効果が切れた！",
@@ -41931,7 +42676,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 421,
+      "Index": 423,
       "LabelName": "BTL_STRID_SET_KaifukuFujiExe",
       "LabelHash": -1611133699,
       "OriginalText": "{0}は\nかいふくふうじで　回復できない！",
@@ -42014,7 +42759,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 422,
+      "Index": 424,
       "LabelName": "BTL_STRID_SET_KaifukuFujiExe_E",
       "LabelHash": 818753903,
       "OriginalText": "相手の　{0}は\nかいふくふうじで　回復できない！",
@@ -42126,7 +42871,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 423,
+      "Index": 425,
       "LabelName": "BTL_STRID_SET_KaifukuFujiWarn",
       "LabelHash": -1960475337,
       "OriginalText": "{0}は　かいふくふうじで\n{1}が　だせない！",
@@ -42190,7 +42935,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 424,
+      "Index": 426,
       "LabelName": "BTL_STRID_SET_KaifukuFujiWarn_E",
       "LabelHash": -1198705319,
       "OriginalText": "相手の　{0}は　かいふくふうじで\n{1}が　だせない！",
@@ -42283,7 +43028,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 425,
+      "Index": 427,
       "LabelName": "BTL_STRID_SET_HPFull",
       "LabelHash": 2085903014,
       "OriginalText": "しかし　{0}は\n体力が　満タンだ！",
@@ -42395,7 +43140,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 426,
+      "Index": 428,
       "LabelName": "BTL_STRID_SET_HPFull_E",
       "LabelHash": -570286858,
       "OriginalText": "しかし　相手の　{0}は\n体力が　満タンだ！",
@@ -42536,7 +43281,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 427,
+      "Index": 429,
       "LabelName": "BTL_STRID_SET_ChangePokeType",
       "LabelHash": 622270434,
       "OriginalText": "{0}は\n{1}タイプに　なった！",
@@ -42600,7 +43345,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 428,
+      "Index": 430,
       "LabelName": "BTL_STRID_SET_ChangePokeType_E",
       "LabelHash": -1981751990,
       "OriginalText": "相手の　{0}は\n{1}タイプに　なった！",
@@ -42693,7 +43438,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 429,
+      "Index": 431,
       "LabelName": "BTL_STRID_SET_ExPokeType",
       "LabelHash": 1261900299,
       "OriginalText": "{0}に\n{1}タイプが　追加された！",
@@ -42786,7 +43531,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 430,
+      "Index": 432,
       "LabelName": "BTL_STRID_SET_ExPokeType_E",
       "LabelHash": -621353635,
       "OriginalText": "相手の　{0}に\n{1}タイプが　追加された！",
@@ -42908,7 +43653,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 431,
+      "Index": 433,
       "LabelName": "BTL_STRID_SET_Drain",
       "LabelHash": 68610851,
       "OriginalText": "{0}から\n体力を　吸い取った！",
@@ -43034,7 +43779,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 432,
+      "Index": 434,
       "LabelName": "BTL_STRID_SET_Drain_E",
       "LabelHash": 59518849,
       "OriginalText": "相手の　{0}から\n体力を　吸い取った！",
@@ -43189,7 +43934,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 433,
+      "Index": 435,
       "LabelName": "BTL_STRID_SET_HazureJibaku",
       "LabelHash": 165724396,
       "OriginalText": "勢いあまって　{0}は\n地面に　ぶつかった！",
@@ -43290,7 +44035,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 434,
+      "Index": 436,
       "LabelName": "BTL_STRID_SET_HazureJibaku_E",
       "LabelHash": -1030701584,
       "OriginalText": "勢いあまって　相手の　{0}は\n地面に　ぶつかった！",
@@ -43420,7 +44165,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 435,
+      "Index": 437,
       "LabelName": "BTL_STRID_SET_WazaCantUse",
       "LabelHash": 1027087593,
       "OriginalText": "{0}は\n{1}を　使えない！",
@@ -43511,7 +44256,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 436,
+      "Index": 438,
       "LabelName": "BTL_STRID_SET_WazaCantUse_E",
       "LabelHash": 817911079,
       "OriginalText": "相手の　{0}は\n{1}を　使えない！",
@@ -43631,7 +44376,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 437,
+      "Index": 439,
       "LabelName": "BTL_STRID_SET_UseItem_RecoverPP",
       "LabelHash": 1654879474,
       "OriginalText": "{0}は　{1}で\n{2}のＰＰを　回復した！",
@@ -43747,7 +44492,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 438,
+      "Index": 440,
       "LabelName": "BTL_STRID_SET_UseItem_RecoverPP_E",
       "LabelHash": 510545358,
       "OriginalText": "相手の　{0}は　{1}で\n{2}のＰＰを　回復した！",
@@ -43892,7 +44637,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 439,
+      "Index": 441,
       "LabelName": "BTL_STRID_SET_UseItem_CureDoku",
       "LabelHash": 1188160586,
       "OriginalText": "{0}は　{1}で\n毒が　治った！",
@@ -44010,7 +44755,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 440,
+      "Index": 442,
       "LabelName": "BTL_STRID_SET_UseItem_CureDoku_E",
       "LabelHash": -1293815234,
       "OriginalText": "相手の　{0}は　{1}で\n毒が　治った！",
@@ -44157,7 +44902,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 441,
+      "Index": 443,
       "LabelName": "BTL_STRID_SET_UseItem_CureMahi",
       "LabelHash": 697415962,
       "OriginalText": "{0}は　{1}で\nまひが　治った！",
@@ -44257,7 +45002,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 442,
+      "Index": 444,
       "LabelName": "BTL_STRID_SET_UseItem_CureMahi_E",
       "LabelHash": -308518622,
       "OriginalText": "相手の　{0}は　{1}で\nまひが　治った！",
@@ -44386,7 +45131,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 443,
+      "Index": 445,
       "LabelName": "BTL_STRID_SET_UseItem_CureNemuri",
       "LabelHash": 120072155,
       "OriginalText": "{0}は　{1}で\n目を　覚ました！",
@@ -44500,7 +45245,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 444,
+      "Index": 446,
       "LabelName": "BTL_STRID_SET_UseItem_CureNemuri_E",
       "LabelHash": 1872053217,
       "OriginalText": "相手の　{0}は　{1}で\n目を　覚ました！",
@@ -44643,7 +45388,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 445,
+      "Index": 447,
       "LabelName": "BTL_STRID_SET_UseItem_CureKoori",
       "LabelHash": -1753549949,
       "OriginalText": "{0}は　{1}で\nこおり状態が　治った！",
@@ -44776,7 +45521,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 446,
+      "Index": 448,
       "LabelName": "BTL_STRID_SET_UseItem_CureKoori_E",
       "LabelHash": 2047326029,
       "OriginalText": "相手の　{0}は　{1}で\nこおり状態が　治った！",
@@ -44938,7 +45683,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 447,
+      "Index": 449,
       "LabelName": "BTL_STRID_SET_UseItem_CureYakedo",
       "LabelHash": 1317894088,
       "OriginalText": "{0}は　{1}で\nやけどが　治った！",
@@ -45038,7 +45783,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 448,
+      "Index": 450,
       "LabelName": "BTL_STRID_SET_UseItem_CureYakedo_E",
       "LabelHash": -144777632,
       "OriginalText": "相手の　{0}は　{1}で\nやけどが　治った！",
@@ -45167,7 +45912,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 449,
+      "Index": 451,
       "LabelName": "BTL_STRID_SET_UseItem_CureKonran",
       "LabelHash": -1818056514,
       "OriginalText": "{0}は　{1}で\n混乱が　治った！",
@@ -45289,7 +46034,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 450,
+      "Index": 452,
       "LabelName": "BTL_STRID_SET_UseItem_CureKonran_E",
       "LabelHash": -551932422,
       "OriginalText": "相手の　{0}は　{1}で\n混乱が　治った！",
@@ -45440,7 +46185,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 451,
+      "Index": 453,
       "LabelName": "BTL_STRID_SET_UseItem_CureMero",
       "LabelHash": -1030033462,
       "OriginalText": "{0}は　{1}で\nメロメロ状態が　治った！",
@@ -45573,7 +46318,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 452,
+      "Index": 454,
       "LabelName": "BTL_STRID_SET_UseItem_CureMero_E",
       "LabelHash": 1410473950,
       "OriginalText": "相手の　{0}は　{1}で\nメロメロ状態が　治った！",
@@ -45735,7 +46480,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 453,
+      "Index": 455,
       "LabelName": "BTL_STRID_SET_UseItem_Rankup_Critical",
       "LabelHash": 1125382021,
       "OriginalText": "{0}は\n{1}を　使って　張り切りだした！",
@@ -45876,7 +46621,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 454,
+      "Index": 456,
       "LabelName": "BTL_STRID_SET_UseItem_Rankup_Critical_E",
       "LabelHash": 331309903,
       "OriginalText": "相手の　{0}は\n{1}を　使って　張り切りだした！",
@@ -46046,7 +46791,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 455,
+      "Index": 457,
       "LabelName": "BTL_STRID_SET_KoraeItem",
       "LabelHash": -1123744208,
       "OriginalText": "{0}は\n{1}で　もちこたえた！",
@@ -46110,7 +46855,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 456,
+      "Index": 458,
       "LabelName": "BTL_STRID_SET_KoraeItem_E",
       "LabelHash": -1083831264,
       "OriginalText": "相手の　{0}は\n{1}で　もちこたえた！",
@@ -46203,7 +46948,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 457,
+      "Index": 459,
       "LabelName": "BTL_STRID_SET_RankRecoverItem",
       "LabelHash": 1195086964,
       "OriginalText": "{0}は　{1}で\nステータスを　元に戻した！",
@@ -46330,7 +47075,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 458,
+      "Index": 460,
       "LabelName": "BTL_STRID_SET_RankRecoverItem_E",
       "LabelHash": 924326716,
       "OriginalText": "相手の　{0}は　{1}で\nステータスを　元に戻した！",
@@ -46486,7 +47231,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 459,
+      "Index": 461,
       "LabelName": "BTL_STRID_SET_InochiNoTama",
       "LabelHash": -1372695295,
       "OriginalText": "{0}は\n命が　少し削られた！",
@@ -46612,7 +47357,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 460,
+      "Index": 462,
       "LabelName": "BTL_STRID_SET_InochiNoTama_E",
       "LabelHash": -144632409,
       "OriginalText": "相手の　{0}は\n命が　少し削られた！",
@@ -46767,7 +47512,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 461,
+      "Index": 463,
       "LabelName": "BTL_STRID_SET_PokeHaveNotItem",
       "LabelHash": 512782262,
       "OriginalText": "…しかし　{0}は\n使える道具を　持っていなかった！",
@@ -46900,7 +47645,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 462,
+      "Index": 464,
       "LabelName": "BTL_STRID_SET_PokeHaveNotItem_E",
       "LabelHash": -473122466,
       "OriginalText": "…しかし　相手の　{0}は\n使える道具を　持っていなかった！",
@@ -47062,7 +47807,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 465,
+      "Index": 467,
       "LabelName": "BTL_STRID_SET_UseItem_PriorityUpOnce",
       "LabelHash": 360368422,
       "OriginalText": "{0}は　{1}で\n行動が　はやくなった！",
@@ -47157,7 +47902,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 466,
+      "Index": 468,
       "LabelName": "BTL_STRID_SET_UseItem_PriorityUpOnce_E",
       "LabelHash": -307134478,
       "OriginalText": "相手の　{0}は　{1}で\n行動が　はやくなった！",
@@ -47281,7 +48026,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 467,
+      "Index": 469,
       "LabelName": "BTL_STRID_SET_UseItem_HitRatioUpOnce",
       "LabelHash": 285486542,
       "OriginalText": "{0}は　{1}で\n次に繰り出す　技が　当たりやすくなった！",
@@ -47474,7 +48219,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 468,
+      "Index": 470,
       "LabelName": "BTL_STRID_SET_UseItem_HitRatioUpOnce_E",
       "LabelHash": -1259206758,
       "OriginalText": "相手の　{0}は　{1}で\n次に繰り出す　技が　当たりやすくなった！",
@@ -47696,7 +48441,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 469,
+      "Index": 471,
       "LabelName": "BTL_STRID_SET_KiaiDame",
       "LabelHash": -2035509820,
       "OriginalText": "{0}は\n張り切っている！",
@@ -47789,7 +48534,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 470,
+      "Index": 472,
       "LabelName": "BTL_STRID_SET_KiaiDame_E",
       "LabelHash": -2061705016,
       "OriginalText": "相手の　{0}は\n張り切っている！",
@@ -47911,7 +48656,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 471,
+      "Index": 473,
       "LabelName": "BTL_STRID_SET_Tedasuke",
       "LabelHash": 1303111051,
       "OriginalText": "{0}は　{1}を\n手助けする　体勢に入った！",
@@ -48062,7 +48807,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 472,
+      "Index": 474,
       "LabelName": "BTL_STRID_SET_Tedasuke_E",
       "LabelHash": 738601345,
       "OriginalText": "相手の　{0}は　{1}を\n手助けする　体勢に入った！",
@@ -48242,7 +48987,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 473,
+      "Index": 475,
       "LabelName": "BTL_STRID_SET_JikoAnji",
       "LabelHash": 743191766,
       "OriginalText": "{0}は　{1}の\n能力変化を　コピーした！",
@@ -48345,7 +49090,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 474,
+      "Index": 476,
       "LabelName": "BTL_STRID_SET_JikoAnji_E",
       "LabelHash": 960163894,
       "OriginalText": "相手の　{0}は　{1}の\n能力変化を　コピーした！",
@@ -48477,7 +49222,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 475,
+      "Index": 477,
       "LabelName": "BTL_STRID_SET_Hatakiotosu",
       "LabelHash": -1368579933,
       "OriginalText": "{0}は\n{1}の▽\n{2}を　はたき落とした！",
@@ -48605,7 +49350,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 476,
+      "Index": 478,
       "LabelName": "BTL_STRID_SET_Hatakiotosu_2E",
       "LabelHash": 411775075,
       "OriginalText": "{0}は　相手の{1}の\n{2}を　はたき落とした！",
@@ -48744,7 +49489,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 477,
+      "Index": 479,
       "LabelName": "BTL_STRID_SET_Hatakiotosu_E",
       "LabelHash": -217245231,
       "OriginalText": "相手の　{0}は　{1}の\n{2}を　はたき落とした！",
@@ -48883,7 +49628,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 478,
+      "Index": 480,
       "LabelName": "BTL_STRID_SET_Hatakiotosu_E2E",
       "LabelHash": -998865260,
       "OriginalText": "相手の　{0}は\n相手の　{1}の▽\n{2}を　はたき落とした！",
@@ -49069,7 +49814,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 479,
+      "Index": 481,
       "LabelName": "BTL_STRID_SET_Dorobou",
       "LabelHash": -449787323,
       "OriginalText": "{0}は\n{1}から▽\n{2}を　奪い取った！",
@@ -49224,7 +49969,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 480,
+      "Index": 482,
       "LabelName": "BTL_STRID_SET_Dorobou_2E",
       "LabelHash": 260506217,
       "OriginalText": "{0}は\n相手の　{1}から▽\n{2}を　奪い取った！",
@@ -49408,7 +50153,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 481,
+      "Index": 483,
       "LabelName": "BTL_STRID_SET_Dorobou_E",
       "LabelHash": -203779221,
       "OriginalText": "相手の　{0}は\n{1}から▽\n{2}を　奪い取った！",
@@ -49592,7 +50337,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 482,
+      "Index": 484,
       "LabelName": "BTL_STRID_SET_Dorobou_E2E",
       "LabelHash": -554486932,
       "OriginalText": "相手の　{0}は\n相手の　{1}から▽\n{2}を　奪い取った！",
@@ -49805,7 +50550,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 483,
+      "Index": 485,
       "LabelName": "BTL_STRID_SET_Noroi",
       "LabelHash": -25240886,
       "OriginalText": "{0}は\n自分の体力を　削って▽\n{1}に　のろいを　かけた！",
@@ -49976,7 +50721,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 484,
+      "Index": 486,
       "LabelName": "BTL_STRID_SET_Noroi_2E",
       "LabelHash": -1081899766,
       "OriginalText": "{0}は\n自分の体力を　削って▽\n相手の　{1}に　のろいを　かけた！",
@@ -50176,7 +50921,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 485,
+      "Index": 487,
       "LabelName": "BTL_STRID_SET_Noroi_E",
       "LabelHash": -1162328474,
       "OriginalText": "相手の　{0}は\n自分の体力を　削って▽\n{1}に　のろいを　かけた！",
@@ -50376,7 +51121,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 486,
+      "Index": 488,
       "LabelName": "BTL_STRID_SET_Noroi_E2E",
       "LabelHash": 1292651683,
       "OriginalText": "相手の　{0}は\n自分の体力を　削って▽\n相手の　{1}に　のろいを　かけた！",
@@ -50605,7 +51350,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 487,
+      "Index": 489,
       "LabelName": "BTL_STRID_SET_NoroiDamage",
       "LabelHash": -1009237199,
       "OriginalText": "{0}は\nのろわれている！",
@@ -50657,7 +51402,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 488,
+      "Index": 490,
       "LabelName": "BTL_STRID_SET_NoroiDamage_E",
       "LabelHash": 1646411935,
       "OriginalText": "相手の　{0}は\nのろわれている！",
@@ -50738,7 +51483,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 489,
+      "Index": 491,
       "LabelName": "BTL_STRID_SET_Miraiyoti",
       "LabelHash": -1330001768,
       "OriginalText": "{0}は\n未来に　攻撃を予知した！",
@@ -50868,7 +51613,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 490,
+      "Index": 492,
       "LabelName": "BTL_STRID_SET_Miraiyoti_E",
       "LabelHash": -1867914024,
       "OriginalText": "相手の　{0}は\n未来に　攻撃を予知した！",
@@ -51027,7 +51772,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 493,
+      "Index": 495,
       "LabelName": "BTL_STRID_SET_DelayAttack",
       "LabelHash": -363980390,
       "OriginalText": "{0}は\n{1}の　攻撃を受けた！",
@@ -51147,7 +51892,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 494,
+      "Index": 496,
       "LabelName": "BTL_STRID_SET_DelayAttack_E",
       "LabelHash": 1088616810,
       "OriginalText": "相手の　{0}は\n{1}の　攻撃を受けた！",
@@ -51296,7 +52041,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 495,
+      "Index": 497,
       "LabelName": "BTL_STRID_SET_JyuryokuFall",
       "LabelHash": -2035012992,
       "OriginalText": "{0}は\nじゅうりょくの　影響で▽\n空中に　いられなくなった！",
@@ -51432,7 +52177,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 496,
+      "Index": 498,
       "LabelName": "BTL_STRID_SET_JyuryokuFall_E",
       "LabelHash": -2045309828,
       "OriginalText": "相手の　{0}は\nじゅうりょくの　影響で▽\n空中に　いられなくなった！",
@@ -51597,7 +52342,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 497,
+      "Index": 499,
       "LabelName": "BTL_STRID_SET_JyuryokuWazaFail",
       "LabelHash": 570080536,
       "OriginalText": "{0}は\nじゅうりょくが　強くて▽\n{1}が　だせない！",
@@ -51715,7 +52460,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 498,
+      "Index": 500,
       "LabelName": "BTL_STRID_SET_JyuryokuWazaFail_E",
       "LabelHash": -571850844,
       "OriginalText": "相手の　{0}は\nじゅうりょくが　強くて▽\n{1}が　だせない！",
@@ -51862,7 +52607,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 499,
+      "Index": 501,
       "LabelName": "BTL_STRID_SET_MirrorType",
       "LabelHash": 975211340,
       "OriginalText": "{0}は\n{1}と▽\n同じタイプに　なった！",
@@ -51971,7 +52716,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 500,
+      "Index": 502,
       "LabelName": "BTL_STRID_SET_MirrorType_2E",
       "LabelHash": 887067740,
       "OriginalText": "{0}は\n相手の　{1}と▽\n同じタイプに　なった！",
@@ -52109,7 +52854,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 501,
+      "Index": 503,
       "LabelName": "BTL_STRID_SET_MirrorType_E",
       "LabelHash": 1075363296,
       "OriginalText": "相手の　{0}は\n{1}と▽\n同じタイプに　なった！",
@@ -52247,7 +52992,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 502,
+      "Index": 504,
       "LabelName": "BTL_STRID_SET_MirrorType_E2E",
       "LabelHash": -721158561,
       "OriginalText": "相手の　{0}は\n相手の　{1}と▽\n同じタイプに　なった！",
@@ -52414,7 +53159,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 503,
+      "Index": 505,
       "LabelName": "BTL_STRID_SET_PowerShare",
       "LabelHash": 409522653,
       "OriginalText": "{0}は\nおたがいのパワーを　シェアした！",
@@ -52466,7 +53211,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 504,
+      "Index": 506,
       "LabelName": "BTL_STRID_SET_PowerShare_E",
       "LabelHash": -412494273,
       "OriginalText": "相手の　{0}は\nおたがいのパワーを　シェアした！",
@@ -52547,7 +53292,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 505,
+      "Index": 507,
       "LabelName": "BTL_STRID_SET_GuardShare",
       "LabelHash": -1081963249,
       "OriginalText": "{0}は\nおたがいのガードを　シェアした！",
@@ -52599,7 +53344,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 506,
+      "Index": 508,
       "LabelName": "BTL_STRID_SET_GuardShare_E",
       "LabelHash": 1101509565,
       "OriginalText": "相手の　{0}は\nおたがいのガードを　シェアした！",
@@ -52680,7 +53425,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 507,
+      "Index": 509,
       "LabelName": "BTL_STRID_SET_Utiotosu",
       "LabelHash": 1823842373,
       "OriginalText": "{0}は\n撃ち落とされて　地面に　落ちた！",
@@ -52827,7 +53572,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 508,
+      "Index": 510,
       "LabelName": "BTL_STRID_SET_Utiotosu_E",
       "LabelHash": -628353305,
       "OriginalText": "相手の　{0}は\n撃ち落とされて　地面に　落ちた！",
@@ -53003,7 +53748,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 509,
+      "Index": 511,
       "LabelName": "BTL_STRID_SET_Sakiokuri",
       "LabelHash": 1468073445,
       "OriginalText": "{0}の\n順番を　先送りした！",
@@ -53110,7 +53855,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 510,
+      "Index": 512,
       "LabelName": "BTL_STRID_SET_Sakiokuri_E",
       "LabelHash": 610282175,
       "OriginalText": "相手の　{0}の\n順番を　先送りした！",
@@ -53246,7 +53991,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 511,
+      "Index": 513,
       "LabelName": "BTL_STRID_SET_OsakiniDouzo",
       "LabelHash": 1066693000,
       "OriginalText": "{0}は\nお言葉に　甘えることにした！",
@@ -53354,7 +54099,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 512,
+      "Index": 514,
       "LabelName": "BTL_STRID_SET_OsakiniDouzo_E",
       "LabelHash": -1007278380,
       "OriginalText": "相手の　{0}は\nお言葉に　甘えることにした！",
@@ -53491,7 +54236,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 513,
+      "Index": 515,
       "LabelName": "BTL_STRID_SET_SideChange",
       "LabelHash": 1167604248,
       "OriginalText": "{0}と\n{1}は　場所を　入れ替えた！",
@@ -53634,7 +54379,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 514,
+      "Index": 516,
       "LabelName": "BTL_STRID_SET_SideChange_E",
       "LabelHash": 1724643504,
       "OriginalText": "相手の　{0}と\n{1}は　場所を　入れ替えた！",
@@ -53806,7 +54551,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 515,
+      "Index": 517,
       "LabelName": "BTL_STRID_SET_MegaEvoStart",
       "LabelHash": -1796844871,
       "OriginalText": "{0}の　{2}と\n{1}の　{3}が　反応した！",
@@ -53943,7 +54688,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 516,
+      "Index": 518,
       "LabelName": "BTL_STRID_SET_MegaEvoStart_E",
       "LabelHash": -1370977837,
       "OriginalText": "相手の　{0}の　{2}と\n{1}の　{3}が　反応した！",
@@ -54109,7 +54854,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 517,
+      "Index": 519,
       "LabelName": "BTL_STRID_SET_MegaEvo",
       "LabelHash": 577447453,
       "OriginalText": "{0}は\nメガ{1}に　メガシンカした！",
@@ -54182,7 +54927,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 518,
+      "Index": 520,
       "LabelName": "BTL_STRID_SET_MegaEvo_E",
       "LabelHash": 2090964563,
       "OriginalText": "相手の　{0}は\nメガ{1}に　メガシンカした！",
@@ -54284,7 +55029,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 519,
+      "Index": 521,
       "LabelName": "BTL_STRID_SET_Hikkurikaesu",
       "LabelHash": 255712661,
       "OriginalText": "{0}は\n能力変化が　ひっくりかえった！",
@@ -54366,7 +55111,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 520,
+      "Index": 522,
       "LabelName": "BTL_STRID_SET_Hikkurikaesu_E",
       "LabelHash": -837026349,
       "OriginalText": "相手の　{0}は\n能力変化が　ひっくりかえった！",
@@ -54477,7 +55222,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 521,
+      "Index": 523,
       "LabelName": "BTL_STRID_SET_FlowerVeil",
       "LabelHash": 1702522312,
       "OriginalText": "{0}は\nフラワーベールに　守られている！",
@@ -54556,7 +55301,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 522,
+      "Index": 524,
       "LabelName": "BTL_STRID_SET_FlowerVeil_E",
       "LabelHash": 1390501252,
       "OriginalText": "相手の　{0}は\nフラワーベールに　守られている！",
@@ -54664,7 +55409,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 523,
+      "Index": 525,
       "LabelName": "BTL_STRID_SET_MentalVeil",
       "LabelHash": -833114530,
       "OriginalText": "{0}は\nアロマベールに　守られている！",
@@ -54743,7 +55488,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 524,
+      "Index": 526,
       "LabelName": "BTL_STRID_SET_MentalVeil_E",
       "LabelHash": -1037366258,
       "OriginalText": "相手の　{0}は\nアロマベールに　守られている！",
@@ -54851,7 +55596,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 525,
+      "Index": 527,
       "LabelName": "BTL_STRID_SET_SweetVeil",
       "LabelHash": -1657595639,
       "OriginalText": "{0}は\nスイートベールで　眠らない！",
@@ -54930,7 +55675,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 526,
+      "Index": 528,
       "LabelName": "BTL_STRID_SET_SweetVeil_E",
       "LabelHash": 918850843,
       "OriginalText": "相手の　{0}は\nスイートベールで　眠らない！",
@@ -55038,7 +55783,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 527,
+      "Index": 529,
       "LabelName": "BTL_STRID_SET_GeppuFail",
       "LabelHash": -1027654718,
       "OriginalText": "{0}は\nきのみを　食べていないので　技が　だせない！",
@@ -55142,7 +55887,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 528,
+      "Index": 530,
       "LabelName": "BTL_STRID_SET_GeppuFail_E",
       "LabelHash": 1374661314,
       "OriginalText": "相手の　{0}は\nきのみを　食べていないので　技が　だせない！",
@@ -55275,7 +56020,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 529,
+      "Index": 531,
       "LabelName": "BTL_STRID_SET_Souden",
       "LabelHash": -815603159,
       "OriginalText": "{0}は　そうでんで\n技が　でんきタイプになった！",
@@ -55345,7 +56090,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 530,
+      "Index": 532,
       "LabelName": "BTL_STRID_SET_Souden_E",
       "LabelHash": 703308419,
       "OriginalText": "相手の　{0}は　そうでんで\n技が　でんきタイプになった！",
@@ -55444,7 +56189,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 531,
+      "Index": 533,
       "LabelName": "BTL_STRID_SET_BoujinGoggle",
       "LabelHash": -292617237,
       "OriginalText": "{0}は　{1}で\n{2}を　受けない！",
@@ -55554,7 +56299,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 532,
+      "Index": 534,
       "LabelName": "BTL_STRID_SET_BoujinGoggle_E",
       "LabelHash": -380824787,
       "OriginalText": "相手の　{0}は　{1}で\n{2}を　受けない！",
@@ -55693,7 +56438,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 535,
+      "Index": 537,
       "LabelName": "BTL_STRID_SET_FairyAura",
       "LabelHash": -1956238663,
       "OriginalText": "{0}は\nフェアリーオーラを　放っている！",
@@ -55772,7 +56517,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 536,
+      "Index": 538,
       "LabelName": "BTL_STRID_SET_FairyAura_E",
       "LabelHash": -460745669,
       "OriginalText": "相手の　{0}は\nフェアリーオーラを　放っている！",
@@ -55880,7 +56625,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 537,
+      "Index": 539,
       "LabelName": "BTL_STRID_SET_ElecFieldEffect",
       "LabelHash": 1089259909,
       "OriginalText": "{0}は\nエレキフィールドに　守られている！",
@@ -55959,7 +56704,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 538,
+      "Index": 540,
       "LabelName": "BTL_STRID_SET_ElecFieldEffect_E",
       "LabelHash": -1761397173,
       "OriginalText": "相手の　{0}は\nエレキフィールドに　守られている！",
@@ -56067,7 +56812,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 541,
+      "Index": 543,
       "LabelName": "BTL_STRID_SET_NeedleGuard",
       "LabelHash": 1492229429,
       "OriginalText": "{0}は\n傷ついた！",
@@ -56137,7 +56882,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 542,
+      "Index": 544,
       "LabelName": "BTL_STRID_SET_NeedleGuard_E",
       "LabelHash": -897966213,
       "OriginalText": "相手の　{0}は\n傷ついた！",
@@ -56236,7 +56981,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 543,
+      "Index": 545,
       "LabelName": "BTL_STRID_SET_Kyousei",
       "LabelHash": 508441586,
       "OriginalText": "{0}は　{1}を\n{2}に　持たせた！",
@@ -56346,7 +57091,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 544,
+      "Index": 546,
       "LabelName": "BTL_STRID_SET_Kyousei_E",
       "LabelHash": -260134414,
       "OriginalText": "相手の　{0}は　{1}を\n{2}に　持たせた！",
@@ -56485,7 +57230,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 545,
+      "Index": 547,
       "LabelName": "BTL_STRID_SET_NebaNebaNet",
       "LabelHash": -20165806,
       "OriginalText": "{0}は\nねばねばネットに　ひっかかった！",
@@ -56537,7 +57282,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 546,
+      "Index": 548,
       "LabelName": "BTL_STRID_SET_NebaNebaNet_E",
       "LabelHash": -188281774,
       "OriginalText": "相手の　{0}は\nねばねばネットに　ひっかかった！",
@@ -56618,7 +57363,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 547,
+      "Index": 549,
       "LabelName": "BTL_STRID_SET_MistFieldEffect",
       "LabelHash": -1219923827,
       "OriginalText": "{0}は\nミストフィールドに　守られている！",
@@ -56697,7 +57442,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 548,
+      "Index": 550,
       "LabelName": "BTL_STRID_SET_MistFieldEffect_E",
       "LabelHash": 245628375,
       "OriginalText": "相手の　{0}は\nミストフィールドに　守られている！",
@@ -56805,7 +57550,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 551,
+      "Index": 553,
       "LabelName": "BTL_STRID_SET_Matowarituku_Start",
       "LabelHash": -1388223199,
       "OriginalText": "{0}は\n{1}に　まとわりつかれた！",
@@ -56869,7 +57614,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 552,
+      "Index": 554,
       "LabelName": "BTL_STRID_SET_Matowarituku_Start_2E",
       "LabelHash": -837395907,
       "OriginalText": "{0}は\n相手の　{1}に　まとわりつかれた！",
@@ -56962,7 +57707,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 553,
+      "Index": 555,
       "LabelName": "BTL_STRID_SET_Matowarituku_Start_E",
       "LabelHash": -415134325,
       "OriginalText": "相手の　{0}は\n{1}に　まとわりつかれた！",
@@ -57055,7 +57800,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 554,
+      "Index": 556,
       "LabelName": "BTL_STRID_SET_Matowarituku_Start_E2E",
       "LabelHash": -1856370676,
       "OriginalText": "相手の　{0}は\n相手の　{1}に　まとわりつかれた！",
@@ -57177,7 +57922,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 636,
+      "Index": 638,
       "LabelName": "BTL_STRID_SET_SpeedSwap",
       "LabelHash": 2126334705,
       "OriginalText": "{0}は\nおたがいの　スピードを　入れ替えた！",
@@ -57279,7 +58024,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 637,
+      "Index": 639,
       "LabelName": "BTL_STRID_SET_SpeedSwap_E",
       "LabelHash": -398840481,
       "OriginalText": "相手の　{0}は\nおたがいの　スピードを　入れ替えた！",
@@ -57410,7 +58155,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 638,
+      "Index": 640,
       "LabelName": "BTL_STRID_SET_Moetukiru",
       "LabelHash": -1480006580,
       "OriginalText": "{0}の　炎は　燃え尽きた！",
@@ -57523,7 +58268,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 639,
+      "Index": 641,
       "LabelName": "BTL_STRID_SET_Moetukiru_E",
       "LabelHash": -1360306108,
       "OriginalText": "相手の　{0}の　炎は　燃え尽きた！",
@@ -57665,7 +58410,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 640,
+      "Index": 642,
       "LabelName": "BTL_STRID_SET_Zigokuduki_Warn",
       "LabelHash": 955836044,
       "OriginalText": "{0}は\nじごくづきの　効果で　技が　出せない！",
@@ -57798,7 +58543,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 641,
+      "Index": 643,
       "LabelName": "BTL_STRID_SET_Zigokuduki_Warn_E",
       "LabelHash": -1869417420,
       "OriginalText": "相手の　{0}は\nじごくづきの　効果で　技が　出せない！",
@@ -57960,7 +58705,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 646,
+      "Index": 648,
       "LabelName": "BTL_STRID_SET_PhychoField_Protect",
       "LabelHash": 99257890,
       "OriginalText": "{0}は\nサイコフィールドに　守られている！",
@@ -58039,7 +58784,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 647,
+      "Index": 649,
       "LabelName": "BTL_STRID_SET_PhychoField_Protect_E",
       "LabelHash": 1070871134,
       "OriginalText": "相手の　{0}は\nサイコフィールドに　守られている！",
@@ -58147,7 +58892,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 648,
+      "Index": 650,
       "LabelName": "BTL_STRID_SET_KutibasiCanon",
       "LabelHash": -132548736,
       "OriginalText": "{0}は\nクチバシを　加熱し始めた！",
@@ -58255,7 +59000,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 649,
+      "Index": 651,
       "LabelName": "BTL_STRID_SET_KutibasiCanon_E",
       "LabelHash": -556330816,
       "OriginalText": "相手の　{0}は\nクチバシを　加熱し始めた！",
@@ -58392,7 +59137,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 655,
+      "Index": 657,
       "LabelName": "BTL_STRID_SET_Saihai",
       "LabelHash": 1477271392,
       "OriginalText": "{0}の　指示で\n{1}は　技を　繰り出した！",
@@ -58560,7 +59305,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 656,
+      "Index": 658,
       "LabelName": "BTL_STRID_SET_Saihai_2E",
       "LabelHash": 862671676,
       "OriginalText": "{0}の　指示で\n相手の　{1}は　技を　繰り出した！",
@@ -58757,7 +59502,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 657,
+      "Index": 659,
       "LabelName": "BTL_STRID_SET_Saihai_E",
       "LabelHash": -343093332,
       "OriginalText": "相手の　{0}の　指示で\n{1}は　技を　繰り出した！",
@@ -58954,7 +59699,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 658,
+      "Index": 660,
       "LabelName": "BTL_STRID_SET_Saihai_E2E",
       "LabelHash": -883736435,
       "OriginalText": "相手の　{0}の　指示で\n相手の　{1}は　技を　繰り出した！",
@@ -59180,7 +59925,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 659,
+      "Index": 661,
       "LabelName": "BTL_STRID_SET_Receiver",
       "LabelHash": 1419039246,
       "OriginalText": "{0}の\n{1}を　引き継いだ！",
@@ -59294,7 +60039,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 660,
+      "Index": 662,
       "LabelName": "BTL_STRID_SET_Receiver_E",
       "LabelHash": 1673982782,
       "OriginalText": "相手の　{0}の\n{1}を　引き継いだ！",
@@ -59437,7 +60182,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 664,
+      "Index": 666,
       "LabelName": "BTL_STRID_SET_Bakenokawa",
       "LabelHash": -1914086781,
       "OriginalText": "{0}の\nばけのかわが　はがれた！",
@@ -59489,7 +60234,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 665,
+      "Index": 667,
       "LabelName": "BTL_STRID_SET_Bakenokawa_E",
       "LabelHash": -830682395,
       "OriginalText": "相手の　{0}の\nばけのかわが　はがれた！",
@@ -59570,7 +60315,198 @@
       "StyleCode": 3
     },
     {
-      "Index": 670,
+      "Index": 668,
+      "LabelName": "BTL_STRID_SET_Kizunahenge",
+      "LabelHash": -847891070,
+      "OriginalText": "{0}に\nきずなの　力が　みなぎった！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "に",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "きずなの　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              6,
+              0,
+              97,
+              48,
+              75,
+              48,
+              137,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "力が　みなぎった！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 669,
+      "LabelName": "BTL_STRID_SET_Kizunahenge_E",
+      "LabelHash": -1881222306,
+      "OriginalText": "相手の　{0}に\nきずなの　力が　みなぎった！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "に",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "きずなの　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              6,
+              0,
+              97,
+              48,
+              75,
+              48,
+              137,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "力が　みなぎった！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 672,
       "LabelName": "BTL_STRID_SET_protectpierce",
       "LabelHash": 889368114,
       "OriginalText": "{0}は\n攻撃を　守りきれずに　ダメージを　受けた！",
@@ -59696,7 +60632,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 671,
+      "Index": 673,
       "LabelName": "BTL_STRID_SET_protectpierce_E",
       "LabelHash": -742474562,
       "OriginalText": "相手の　{0}は\n攻撃を　守りきれずに　ダメージを　受けた！",
@@ -59851,7 +60787,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 680,
+      "Index": 682,
       "LabelName": "BTL_STRID_SET_Haisuinozin",
       "LabelHash": -1013405058,
       "OriginalText": "{0}は　はいすいのじんで\n逃げることが　できなくなった！",
@@ -59919,7 +60855,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 681,
+      "Index": 683,
       "LabelName": "BTL_STRID_SET_Haisuinozin_E",
       "LabelHash": 682100678,
       "OriginalText": "相手の　{0}は　はいすいのじんで\n逃げることが　できなくなった！",
@@ -60016,7 +60952,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 688,
+      "Index": 690,
       "LabelName": "BTL_STRID_SET_CourtChange",
       "LabelHash": 1554528238,
       "OriginalText": "{0}は\nおたがいの　場の　効果を　入れ替えた！",
@@ -60172,7 +61108,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 689,
+      "Index": 691,
       "LabelName": "BTL_STRID_SET_CourtChange_E",
       "LabelHash": -1282015646,
       "OriginalText": "相手の　{0}は\nおたがいの　場の　効果を　入れ替えた！",
@@ -60357,7 +61293,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 690,
+      "Index": 692,
       "LabelName": "BTL_STRID_SET_Torabasami",
       "LabelHash": -633787544,
       "OriginalText": "{0}は\nトラバサミに　捕らわれた！",
@@ -60434,7 +61370,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 691,
+      "Index": 693,
       "LabelName": "BTL_STRID_SET_Torabasami_E",
       "LabelHash": -1886710768,
       "OriginalText": "相手の　{0}は\nトラバサミに　捕らわれた！",
@@ -60540,7 +61476,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 692,
+      "Index": 694,
       "LabelName": "BTL_STRID_SET_Takogatame",
       "LabelHash": -1600286823,
       "OriginalText": "{0}は\nたこがためで　逃げられなくなった！",
@@ -60617,7 +61553,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 693,
+      "Index": 695,
       "LabelName": "BTL_STRID_SET_Takogatame_E",
       "LabelHash": -1955467057,
       "OriginalText": "相手の　{0}は\nたこがためで　逃げられなくなった！",
@@ -60723,7 +61659,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 700,
+      "Index": 702,
       "LabelName": "BTL_STRID_SET_DassyutuPack",
       "LabelHash": -1111881466,
       "OriginalText": "{0}は\nだっしゅつパックで　戻っていく！",
@@ -60802,7 +61738,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 701,
+      "Index": 703,
       "LabelName": "BTL_STRID_SET_DassyutuPack_E",
       "LabelHash": 114208310,
       "OriginalText": "相手の　{0}は\nだっしゅつパックで　戻っていく！",
@@ -60910,7 +61846,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 702,
+      "Index": 704,
       "LabelName": "BTL_STRID_SET_Gitai",
       "LabelHash": -1745782679,
       "OriginalText": "{0}は\nタイプが　元に　戻った！",
@@ -61016,7 +61952,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 703,
+      "Index": 705,
       "LabelName": "BTL_STRID_SET_Gitai_E",
       "LabelHash": 1497076891,
       "OriginalText": "相手の　{0}は\nタイプが　元に　戻った！",
@@ -61151,7 +62087,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 704,
+      "Index": 706,
       "LabelName": "BTL_STRID_SET_GShockWave_PP_Reduce",
       "LabelHash": 1915461625,
       "OriginalText": "{0}の\nＰＰが　へった！",
@@ -61203,7 +62139,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 705,
+      "Index": 707,
       "LabelName": "BTL_STRID_SET_GShockWave_PP_Reduce_E",
       "LabelHash": -1899885437,
       "OriginalText": "相手の　{0}の\nＰＰが　へった！",
@@ -61284,7 +62220,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 706,
+      "Index": 708,
       "LabelName": "BTL_STRID_SET_Meteoburasuta",
       "LabelHash": -1632326236,
       "OriginalText": "{0}に\n宇宙の　力が　あふれだす！",
@@ -61387,7 +62323,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 707,
+      "Index": 709,
       "LabelName": "BTL_STRID_SET_Meteoburasuta_E",
       "LabelHash": -1305521392,
       "OriginalText": "相手の　{0}に\n宇宙の　力が　あふれだす！",
@@ -61519,7 +62455,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 708,
+      "Index": 710,
       "LabelName": "BTL_STRID_SET_Porutagaisuto",
       "LabelHash": -575837726,
       "OriginalText": "{0}に\n{1}が　襲いかかる！",
@@ -61610,7 +62546,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 709,
+      "Index": 711,
       "LabelName": "BTL_STRID_SET_Porutagaisuto_E",
       "LabelHash": 832202162,
       "OriginalText": "相手の　{0}に\n{1}が　襲いかかる！",
@@ -61730,7 +62666,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 710,
+      "Index": 712,
       "LabelName": "BTL_STRID_SET_Fushokugasu",
       "LabelHash": -193478250,
       "OriginalText": "{0}は\n{1}の▽\n{2}を　溶かした！",
@@ -61858,7 +62794,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 711,
+      "Index": 713,
       "LabelName": "BTL_STRID_SET_Fushokugasu_2E",
       "LabelHash": -175622106,
       "OriginalText": "{0}は　相手の{1}の\n{2}を　溶かした！",
@@ -61997,7 +62933,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 712,
+      "Index": 714,
       "LabelName": "BTL_STRID_SET_Fushokugasu_E",
       "LabelHash": -449825586,
       "OriginalText": "相手の　{0}は　{1}の\n{2}を　溶かした！",
@@ -62136,7 +63072,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 713,
+      "Index": 715,
       "LabelName": "BTL_STRID_SET_Fushokugasu_E2E",
       "LabelHash": -84082385,
       "OriginalText": "相手の　{0}は\n相手の　{1}の▽\n{2}を　溶かした！",
@@ -62322,7 +63258,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 718,
+      "Index": 720,
       "LabelName": "BTL_STRID_SET_QuickDraw",
       "LabelHash": 293703832,
       "OriginalText": "{0}は　{1}で\n行動が　はやくなった！",
@@ -62417,7 +63353,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 719,
+      "Index": 721,
       "LabelName": "BTL_STRID_SET_QuickDraw_E",
       "LabelHash": -1814808100,
       "OriginalText": "相手の　{0}は　{1}で\n行動が　はやくなった！",
@@ -62541,7 +63477,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 720,
+      "Index": 722,
       "LabelName": "BTL_STRID_SET_FushokugasuMiss",
       "LabelHash": 870554874,
       "OriginalText": "{0}には\nうまく　きまらなかった！！",
@@ -62593,7 +63529,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 721,
+      "Index": 723,
       "LabelName": "BTL_STRID_SET_FushokugasuMiss_E",
       "LabelHash": 155718294,
       "OriginalText": "相手の　{0}には\nうまく　きまらなかった！！",
@@ -62674,7 +63610,479 @@
       "StyleCode": 3
     },
     {
-      "Index": 728,
+      "Index": 724,
+      "LabelName": "BTL_STRID_SET_Sandapurizun_Start",
+      "LabelHash": -1651180652,
+      "OriginalText": "{0}は\n{1}に　閉じこめられた！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              1,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "に　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              104,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "閉じこめられた！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 725,
+      "LabelName": "BTL_STRID_SET_Sandapurizun_Start_2E",
+      "LabelHash": 1307175444,
+      "OriginalText": "{0}は\n相手の　{1}に　閉じこめられた！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              1,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "に　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              104,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "閉じこめられた！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 726,
+      "LabelName": "BTL_STRID_SET_Sandapurizun_Start_E",
+      "LabelHash": 303773528,
+      "OriginalText": "相手の　{0}は\n{1}に　閉じこめられた！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              1,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "に　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              104,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "閉じこめられた！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 727,
+      "LabelName": "BTL_STRID_SET_Sandapurizun_Start_E2E",
+      "LabelHash": -413817161,
+      "OriginalText": "相手の　{0}は\n相手の　{1}に　閉じこめられた！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              1,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "に　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              104,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "閉じこめられた！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 730,
       "LabelName": "BTL_STRID_SET_NemukeWake",
       "LabelHash": 593738048,
       "OriginalText": "{0}の\nねむけが覚めた！",
@@ -62751,7 +64159,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 729,
+      "Index": 731,
       "LabelName": "BTL_STRID_SET_NemukeWake_E",
       "LabelHash": 1727876908,
       "OriginalText": "相手の{0}の\nねむけが覚めた！",
@@ -62857,7 +64265,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 730,
+      "Index": 732,
       "LabelName": "BTL_STRID_SET_NemukeAlready",
       "LabelHash": 1100940944,
       "OriginalText": "{0}は\nすでに　眠たい",
@@ -62936,7 +64344,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 731,
+      "Index": 733,
       "LabelName": "BTL_STRID_SET_NemukeAlready_E",
       "LabelHash": -475245628,
       "OriginalText": "相手の{0}は\nすでに　眠たい",
@@ -63044,7 +64452,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 732,
+      "Index": 734,
       "LabelName": "BTL_STRID_SET_NemukeNoEffect",
       "LabelHash": 1815229238,
       "OriginalText": "{0}は\n眠くならない！",
@@ -63114,7 +64522,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 733,
+      "Index": 735,
       "LabelName": "BTL_STRID_SET_NemukeNoEffect_E",
       "LabelHash": -1268817242,
       "OriginalText": "相手の{0}は\n眠くならない！",
@@ -63213,7 +64621,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 734,
+      "Index": 736,
       "LabelName": "BTL_STRID_SET_NemukeCureWaza",
       "LabelHash": -67057700,
       "OriginalText": "{0}は\n{1}で　ねむけが覚めた！",
@@ -63302,7 +64710,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 735,
+      "Index": 737,
       "LabelName": "BTL_STRID_SET_NemukeCureWaza_E",
       "LabelHash": 1040223216,
       "OriginalText": "相手の{0}は\n{1}で　ねむけが覚めた！",
@@ -63420,7 +64828,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 736,
+      "Index": 738,
       "LabelName": "BTL_STRID_SET_Sosei",
       "LabelHash": 781341420,
       "OriginalText": "{0}は\n復活して　戦えるようになった！",
@@ -63523,7 +64931,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 737,
+      "Index": 739,
       "LabelName": "BTL_STRID_SET_Sosei_E",
       "LabelHash": 962194580,
       "OriginalText": "相手の　{0}は\n復活して　戦えるようになった！",
@@ -63655,7 +65063,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 738,
+      "Index": 740,
       "LabelName": "BTL_STRID_SET_Shiozuke",
       "LabelHash": 357947463,
       "OriginalText": "{0}は\nしおづけに　なった！",
@@ -63707,7 +65115,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 739,
+      "Index": 741,
       "LabelName": "BTL_STRID_SET_Shiozuke_E",
       "LabelHash": -2114475407,
       "OriginalText": "相手の　{0}は\nしおづけに　なった！",
@@ -63788,7 +65196,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 740,
+      "Index": 742,
       "LabelName": "BTL_STRID_SET_ShippoKiri",
       "LabelHash": 1732491519,
       "OriginalText": "{0}は\nしっぽを　切って　みがわりにした！",
@@ -63865,7 +65273,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 741,
+      "Index": 743,
       "LabelName": "BTL_STRID_SET_ShippoKiri_E",
       "LabelHash": 295805433,
       "OriginalText": "相手の　{0}は\nしっぽを　切って　みがわりにした！",
@@ -63971,7 +65379,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 742,
+      "Index": 744,
       "LabelName": "BTL_STRID_SET_DeochiGag",
       "LabelHash": 523749506,
       "OriginalText": "{0}は\nさむい　ギャグを　かました！",
@@ -64023,7 +65431,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 743,
+      "Index": 745,
       "LabelName": "BTL_STRID_SET_DeochiGag_E",
       "LabelHash": 2100084242,
       "OriginalText": "相手の　{0}は\nさむい　ギャグを　かました！",
@@ -64104,7 +65512,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 744,
+      "Index": 746,
       "LabelName": "BTL_STRID_SET_DenkouSougeki",
       "LabelHash": -726784212,
       "OriginalText": "{0}は\n電気を　使いきった！",
@@ -64203,7 +65611,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 745,
+      "Index": 747,
       "LabelName": "BTL_STRID_SET_DenkouSougeki_E",
       "LabelHash": -660633512,
       "OriginalText": "相手の　{0}は\n電気を　使いきった！",
@@ -64331,7 +65739,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 750,
+      "Index": 752,
       "LabelName": "BTL_STRID_SET_MightyChange",
       "LabelHash": -472388429,
       "OriginalText": "{0}は\n変身して　帰ってきた！",
@@ -64432,7 +65840,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 751,
+      "Index": 753,
       "LabelName": "BTL_STRID_SET_MightyChange_E",
       "LabelHash": 905441557,
       "OriginalText": "相手の　{0}は\n変身して　帰ってきた！",
@@ -64562,7 +65970,214 @@
       "StyleCode": 3
     },
     {
-      "Index": 778,
+      "Index": 754,
+      "LabelName": "BTL_STRID_SET_ShireiTou",
+      "LabelHash": -1576391287,
+      "OriginalText": "{0}は　しれいとう　として\n{1}に　飲みこまれた！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は　しれいとう　として",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              1,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "に　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              110,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "飲みこまれた！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 755,
+      "LabelName": "BTL_STRID_SET_ShireiTou_E",
+      "LabelHash": 1010873723,
+      "OriginalText": "相手の　{0}は　しれいとう　として\n{1}に　飲みこまれた！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は　しれいとう　として",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              1,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "に　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              110,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "飲みこまれた！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 780,
       "LabelName": "BTL_STRID_SET_SouDaisho",
       "LabelHash": 2117476958,
       "OriginalText": "{0}は\n倒された　仲間から　力を　もらった！",
@@ -64690,7 +66305,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 779,
+      "Index": 781,
       "LabelName": "BTL_STRID_SET_SouDaisho_E",
       "LabelHash": 2104994374,
       "OriginalText": "相手の　{0}は\n倒された　仲間から　力を　もらった！",
@@ -64847,7 +66462,258 @@
       "StyleCode": 3
     },
     {
-      "Index": 787,
+      "Index": 782,
+      "LabelName": "BTL_STRID_SET_SynchroPower",
+      "LabelHash": -1313357200,
+      "OriginalText": "{0}は\n味方の　能力変化を　コピーした！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              127,
+              48,
+              75,
+              48,
+              95,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "味方の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              8,
+              0,
+              16,
+              0,
+              110,
+              48,
+              70,
+              48,
+              138,
+              48,
+              135,
+              48,
+              79,
+              48,
+              120,
+              48,
+              147,
+              48,
+              75,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "能力変化を　コピーした！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 783,
+      "LabelName": "BTL_STRID_SET_SynchroPower_E",
+      "LabelHash": 1457294348,
+      "OriginalText": "相手の　{0}は\n味方の　能力変化を　コピーした！",
+      "TextInfos": [
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              127,
+              48,
+              75,
+              48,
+              95,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "味方の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              8,
+              0,
+              16,
+              0,
+              110,
+              48,
+              70,
+              48,
+              138,
+              48,
+              135,
+              48,
+              79,
+              48,
+              120,
+              48,
+              147,
+              48,
+              75,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "能力変化を　コピーした！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 789,
       "LabelName": "BTL_STRID_SET_MonomaneHerb",
       "LabelHash": 1631293052,
       "OriginalText": "{0}は　ものまねハーブを　使って\n相手の　能力変化を　まねした！",
@@ -64985,7 +66851,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 788,
+      "Index": 790,
       "LabelName": "BTL_STRID_SET_MonomaneHerb_E",
       "LabelHash": 202735228,
       "OriginalText": "相手の　{0}は　ものまねハーブを　使って\n相手の　能力変化を　まねした！",
@@ -65152,7 +67018,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 807,
+      "Index": 809,
       "LabelName": "BTL_STRID_SET_MotenashiNoKokoro",
       "LabelHash": 270402993,
       "OriginalText": "{0}が　たてた　お茶を\n{1}は　飲みほした！",
@@ -65268,7 +67134,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 808,
+      "Index": 810,
       "LabelName": "BTL_STRID_SET_MotenashiNoKokoro_E",
       "LabelHash": 2067461871,
       "OriginalText": "相手の　{0}が　たてた　お茶を\n{1}は　飲みほした！",
@@ -65413,7 +67279,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 817,
+      "Index": 819,
       "LabelName": "BTL_STRID_SET_MitsuMamire",
       "LabelHash": -2112481506,
       "OriginalText": "{0}は\nあめまみれに　なった！",
@@ -65465,7 +67331,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 818,
+      "Index": 820,
       "LabelName": "BTL_STRID_SET_MitsuMamire_E",
       "LabelHash": -2014049806,
       "OriginalText": "相手の　{0}は\nあめまみれに　なった！",
@@ -65546,7 +67412,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 819,
+      "Index": 821,
       "LabelName": "BTL_STRID_SET_kanronamitu",
       "LabelHash": 1905752920,
       "OriginalText": "{0}の　ミツから\nあまいかおりが　ただよっている！",
@@ -65598,7 +67464,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 820,
+      "Index": 822,
       "LabelName": "BTL_STRID_SET_kanronamitu_E",
       "LabelHash": 2074694620,
       "OriginalText": "相手の　{0}の　ミツから\nあまいかおりが　ただよっている！",
@@ -65679,7 +67545,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 821,
+      "Index": 823,
       "LabelName": "BTL_STRID_SET_TyoudenkiHou",
       "LabelHash": 135710475,
       "OriginalText": "{0}は\n電気を　吸収した！",
@@ -65786,7 +67652,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 822,
+      "Index": 824,
       "LabelName": "BTL_STRID_SET_TyoudenkiHou_E",
       "LabelHash": 2031887229,
       "OriginalText": "相手の　{0}は\n電気を　吸収した！",
@@ -65922,7 +67788,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 823,
+      "Index": 825,
       "LabelName": "BTL_STRID_SET_KimaguLaser",
       "LabelHash": 1990380080,
       "OriginalText": "{0}は　本気を　出した！",
@@ -66010,7 +67876,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 827,
+      "Index": 829,
       "LabelName": "BTL_STRID_SET_RankupLv1_1_P_syn",
       "LabelHash": 1739830381,
       "OriginalText": "{0}の\n{4}が　上がった！",
@@ -66099,7 +67965,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 828,
+      "Index": 830,
       "LabelName": "BTL_STRID_SET_RankupLv1_2_P_syn",
       "LabelHash": 1739802638,
       "OriginalText": "{0}の\n{4}　{5}が　上がった！",
@@ -66209,7 +68075,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 829,
+      "Index": 831,
       "LabelName": "BTL_STRID_SET_RankupLv1_3_P_syn",
       "LabelHash": 1739762607,
       "OriginalText": "{0}の　{4}\n{5}　{6}が　上がった！",
@@ -66331,7 +68197,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 830,
+      "Index": 832,
       "LabelName": "BTL_STRID_SET_RankupLv1_4_P_syn",
       "LabelHash": 1739726672,
       "OriginalText": "{0}の\n{4}　{5}　{6}▽\n{7}が　上がった！",
@@ -66492,7 +68358,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 831,
+      "Index": 833,
       "LabelName": "BTL_STRID_SET_RankupLv1_5_P_syn",
       "LabelHash": 1739686641,
       "OriginalText": "{0}の\n{4}　{5}　{6}▽\n{7}　{8}が　上がった！",
@@ -66674,7 +68540,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 832,
+      "Index": 834,
       "LabelName": "BTL_STRID_SET_RankupLv2_1_P_syn",
       "LabelHash": 1743246446,
       "OriginalText": "{0}の\n{4}が　ぐーんと上がった！",
@@ -66763,7 +68629,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 833,
+      "Index": 835,
       "LabelName": "BTL_STRID_SET_RankupLv2_2_P_syn",
       "LabelHash": 1743142989,
       "OriginalText": "{0}の\n{4}　{5}が▽\nぐーんと上がった！",
@@ -66900,7 +68766,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 834,
+      "Index": 836,
       "LabelName": "BTL_STRID_SET_RankupLv2_3_P_syn",
       "LabelHash": 1743313964,
       "OriginalText": "{0}の\n{4}　{5}　{6}が▽\nぐーんと上がった！",
@@ -67058,7 +68924,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 835,
+      "Index": 837,
       "LabelName": "BTL_STRID_SET_RankupLv2_4_P_syn",
       "LabelHash": 1743210259,
       "OriginalText": "{0}の\n{4}　{5}　{6}▽\n{7}が　ぐーんと上がった！",
@@ -67219,7 +69085,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 836,
+      "Index": 838,
       "LabelName": "BTL_STRID_SET_RankupLv2_5_P_syn",
       "LabelHash": 1743102706,
       "OriginalText": "{0}の\n{4}　{5}　{6}▼\n{7}　{8}が\nぐーんと上がった！",
@@ -67419,7 +69285,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 837,
+      "Index": 839,
       "LabelName": "BTL_STRID_SET_RankupLv3_1_P_syn",
       "LabelHash": 1742206319,
       "OriginalText": "{0}の\n{4}が　ぐぐーんと上がった！",
@@ -67508,7 +69374,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 838,
+      "Index": 840,
       "LabelName": "BTL_STRID_SET_RankupLv3_2_P_syn",
       "LabelHash": 1742026636,
       "OriginalText": "{0}の\n{4}　{5}が▽\nぐぐーんと上がった！",
@@ -67645,7 +69511,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 839,
+      "Index": 841,
       "LabelName": "BTL_STRID_SET_RankupLv3_3_P_syn",
       "LabelHash": 1741995053,
       "OriginalText": "{0}の\n{4}　{5}　{6}が▽\nぐぐーんと上がった！",
@@ -67803,7 +69669,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 840,
+      "Index": 842,
       "LabelName": "BTL_STRID_SET_RankupLv3_4_P_syn",
       "LabelHash": 1742094162,
       "OriginalText": "{0}の\n{4}　{5}　{6}▽\n{7}が　ぐぐーんと上がった！",
@@ -67964,7 +69830,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 841,
+      "Index": 843,
       "LabelName": "BTL_STRID_SET_RankupLv3_5_P_syn",
       "LabelHash": 1742062579,
       "OriginalText": "{0}の\n{4}　{5}　{6}▼\n{7}　{8}が\nぐぐーんと上がった！",
@@ -68164,7 +70030,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 842,
+      "Index": 844,
       "LabelName": "BTL_STRID_SET_RankdownLv1_1_P_syn",
       "LabelHash": -1352030680,
       "OriginalText": "{0}の\n{4}が　下がった！",
@@ -68253,7 +70119,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 843,
+      "Index": 845,
       "LabelName": "BTL_STRID_SET_RankdownLv1_2_P_syn",
       "LabelHash": -1352210363,
       "OriginalText": "{0}の\n{4}　{5}が　下がった！",
@@ -68363,7 +70229,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 844,
+      "Index": 846,
       "LabelName": "BTL_STRID_SET_RankdownLv1_3_P_syn",
       "LabelHash": -1352241946,
       "OriginalText": "{0}の　{4}\n{5}　{6}が　下がった！",
@@ -68485,7 +70351,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 845,
+      "Index": 847,
       "LabelName": "BTL_STRID_SET_RankdownLv1_4_P_syn",
       "LabelHash": -1351855357,
       "OriginalText": "{0}の\n{4}　{5}　{6}▽\n{7}が　下がった！",
@@ -68646,7 +70512,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 846,
+      "Index": 848,
       "LabelName": "BTL_STRID_SET_RankdownLv1_5_P_syn",
       "LabelHash": -1351886940,
       "OriginalText": "{0}の\n{4}　{5}　{6}▽\n{7}　{8}が　下がった！",
@@ -68828,7 +70694,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 847,
+      "Index": 849,
       "LabelName": "BTL_STRID_SET_RankdownLv2_1_P_syn",
       "LabelHash": -1353358043,
       "OriginalText": "{0}の\n{4}が　がくっと下がった！",
@@ -68917,7 +70783,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 848,
+      "Index": 850,
       "LabelName": "BTL_STRID_SET_RankdownLv2_2_P_syn",
       "LabelHash": -1353326456,
       "OriginalText": "{0}の\n{4}　{5}が▽\nがくっと下がった！",
@@ -69054,7 +70920,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 849,
+      "Index": 851,
       "LabelName": "BTL_STRID_SET_RankdownLv2_3_P_syn",
       "LabelHash": -1353147033,
       "OriginalText": "{0}の\n{4}　{5}　{6}が▽\nがくっと下がった！",
@@ -69212,7 +71078,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 850,
+      "Index": 852,
       "LabelName": "BTL_STRID_SET_RankdownLv2_4_P_syn",
       "LabelHash": -1353115198,
       "OriginalText": "{0}の\n{4}　{5}　{6}▽\n{7}が　がくっと下がった！",
@@ -69373,7 +71239,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 851,
+      "Index": 853,
       "LabelName": "BTL_STRID_SET_RankdownLv2_5_P_syn",
       "LabelHash": -1353214303,
       "OriginalText": "{0}の\n{4}　{5}　{6}▼\n{7}　{8}が\nがくっと下がった！",
@@ -69573,7 +71439,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 852,
+      "Index": 854,
       "LabelName": "BTL_STRID_SET_RankdownLv3_1_P_syn",
       "LabelHash": -1354406618,
       "OriginalText": "{0}の\n{4}が　がくーんと下がった！",
@@ -69662,7 +71528,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 853,
+      "Index": 855,
       "LabelName": "BTL_STRID_SET_RankdownLv3_2_P_syn",
       "LabelHash": -1354434361,
       "OriginalText": "{0}の\n{4}　{5}が▽\nがくーんと下がった！",
@@ -69799,7 +71665,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 854,
+      "Index": 856,
       "LabelName": "BTL_STRID_SET_RankdownLv3_3_P_syn",
       "LabelHash": -1354474392,
       "OriginalText": "{0}の\n{4}　{5}　{6}が▽\nがくーんと下がった！",
@@ -69957,7 +71823,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 855,
+      "Index": 857,
       "LabelName": "BTL_STRID_SET_RankdownLv3_4_P_syn",
       "LabelHash": -1354222847,
       "OriginalText": "{0}の\n{4}　{5}　{6}▽\n{7}が　がくーんと下がった！",
@@ -70118,7 +71984,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 856,
+      "Index": 858,
       "LabelName": "BTL_STRID_SET_RankdownLv3_5_P_syn",
       "LabelHash": -1354262878,
       "OriginalText": "{0}の\n{4}　{5}　{6}▼\n{7}　{8}が\nがくーんと下がった！",
@@ -70318,7 +72184,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 857,
+      "Index": 859,
       "LabelName": "BTL_STRID_SET_RankupMax_1_P_syn",
       "LabelHash": -1294486496,
       "OriginalText": "{0}の\n{4}は　もう　上がらない！",
@@ -70407,7 +72273,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 858,
+      "Index": 860,
       "LabelName": "BTL_STRID_SET_RankupMax_2_P_syn",
       "LabelHash": -1294383039,
       "OriginalText": "{0}の\n{4}　{5}は▽\nもう　上がらない！",
@@ -70544,7 +72410,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 859,
+      "Index": 861,
       "LabelName": "BTL_STRID_SET_RankupMax_3_P_syn",
       "LabelHash": -1294275486,
       "OriginalText": "{0}の\n{4}　{5}　{6}は▽\nもう　上がらない！",
@@ -70702,7 +72568,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 860,
+      "Index": 862,
       "LabelName": "BTL_STRID_SET_RankupMax_4_P_syn",
       "LabelHash": -1294459261,
       "OriginalText": "{0}の\n{4}　{5}　{6}▽\n{7}は　もう　上がらない！",
@@ -70863,7 +72729,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 861,
+      "Index": 863,
       "LabelName": "BTL_STRID_SET_RankupMax_5_P_syn",
       "LabelHash": -1294630236,
       "OriginalText": "{0}の\n{4}　{5}　{6}▼\n{7}　{8}は\nもう　上がらない！",
@@ -71063,7 +72929,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 862,
+      "Index": 864,
       "LabelName": "BTL_STRID_SET_RankdownMin_1_P_syn",
       "LabelHash": 1435898259,
       "OriginalText": "{0}の\n{4}は　もう　下がらない！",
@@ -71152,7 +73018,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 863,
+      "Index": 865,
       "LabelName": "BTL_STRID_SET_RankdownMin_2_P_syn",
       "LabelHash": 1436001716,
       "OriginalText": "{0}の\n{4}　{5}は▽\nもう　下がらない！",
@@ -71289,7 +73155,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 864,
+      "Index": 866,
       "LabelName": "BTL_STRID_SET_RankdownMin_3_P_syn",
       "LabelHash": 1436109269,
       "OriginalText": "{0}の\n{4}　{5}　{6}は▽\nもう　下がらない！",
@@ -71447,7 +73313,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 865,
+      "Index": 867,
       "LabelName": "BTL_STRID_SET_RankdownMin_4_P_syn",
       "LabelHash": 1435925494,
       "OriginalText": "{0}の\n{4}　{5}　{6}▽\n{7}は　もう　下がらない！",
@@ -71608,7 +73474,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 866,
+      "Index": 868,
       "LabelName": "BTL_STRID_SET_RankdownMin_5_P_syn",
       "LabelHash": 1435754519,
       "OriginalText": "{0}の\n{4}　{5}　{6}▼\n{7}　{8}は\nもう　下がらない！",
@@ -71808,7 +73674,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 867,
+      "Index": 869,
       "LabelName": "BTL_STRID_SET_RankupLv1_1_PP_syn",
       "LabelHash": 902745485,
       "OriginalText": "{0}と　{1}の\n{4}が　上がった！",
@@ -71918,7 +73784,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 868,
+      "Index": 870,
       "LabelName": "BTL_STRID_SET_RankupLv1_2_PP_syn",
       "LabelHash": 902717996,
       "OriginalText": "{0}と　{1}の\n{4}　{5}が　上がった！",
@@ -72049,7 +73915,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 869,
+      "Index": 871,
       "LabelName": "BTL_STRID_SET_RankupLv1_3_PP_syn",
       "LabelHash": 902677963,
       "OriginalText": "{0}と　{1}の　{4}\n{5}　{6}が　上がった！",
@@ -72192,7 +74058,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 870,
+      "Index": 872,
       "LabelName": "BTL_STRID_SET_RankupLv1_4_PP_syn",
       "LabelHash": 902642290,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▽\n{7}が　上がった！",
@@ -72374,7 +74240,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 871,
+      "Index": 873,
       "LabelName": "BTL_STRID_SET_RankupLv1_5_PP_syn",
       "LabelHash": 902602001,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▽\n{7}　{8}が　上がった！",
@@ -72577,7 +74443,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 872,
+      "Index": 874,
       "LabelName": "BTL_STRID_SET_RankupLv2_1_PP_syn",
       "LabelHash": 906163788,
       "OriginalText": "{0}と　{1}の\n{4}が　ぐーんと上がった！",
@@ -72687,7 +74553,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 873,
+      "Index": 875,
       "LabelName": "BTL_STRID_SET_RankupLv2_2_PP_syn",
       "LabelHash": 906060333,
       "OriginalText": "{0}と　{1}の\n{4}　{5}が▽\nぐーんと上がった！",
@@ -72845,7 +74711,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 874,
+      "Index": 876,
       "LabelName": "BTL_STRID_SET_RankupLv2_3_PP_syn",
       "LabelHash": 906231310,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}が▽\nぐーんと上がった！",
@@ -73024,7 +74890,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 875,
+      "Index": 877,
       "LabelName": "BTL_STRID_SET_RankupLv2_4_PP_syn",
       "LabelHash": 906128111,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▽\n{7}が　ぐーんと上がった！",
@@ -73206,7 +75072,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 876,
+      "Index": 878,
       "LabelName": "BTL_STRID_SET_RankupLv2_5_PP_syn",
       "LabelHash": 906020304,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▼\n{7}　{8}が\nぐーんと上がった！",
@@ -73427,7 +75293,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 877,
+      "Index": 879,
       "LabelName": "BTL_STRID_SET_RankupLv3_1_PP_syn",
       "LabelHash": 905121419,
       "OriginalText": "{0}と　{1}の\n{4}が　ぐぐーんと上がった！",
@@ -73537,7 +75403,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 878,
+      "Index": 880,
       "LabelName": "BTL_STRID_SET_RankupLv3_2_PP_syn",
       "LabelHash": 904941998,
       "OriginalText": "{0}と　{1}の\n{4}　{5}が▽\nぐぐーんと上がった！",
@@ -73695,7 +75561,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 879,
+      "Index": 881,
       "LabelName": "BTL_STRID_SET_RankupLv3_3_PP_syn",
       "LabelHash": 904910413,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}が▽\nぐぐーんと上がった！",
@@ -73874,7 +75740,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 880,
+      "Index": 882,
       "LabelName": "BTL_STRID_SET_RankupLv3_4_PP_syn",
       "LabelHash": 905009776,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▽\n{7}が　ぐぐーんと上がった！",
@@ -74056,7 +75922,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 881,
+      "Index": 883,
       "LabelName": "BTL_STRID_SET_RankupLv3_5_PP_syn",
       "LabelHash": 904977935,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▼\n{7}　{8}が\nぐぐーんと上がった！",
@@ -74277,7 +76143,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 882,
+      "Index": 884,
       "LabelName": "BTL_STRID_SET_RankdownLv1_1_PP_syn",
       "LabelHash": -253328614,
       "OriginalText": "{0}と　{1}の\n{4}が　下がった！",
@@ -74387,7 +76253,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 883,
+      "Index": 885,
       "LabelName": "BTL_STRID_SET_RankdownLv1_2_PP_syn",
       "LabelHash": -253508035,
       "OriginalText": "{0}と　{1}の\n{4}　{5}が　下がった！",
@@ -74518,7 +76384,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 884,
+      "Index": 886,
       "LabelName": "BTL_STRID_SET_RankdownLv1_3_PP_syn",
       "LabelHash": -253539620,
       "OriginalText": "{0}と　{1}の　{4}\n{5}　{6}が　下がった！",
@@ -74661,7 +76527,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 885,
+      "Index": 887,
       "LabelName": "BTL_STRID_SET_RankdownLv1_4_PP_syn",
       "LabelHash": -253153289,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▽\n{7}が　下がった！",
@@ -74843,7 +76709,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 886,
+      "Index": 888,
       "LabelName": "BTL_STRID_SET_RankdownLv1_5_PP_syn",
       "LabelHash": -253185130,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▽\n{7}　{8}が　下がった！",
@@ -75046,7 +76912,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 887,
+      "Index": 889,
       "LabelName": "BTL_STRID_SET_RankdownLv2_1_PP_syn",
       "LabelHash": -254653731,
       "OriginalText": "{0}と　{1}の\n{4}が　がくっと下がった！",
@@ -75156,7 +77022,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 888,
+      "Index": 890,
       "LabelName": "BTL_STRID_SET_RankdownLv2_2_PP_syn",
       "LabelHash": -254622150,
       "OriginalText": "{0}と　{1}の\n{4}　{5}が▽\nがくっと下がった！",
@@ -75314,7 +77180,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 889,
+      "Index": 891,
       "LabelName": "BTL_STRID_SET_RankdownLv2_3_PP_syn",
       "LabelHash": -254442725,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}が▽\nがくっと下がった！",
@@ -75493,7 +77359,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 890,
+      "Index": 892,
       "LabelName": "BTL_STRID_SET_RankdownLv2_4_PP_syn",
       "LabelHash": -254410888,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▽\n{7}が　がくっと下がった！",
@@ -75675,7 +77541,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 891,
+      "Index": 893,
       "LabelName": "BTL_STRID_SET_RankdownLv2_5_PP_syn",
       "LabelHash": -254510247,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▼\n{7}　{8}が\nがくっと下がった！",
@@ -75896,7 +77762,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 892,
+      "Index": 894,
       "LabelName": "BTL_STRID_SET_RankdownLv3_1_PP_syn",
       "LabelHash": -255704548,
       "OriginalText": "{0}と　{1}の\n{4}が　がくーんと下がった！",
@@ -76006,7 +77872,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 893,
+      "Index": 895,
       "LabelName": "BTL_STRID_SET_RankdownLv3_2_PP_syn",
       "LabelHash": -255732037,
       "OriginalText": "{0}と　{1}の\n{4}　{5}が▽\nがくーんと下がった！",
@@ -76164,7 +78030,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 894,
+      "Index": 896,
       "LabelName": "BTL_STRID_SET_RankdownLv3_3_PP_syn",
       "LabelHash": -255772070,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}が▽\nがくーんと下がった！",
@@ -76343,7 +78209,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 895,
+      "Index": 897,
       "LabelName": "BTL_STRID_SET_RankdownLv3_4_PP_syn",
       "LabelHash": -255520775,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▽\n{7}が　がくーんと下がった！",
@@ -76525,7 +78391,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 896,
+      "Index": 898,
       "LabelName": "BTL_STRID_SET_RankdownLv3_5_PP_syn",
       "LabelHash": -255561064,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▼\n{7}　{8}が\nがくーんと下がった！",
@@ -76746,7 +78612,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 897,
+      "Index": 899,
       "LabelName": "BTL_STRID_SET_RankupMax_1_PP_syn",
       "LabelHash": -1787556302,
       "OriginalText": "{0}と　{1}の\n{4}は　もう　上がらない！",
@@ -76856,7 +78722,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 898,
+      "Index": 900,
       "LabelName": "BTL_STRID_SET_RankupMax_2_PP_syn",
       "LabelHash": -1787452847,
       "OriginalText": "{0}と　{1}の\n{4}　{5}は▽\nもう　上がらない！",
@@ -77014,7 +78880,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 899,
+      "Index": 901,
       "LabelName": "BTL_STRID_SET_RankupMax_3_PP_syn",
       "LabelHash": -1787345040,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}は▽\nもう　上がらない！",
@@ -77193,7 +79059,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 900,
+      "Index": 902,
       "LabelName": "BTL_STRID_SET_RankupMax_4_PP_syn",
       "LabelHash": -1787528809,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▽\n{7}は　もう　上がらない！",
@@ -77375,7 +79241,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 901,
+      "Index": 903,
       "LabelName": "BTL_STRID_SET_RankupMax_5_PP_syn",
       "LabelHash": -1787699786,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▼\n{7}　{8}は\nもう　上がらない！",
@@ -77596,7 +79462,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 902,
+      "Index": 904,
       "LabelName": "BTL_STRID_SET_RankdownMin_1_PP_syn",
       "LabelHash": -994590593,
       "OriginalText": "{0}と　{1}の\n{4}は　もう　下がらない！",
@@ -77706,7 +79572,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 903,
+      "Index": 905,
       "LabelName": "BTL_STRID_SET_RankdownMin_2_PP_syn",
       "LabelHash": -994487138,
       "OriginalText": "{0}と　{1}の\n{4}　{5}は▽\nもう　下がらない！",
@@ -77864,7 +79730,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 904,
+      "Index": 906,
       "LabelName": "BTL_STRID_SET_RankdownMin_3_PP_syn",
       "LabelHash": -994379331,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}は▽\nもう　下がらない！",
@@ -78043,7 +79909,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 905,
+      "Index": 907,
       "LabelName": "BTL_STRID_SET_RankdownMin_4_PP_syn",
       "LabelHash": -994563100,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▽\n{7}は　もう　下がらない！",
@@ -78225,7 +80091,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 906,
+      "Index": 908,
       "LabelName": "BTL_STRID_SET_RankdownMin_5_PP_syn",
       "LabelHash": -994734077,
       "OriginalText": "{0}と　{1}の\n{4}　{5}　{6}▼\n{7}　{8}は\nもう　下がらない！",
@@ -78446,7 +80312,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 907,
+      "Index": 909,
       "LabelName": "BTL_STRID_SET_RankupLv1_1_E_syn",
       "LabelHash": 1739808448,
       "OriginalText": "相手の　{0}の\n{4}が　上がった！",
@@ -78564,7 +80430,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 908,
+      "Index": 910,
       "LabelName": "BTL_STRID_SET_RankupLv1_2_E_syn",
       "LabelHash": 1739774691,
       "OriginalText": "相手の　{0}の\n{4}　{5}が　上がった！",
@@ -78703,7 +80569,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 909,
+      "Index": 911,
       "LabelName": "BTL_STRID_SET_RankupLv1_3_E_syn",
       "LabelHash": 1739740930,
       "OriginalText": "相手の　{0}の　{4}\n{5}　{6}が　上がった！",
@@ -78854,7 +80720,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 910,
+      "Index": 912,
       "LabelName": "BTL_STRID_SET_RankupLv1_4_E_syn",
       "LabelHash": 1739707165,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▽\n{7}が　上がった！",
@@ -79044,7 +80910,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 911,
+      "Index": 913,
       "LabelName": "BTL_STRID_SET_RankupLv1_5_E_syn",
       "LabelHash": 1739673404,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▽\n{7}　{8}が　上がった！",
@@ -79255,7 +81121,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 912,
+      "Index": 914,
       "LabelName": "BTL_STRID_SET_RankupLv2_1_E_syn",
       "LabelHash": 1743226691,
       "OriginalText": "相手の　{0}の\n{4}が　ぐーんと上がった！",
@@ -79373,7 +81239,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 913,
+      "Index": 915,
       "LabelName": "BTL_STRID_SET_RankupLv2_2_E_syn",
       "LabelHash": 1743121056,
       "OriginalText": "相手の　{0}の\n{4}　{5}が▽\nぐーんと上がった！",
@@ -79539,7 +81405,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 914,
+      "Index": 916,
       "LabelName": "BTL_STRID_SET_RankupLv2_3_E_syn",
       "LabelHash": 1743294465,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}が▽\nぐーんと上がった！",
@@ -79726,7 +81592,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 915,
+      "Index": 917,
       "LabelName": "BTL_STRID_SET_RankupLv2_4_E_syn",
       "LabelHash": 1743197278,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▽\n{7}が　ぐーんと上がった！",
@@ -79916,7 +81782,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 916,
+      "Index": 918,
       "LabelName": "BTL_STRID_SET_RankupLv2_5_E_syn",
       "LabelHash": 1743091647,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▼\n{7}　{8}が\nぐーんと上がった！",
@@ -80145,7 +82011,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 917,
+      "Index": 919,
       "LabelName": "BTL_STRID_SET_RankupLv3_1_E_syn",
       "LabelHash": 1742184386,
       "OriginalText": "相手の　{0}の\n{4}が　ぐぐーんと上がった！",
@@ -80263,7 +82129,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 918,
+      "Index": 920,
       "LabelName": "BTL_STRID_SET_RankupLv3_2_E_syn",
       "LabelHash": 1742007137,
       "OriginalText": "相手の　{0}の\n{4}　{5}が▽\nぐぐーんと上がった！",
@@ -80429,7 +82295,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 919,
+      "Index": 921,
       "LabelName": "BTL_STRID_SET_RankupLv3_3_E_syn",
       "LabelHash": 1741973376,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}が▽\nぐぐーんと上がった！",
@@ -80616,7 +82482,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 920,
+      "Index": 922,
       "LabelName": "BTL_STRID_SET_RankupLv3_4_E_syn",
       "LabelHash": 1742083103,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▽\n{7}が　ぐぐーんと上がった！",
@@ -80806,7 +82672,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 921,
+      "Index": 923,
       "LabelName": "BTL_STRID_SET_RankupLv3_5_E_syn",
       "LabelHash": 1742049342,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▼\n{7}　{8}が\nぐぐーんと上がった！",
@@ -81035,7 +82901,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 922,
+      "Index": 924,
       "LabelName": "BTL_STRID_SET_RankdownLv1_1_E_syn",
       "LabelHash": -1352043917,
       "OriginalText": "相手の　{0}の\n{4}が　下がった！",
@@ -81153,7 +83019,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 923,
+      "Index": 925,
       "LabelName": "BTL_STRID_SET_RankdownLv1_2_E_syn",
       "LabelHash": -1352221166,
       "OriginalText": "相手の　{0}の\n{4}　{5}が　下がった！",
@@ -81292,7 +83158,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 924,
+      "Index": 926,
       "LabelName": "BTL_STRID_SET_RankdownLv1_3_E_syn",
       "LabelHash": -1352254927,
       "OriginalText": "相手の　{0}の　{4}\n{5}　{6}が　下がった！",
@@ -81443,7 +83309,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 925,
+      "Index": 927,
       "LabelName": "BTL_STRID_SET_RankdownLv1_4_E_syn",
       "LabelHash": -1351875112,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▽\n{7}が　下がった！",
@@ -81633,7 +83499,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 926,
+      "Index": 928,
       "LabelName": "BTL_STRID_SET_RankdownLv1_5_E_syn",
       "LabelHash": -1351908873,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▽\n{7}　{8}が　下がった！",
@@ -81844,7 +83710,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 927,
+      "Index": 929,
       "LabelName": "BTL_STRID_SET_RankdownLv2_1_E_syn",
       "LabelHash": -1353369102,
       "OriginalText": "相手の　{0}の\n{4}が　がくっと下がった！",
@@ -81962,7 +83828,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 928,
+      "Index": 930,
       "LabelName": "BTL_STRID_SET_RankdownLv2_2_E_syn",
       "LabelHash": -1353331245,
       "OriginalText": "相手の　{0}の\n{4}　{5}が▽\nがくっと下がった！",
@@ -82128,7 +83994,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 929,
+      "Index": 931,
       "LabelName": "BTL_STRID_SET_RankdownLv2_3_E_syn",
       "LabelHash": -1353157836,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}が▽\nがくっと下がった！",
@@ -82315,7 +84181,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 930,
+      "Index": 932,
       "LabelName": "BTL_STRID_SET_RankdownLv2_4_E_syn",
       "LabelHash": -1353128427,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▽\n{7}が　がくっと下がった！",
@@ -82505,7 +84371,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 931,
+      "Index": 933,
       "LabelName": "BTL_STRID_SET_RankdownLv2_5_E_syn",
       "LabelHash": -1353234058,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▼\n{7}　{8}が\nがくっと下がった！",
@@ -82734,7 +84600,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 932,
+      "Index": 934,
       "LabelName": "BTL_STRID_SET_RankdownLv3_1_E_syn",
       "LabelHash": -1354419855,
       "OriginalText": "相手の　{0}の\n{4}が　がくーんと下がった！",
@@ -82852,7 +84718,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 933,
+      "Index": 935,
       "LabelName": "BTL_STRID_SET_RankdownLv3_2_E_syn",
       "LabelHash": -1354453612,
       "OriginalText": "相手の　{0}の\n{4}　{5}が▽\nがくーんと下がった！",
@@ -83018,7 +84884,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 934,
+      "Index": 936,
       "LabelName": "BTL_STRID_SET_RankdownLv3_3_E_syn",
       "LabelHash": -1354487373,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}が▽\nがくーんと下がった！",
@@ -83205,7 +85071,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 935,
+      "Index": 937,
       "LabelName": "BTL_STRID_SET_RankdownLv3_4_E_syn",
       "LabelHash": -1354251050,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▽\n{7}が　がくーんと下がった！",
@@ -83395,7 +85261,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 936,
+      "Index": 938,
       "LabelName": "BTL_STRID_SET_RankdownLv3_5_E_syn",
       "LabelHash": -1354284811,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▼\n{7}　{8}が\nがくーんと下がった！",
@@ -83624,7 +85490,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 937,
+      "Index": 939,
       "LabelName": "BTL_STRID_SET_RankupMax_1_E_syn",
       "LabelHash": -1294508429,
       "OriginalText": "相手の　{0}の\n{4}は　もう　上がらない！",
@@ -83742,7 +85608,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 938,
+      "Index": 940,
       "LabelName": "BTL_STRID_SET_RankupMax_2_E_syn",
       "LabelHash": -1294402794,
       "OriginalText": "相手の　{0}の\n{4}　{5}は▽\nもう　上がらない！",
@@ -83908,7 +85774,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 939,
+      "Index": 941,
       "LabelName": "BTL_STRID_SET_RankupMax_3_E_syn",
       "LabelHash": -1294297163,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}は▽\nもう　上がらない！",
@@ -84095,7 +85961,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 940,
+      "Index": 942,
       "LabelName": "BTL_STRID_SET_RankupMax_4_E_syn",
       "LabelHash": -1294470064,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▽\n{7}は　もう　上がらない！",
@@ -84285,7 +86151,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 941,
+      "Index": 943,
       "LabelName": "BTL_STRID_SET_RankupMax_5_E_syn",
       "LabelHash": -1294643473,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▼\n{7}　{8}は\nもう　上がらない！",
@@ -84514,7 +86380,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 942,
+      "Index": 944,
       "LabelName": "BTL_STRID_SET_RankdownMin_1_E_syn",
       "LabelHash": 1435909062,
       "OriginalText": "相手の　{0}の\n{4}は　もう　下がらない！",
@@ -84632,7 +86498,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 943,
+      "Index": 945,
       "LabelName": "BTL_STRID_SET_RankdownMin_2_E_syn",
       "LabelHash": 1436014697,
       "OriginalText": "相手の　{0}の\n{4}　{5}は▽\nもう　下がらない！",
@@ -84798,7 +86664,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 944,
+      "Index": 946,
       "LabelName": "BTL_STRID_SET_RankdownMin_3_E_syn",
       "LabelHash": 1436120328,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}は▽\nもう　下がらない！",
@@ -84985,7 +86851,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 945,
+      "Index": 947,
       "LabelName": "BTL_STRID_SET_RankdownMin_4_E_syn",
       "LabelHash": 1435947427,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▽\n{7}は　もう　下がらない！",
@@ -85175,7 +87041,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 946,
+      "Index": 948,
       "LabelName": "BTL_STRID_SET_RankdownMin_5_E_syn",
       "LabelHash": 1435774018,
       "OriginalText": "相手の　{0}の\n{4}　{5}　{6}▼\n{7}　{8}は\nもう　下がらない！",
@@ -85404,7 +87270,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 947,
+      "Index": 949,
       "LabelName": "BTL_STRID_SET_RankupLv1_1_EE_syn",
       "LabelHash": 756017017,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▽\n{4}が　上がった！",
@@ -85590,7 +87456,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 948,
+      "Index": 950,
       "LabelName": "BTL_STRID_SET_RankupLv1_2_EE_syn",
       "LabelHash": 755983254,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▽\n{4}　{5}が　上がった！",
@@ -85797,7 +87663,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 949,
+      "Index": 951,
       "LabelName": "BTL_STRID_SET_RankupLv1_3_EE_syn",
       "LabelHash": 755949495,
       "OriginalText": "相手の　{0}と\n相手の　{1}の　{4}▽\n{5}　{6}が　上がった！",
@@ -86016,7 +87882,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 950,
+      "Index": 952,
       "LabelName": "BTL_STRID_SET_RankupLv1_4_EE_syn",
       "LabelHash": 755915732,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}が　上がった！",
@@ -86265,7 +88131,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 951,
+      "Index": 953,
       "LabelName": "BTL_STRID_SET_RankupLv1_5_EE_syn",
       "LabelHash": 755881717,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}　{8}が　上がった！",
@@ -86535,7 +88401,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 952,
+      "Index": 954,
       "LabelName": "BTL_STRID_SET_RankupLv2_1_EE_syn",
       "LabelHash": 759433270,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▽\n{4}が　ぐーんと上がった！",
@@ -86721,7 +88587,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 953,
+      "Index": 955,
       "LabelName": "BTL_STRID_SET_RankupLv2_2_EE_syn",
       "LabelHash": 759327641,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}が\nぐーんと上がった！",
@@ -86946,7 +88812,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 954,
+      "Index": 956,
       "LabelName": "BTL_STRID_SET_RankupLv2_3_EE_syn",
       "LabelHash": 759500792,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}が\nぐーんと上がった！",
@@ -87192,7 +89058,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 955,
+      "Index": 957,
       "LabelName": "BTL_STRID_SET_RankupLv2_4_EE_syn",
       "LabelHash": 759403603,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}が　ぐーんと上がった！",
@@ -87441,7 +89307,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 956,
+      "Index": 958,
       "LabelName": "BTL_STRID_SET_RankupLv2_5_EE_syn",
       "LabelHash": 759297970,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}　{8}が▽\nぐーんと上がった！",
@@ -87738,7 +89604,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 957,
+      "Index": 959,
       "LabelName": "BTL_STRID_SET_RankupLv3_1_EE_syn",
       "LabelHash": 758392951,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▽\n{4}が　ぐぐーんと上がった！",
@@ -87924,7 +89790,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 958,
+      "Index": 960,
       "LabelName": "BTL_STRID_SET_RankupLv3_2_EE_syn",
       "LabelHash": 758215704,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}が\nぐぐーんと上がった！",
@@ -88149,7 +90015,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 959,
+      "Index": 961,
       "LabelName": "BTL_STRID_SET_RankupLv3_3_EE_syn",
       "LabelHash": 758181945,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}が\nぐぐーんと上がった！",
@@ -88395,7 +90261,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 960,
+      "Index": 962,
       "LabelName": "BTL_STRID_SET_RankupLv3_4_EE_syn",
       "LabelHash": 758291666,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}が　ぐぐーんと上がった！",
@@ -88644,7 +90510,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 961,
+      "Index": 963,
       "LabelName": "BTL_STRID_SET_RankupLv3_5_EE_syn",
       "LabelHash": 758257651,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}　{8}が▽\nぐぐーんと上がった！",
@@ -88941,7 +90807,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 962,
+      "Index": 964,
       "LabelName": "BTL_STRID_SET_RankdownLv1_1_EE_syn",
       "LabelHash": -781975576,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▽\n{4}が　下がった！",
@@ -89127,7 +90993,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 963,
+      "Index": 965,
       "LabelName": "BTL_STRID_SET_RankdownLv1_2_EE_syn",
       "LabelHash": -782152823,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▽\n{4}　{5}が　下がった！",
@@ -89334,7 +91200,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 964,
+      "Index": 966,
       "LabelName": "BTL_STRID_SET_RankdownLv1_3_EE_syn",
       "LabelHash": -782186582,
       "OriginalText": "相手の　{0}と\n相手の　{1}の　{4}▽\n{5}　{6}が　下がった！",
@@ -89553,7 +91419,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 965,
+      "Index": 967,
       "LabelName": "BTL_STRID_SET_RankdownLv1_4_EE_syn",
       "LabelHash": -781806261,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}が　下がった！",
@@ -89802,7 +91668,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 966,
+      "Index": 968,
       "LabelName": "BTL_STRID_SET_RankdownLv1_5_EE_syn",
       "LabelHash": -781840276,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}　{8}が　下がった！",
@@ -90072,7 +91938,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 967,
+      "Index": 969,
       "LabelName": "BTL_STRID_SET_RankdownLv2_1_EE_syn",
       "LabelHash": -783302743,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▽\n{4}が　がくっと下がった！",
@@ -90258,7 +92124,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 968,
+      "Index": 970,
       "LabelName": "BTL_STRID_SET_RankdownLv2_2_EE_syn",
       "LabelHash": -783264888,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}が\nがくっと下がった！",
@@ -90483,7 +92349,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 969,
+      "Index": 971,
       "LabelName": "BTL_STRID_SET_RankdownLv2_3_EE_syn",
       "LabelHash": -783091737,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}が\nがくっと下がった！",
@@ -90729,7 +92595,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 970,
+      "Index": 972,
       "LabelName": "BTL_STRID_SET_RankdownLv2_4_EE_syn",
       "LabelHash": -783061810,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}が　がくっと下がった！",
@@ -90978,7 +92844,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 971,
+      "Index": 973,
       "LabelName": "BTL_STRID_SET_RankdownLv2_5_EE_syn",
       "LabelHash": -783167443,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}　{8}が▽\nがくっと下がった！",
@@ -91275,7 +93141,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 972,
+      "Index": 974,
       "LabelName": "BTL_STRID_SET_RankdownLv3_1_EE_syn",
       "LabelHash": -784351510,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▽\n{4}が　がくーんと下がった！",
@@ -91461,7 +93327,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 973,
+      "Index": 975,
       "LabelName": "BTL_STRID_SET_RankdownLv3_2_EE_syn",
       "LabelHash": -784385273,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}が\nがくーんと下がった！",
@@ -91686,7 +93552,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 974,
+      "Index": 976,
       "LabelName": "BTL_STRID_SET_RankdownLv3_3_EE_syn",
       "LabelHash": -784419032,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}が\nがくーんと下がった！",
@@ -91932,7 +93798,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 975,
+      "Index": 977,
       "LabelName": "BTL_STRID_SET_RankdownLv3_4_EE_syn",
       "LabelHash": -784182195,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}が　がくーんと下がった！",
@@ -92181,7 +94047,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 976,
+      "Index": 978,
       "LabelName": "BTL_STRID_SET_RankdownLv3_5_EE_syn",
       "LabelHash": -784216210,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}　{8}が▽\nがくーんと下がった！",
@@ -92478,7 +94344,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 977,
+      "Index": 979,
       "LabelName": "BTL_STRID_SET_RankupMax_1_EE_syn",
       "LabelHash": -1640870992,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▽\n{4}は　もう　上がらない！",
@@ -92664,7 +94530,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 978,
+      "Index": 980,
       "LabelName": "BTL_STRID_SET_RankupMax_2_EE_syn",
       "LabelHash": -1640765363,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}は\nもう　上がらない！",
@@ -92889,7 +94755,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 979,
+      "Index": 981,
       "LabelName": "BTL_STRID_SET_RankupMax_3_EE_syn",
       "LabelHash": -1640659730,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}は\nもう　上がらない！",
@@ -93135,7 +95001,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 980,
+      "Index": 982,
       "LabelName": "BTL_STRID_SET_RankupMax_4_EE_syn",
       "LabelHash": -1640833141,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}は　もう　上がらない！",
@@ -93384,7 +95250,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 981,
+      "Index": 983,
       "LabelName": "BTL_STRID_SET_RankupMax_5_EE_syn",
       "LabelHash": -1641006292,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}　{8}は▽\nもう　上がらない！",
@@ -93681,7 +95547,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 982,
+      "Index": 984,
       "LabelName": "BTL_STRID_SET_RankdownMin_1_EE_syn",
       "LabelHash": -1497520845,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▽\n{4}は　もう　下がらない！",
@@ -93867,7 +95733,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 983,
+      "Index": 985,
       "LabelName": "BTL_STRID_SET_RankdownMin_2_EE_syn",
       "LabelHash": -1497415216,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}は\nもう　下がらない！",
@@ -94092,7 +95958,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 984,
+      "Index": 986,
       "LabelName": "BTL_STRID_SET_RankdownMin_3_EE_syn",
       "LabelHash": -1497309583,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}は\nもう　下がらない！",
@@ -94338,7 +96204,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 985,
+      "Index": 987,
       "LabelName": "BTL_STRID_SET_RankdownMin_4_EE_syn",
       "LabelHash": -1497482994,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}は　もう　下がらない！",
@@ -94587,7 +96453,7 @@
       "StyleCode": 3
     },
     {
-      "Index": 986,
+      "Index": 988,
       "LabelName": "BTL_STRID_SET_RankdownMin_5_EE_syn",
       "LabelHash": -1497656145,
       "OriginalText": "相手の　{0}と\n相手の　{1}の▼\n{4}　{5}　{6}\n{7}　{8}は▽\nもう　下がらない！",
@@ -94869,6 +96735,243 @@
         },
         {
           "Text": "下がらない！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 989,
+      "LabelName": "BTL_STRID_SET_CantChangePoke_ShireiTou",
+      "LabelHash": -1901649315,
+      "OriginalText": "しれいとう　の指示で\n{0}は　退かない！",
+      "TextInfos": [
+        {
+          "Text": "しれいとう　の",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              4,
+              0,
+              87,
+              48,
+              88,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "指示で",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              114,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "退かない！",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 3
+    },
+    {
+      "Index": 990,
+      "LabelName": "BTL_STRID_SET_CantChangePoke_ShireiTou_E",
+      "LabelHash": -178326981,
+      "OriginalText": "しれいとう　の指示で\n相手の　{0}は　退かない！",
+      "TextInfos": [
+        {
+          "Text": "しれいとう　の",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              4,
+              0,
+              87,
+              48,
+              88,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "指示で",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              4,
+              0,
+              6,
+              0,
+              66,
+              48,
+              68,
+              48,
+              102,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "相手の　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 1,
+          "TagInfo": {
+            "TagGroupId": 1,
+            "TagId": 2,
+            "Params": [
+              0,
+              205
+            ]
+          }
+        },
+        {
+          "Text": "は　",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 0,
+            "TagId": 0,
+            "Params": [
+              2,
+              0,
+              2,
+              0,
+              114,
+              48
+            ]
+          }
+        },
+        {
+          "Text": "退かない！",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

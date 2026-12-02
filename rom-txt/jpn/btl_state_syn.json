@@ -1221,10 +1221,10 @@
       "Index": 33,
       "LabelName": "BTR_STATE_SYN_18_02",
       "LabelHash": -1529654722,
-      "OriginalText": "同じ技が続けて出せない。",
+      "OriginalText": "同じ技を続けて選べない。",
       "TextInfos": [
         {
-          "Text": "同じ技が続けて出せない。",
+          "Text": "同じ技を続けて選べない。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3173,7 +3173,7 @@
       "Index": 86,
       "LabelName": "BTR_STATE_SYN_54_02",
       "LabelHash": 1071358470,
-      "OriginalText": "４ー５ターンの間\nターン終わりに　最大ＨＰの\n１／８のダメージを受ける。\n交代ができない。",
+      "OriginalText": "４ー５ターンの間\nターン終わりに　最大ＨＰの\n１／８のダメージを受ける。\n交代ができなくなるが\nゴーストタイプの　ポケモンには効かない。",
       "TextInfos": [
         {
           "Text": "４ー５ターンの間",
@@ -3230,7 +3230,25 @@
           }
         },
         {
-          "Text": "交代ができない。",
+          "Text": "交代ができなくなるが",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "ゴーストタイプの　ポケモンには効かない。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5061,10 +5079,152 @@
       "Index": 153,
       "LabelName": "BTR_STATE_SYN_121_03",
       "LabelHash": 378218492,
-      "OriginalText": "もらいび状態",
+      "OriginalText": "ほのお威力アップ状態",
       "TextInfos": [
         {
-          "Text": "もらいび状態",
+          "Text": "ほのお威力アップ状態",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 154,
+      "LabelName": "BTR_STATE_SYN_122_02",
+      "LabelHash": -1187865484,
+      "OriginalText": "ヘイラッシャの口の中に入った状態。\n技が当たらない。\n行動できない。",
+      "TextInfos": [
+        {
+          "Text": "ヘイラッシャの口の中に入った状態。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "技が当たらない。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "行動できない。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 155,
+      "LabelName": "BTR_STATE_SYN_122_03",
+      "LabelHash": 378218457,
+      "OriginalText": "しれいとう状態",
+      "TextInfos": [
+        {
+          "Text": "しれいとう状態",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 156,
+      "LabelName": "BTR_STATE_SYN_123_02",
+      "LabelHash": -1187865515,
+      "OriginalText": "シャリタツを口の中に入れた状態。\n交代ができない。",
+      "TextInfos": [
+        {
+          "Text": "シャリタツを口の中に入れた状態。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "交代ができない。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 157,
+      "LabelName": "BTR_STATE_SYN_123_03",
+      "LabelHash": 378218426,
+      "OriginalText": "しれいとう状態",
+      "TextInfos": [
+        {
+          "Text": "しれいとう状態",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

@@ -576,6 +576,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 15,
+      "LabelName": "TOKUSEIINFO_SYN_016",
+      "LabelHash": 2102945867,
+      "OriginalText": "自分のタイプを　ダメージを受けた\n技のタイプと同じにする。",
+      "TextInfos": [
+        {
+          "Text": "自分のタイプを　ダメージを受けた",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "技のタイプと同じにする。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 16,
       "LabelName": "TOKUSEIINFO_SYN_017",
       "LabelHash": 2102945868,
@@ -601,7 +641,7 @@
       "Index": 17,
       "LabelName": "TOKUSEIINFO_SYN_018",
       "LabelHash": 2102945861,
-      "OriginalText": "ほのおタイプの技が効かず\n自分はもらいび状態になる。",
+      "OriginalText": "ほのおタイプの技が効かず\n自分はほのお威力アップ状態になる。",
       "TextInfos": [
         {
           "Text": "ほのおタイプの技が効かず",
@@ -622,7 +662,7 @@
           }
         },
         {
-          "Text": "自分はもらいび状態になる。",
+          "Text": "自分はほのお威力アップ状態になる。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -729,10 +769,28 @@
       "Index": 22,
       "LabelName": "TOKUSEIINFO_SYN_023",
       "LabelHash": -625937483,
-      "OriginalText": "相手は交代することができなくなる。",
+      "OriginalText": "相手は交代することができなくなる。\nゴーストタイプの　ポケモンには効かない。",
       "TextInfos": [
         {
           "Text": "相手は交代することができなくなる。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "ゴーストタイプの　ポケモンには効かない。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1315,6 +1373,28 @@
       "TextInfos": [
         {
           "Text": "こおり状態にならない。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 40,
+      "LabelName": "TOKUSEIINFO_SYN_041",
+      "LabelHash": -1432506539,
+      "OriginalText": "やけど状態にならない。",
+      "TextInfos": [
+        {
+          "Text": "やけど状態にならない。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2709,7 +2789,7 @@
       "Index": 83,
       "LabelName": "TOKUSEIINFO_SYN_084",
       "LabelHash": 893092284,
-      "OriginalText": "持っていた道具がなくなると\n素早さが２倍になる。",
+      "OriginalText": "持っていた道具がなくなると\n素早さが２倍になる。\n手持ちに戻ると　２倍になった素早さは\n元に戻る。",
       "TextInfos": [
         {
           "Text": "持っていた道具がなくなると",
@@ -2731,6 +2811,42 @@
         },
         {
           "Text": "素早さが２倍になる。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "手持ちに戻ると　２倍になった素早さは",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "元に戻る。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2941,6 +3057,64 @@
         },
         {
           "Text": "ターン終わりに最大ＨＰの１／８減る。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 87,
+      "LabelName": "TOKUSEIINFO_SYN_088",
+      "LabelHash": 893092280,
+      "OriginalText": "相手の防御と特防の数値を比べて\n防御が高い場合は自分の特攻を\n特防が高い場合は自分の攻撃を１段階上げる。",
+      "TextInfos": [
+        {
+          "Text": "相手の防御と特防の数値を比べて",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "防御が高い場合は自分の特攻を",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "特防が高い場合は自分の攻撃を１段階上げる。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3742,6 +3916,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 111,
+      "LabelName": "TOKUSEIINFO_SYN_112",
+      "LabelHash": 2102945968,
+      "OriginalText": "登場した時から　５ターンの間\n攻撃　素早さが１／２になる。",
+      "TextInfos": [
+        {
+          "Text": "登場した時から　５ターンの間",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "攻撃　素早さが１／２になる。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 112,
       "LabelName": "TOKUSEIINFO_SYN_113",
       "LabelHash": 2102945967,
@@ -3785,6 +3999,46 @@
         },
         {
           "Text": "いかくも効かない。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 113,
+      "LabelName": "TOKUSEIINFO_SYN_114",
+      "LabelHash": 2102945962,
+      "OriginalText": "みずタイプの技を自分によせつける。\nその技は効かずに特攻が１段階上がる。",
+      "TextInfos": [
+        {
+          "Text": "みずタイプの技を自分によせつける。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "その技は効かずに特攻が１段階上がる。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3963,10 +4217,28 @@
       "Index": 119,
       "LabelName": "TOKUSEIINFO_SYN_120",
       "LabelHash": -625937389,
-      "OriginalText": "自分もダメージを受ける\n技の威力が１．２倍になる。",
+      "OriginalText": "自分もダメージを受けるか\n外れた時にダメージを受ける\n技の威力が１．２倍になる。",
       "TextInfos": [
         {
-          "Text": "自分もダメージを受ける",
+          "Text": "自分もダメージを受けるか",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "外れた時にダメージを受ける",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4447,6 +4719,46 @@
         },
         {
           "Text": "受けるダメージが半減する。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 136,
+      "LabelName": "TOKUSEIINFO_SYN_137",
+      "LabelHash": 940146549,
+      "OriginalText": "どく　もうどく状態の時\n物理技の威力が２倍になる。",
+      "TextInfos": [
+        {
+          "Text": "どく　もうどく状態の時",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "物理技の威力が２倍になる。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6150,6 +6462,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 194,
+      "LabelName": "TOKUSEIINFO_SYN_195",
+      "LabelHash": -1835790975,
+      "OriginalText": "みずタイプの技のダメージを受けると\n防御が２段階上がる。",
+      "TextInfos": [
+        {
+          "Text": "みずタイプの技のダメージを受けると",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "防御が２段階上がる。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 195,
       "LabelName": "TOKUSEIINFO_SYN_196",
       "LabelHash": -1835790972,
@@ -6510,6 +6862,64 @@
       "StyleCode": 69
     },
     {
+      "Index": 209,
+      "LabelName": "TOKUSEIINFO_SYN_210",
+      "LabelHash": 2102945935,
+      "OriginalText": "攻撃で相手を倒すと\n攻撃　特攻　素早さが１段階上がる。\n１回の戦闘で１度しか発動しない。",
+      "TextInfos": [
+        {
+          "Text": "攻撃で相手を倒すと",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "攻撃　特攻　素早さが１段階上がる。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "１回の戦闘で１度しか発動しない。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 211,
       "LabelName": "TOKUSEIINFO_SYN_212",
       "LabelHash": 2102945933,
@@ -6713,10 +7123,28 @@
       "Index": 221,
       "LabelName": "TOKUSEIINFO_SYN_222",
       "LabelHash": -625937422,
-      "OriginalText": "倒された味方の特性と同じ特性になる。",
+      "OriginalText": "場にいる味方が倒されると\nその味方と同じ特性になる。",
       "TextInfos": [
         {
-          "Text": "倒された味方の特性と同じ特性になる。",
+          "Text": "場にいる味方が倒されると",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "その味方と同じ特性になる。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6989,10 +7417,46 @@
       "Index": 241,
       "LabelName": "TOKUSEIINFO_SYN_242",
       "LabelHash": -1432506476,
-      "OriginalText": "技を引き受ける特性や技の影響を無視する。",
+      "OriginalText": "技を引き受ける特性や技の影響を無視する。\n相手の　みがわりを\n無視して技を使うことができる。",
       "TextInfos": [
         {
           "Text": "技を引き受ける特性や技の影響を無視する。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "相手の　みがわりを",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "無視して技を使うことができる。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7430,6 +7894,50 @@
       "StyleCode": 69
     },
     {
+      "Index": 261,
+      "LabelName": "TOKUSEIINFO_SYN_262",
+      "LabelHash": 1699661406,
+      "OriginalText": "でんきタイプの技の威力が１．３倍になる。",
+      "TextInfos": [
+        {
+          "Text": "でんきタイプの技の威力が１．３倍になる。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 262,
+      "LabelName": "TOKUSEIINFO_SYN_263",
+      "LabelHash": 1699661407,
+      "OriginalText": "ドラゴンタイプの技の威力が１．５倍になる。",
+      "TextInfos": [
+        {
+          "Text": "ドラゴンタイプの技の威力が１．５倍になる。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 268,
       "LabelName": "TOKUSEIINFO_SYN_269",
       "LabelHash": 1699661401,
@@ -7633,6 +8141,64 @@
       "TextInfos": [
         {
           "Text": "手持ちに戻ると　マイティフォルムに変化する。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 278,
+      "LabelName": "TOKUSEIINFO_SYN_279",
+      "LabelHash": -1029221954,
+      "OriginalText": "登場した時　味方がヘイラッシャだと\nその口の中に入り　攻撃　防御　特攻\n特防　素早さを２段階上げる。",
+      "TextInfos": [
+        {
+          "Text": "登場した時　味方がヘイラッシャだと",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "その口の中に入り　攻撃　防御　特攻",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "特防　素早さを２段階上げる。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7855,6 +8421,46 @@
         },
         {
           "Text": "最大で５０％まで上がる。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 293,
+      "LabelName": "TOKUSEIINFO_SYN_294",
+      "LabelHash": -1835791005,
+      "OriginalText": "登場した時　味方にかかっている能力変化を\n自分にもかける。",
+      "TextInfos": [
+        {
+          "Text": "登場した時　味方にかかっている能力変化を",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "自分にもかける。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -8389,6 +8995,28 @@
       "TextInfos": [
         {
           "Text": "接触技で受けるダメージが半減する。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 319,
+      "LabelName": "TOKUSEIINFO_SYN_320",
+      "LabelHash": -625937323,
+      "OriginalText": "登場した時　特攻が１段階上がる。",
+      "TextInfos": [
+        {
+          "Text": "登場した時　特攻が１段階上がる。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
