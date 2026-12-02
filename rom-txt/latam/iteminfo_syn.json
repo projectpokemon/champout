@@ -1648,6 +1648,64 @@
       "StyleCode": 69
     },
     {
+      "Index": 50,
+      "LabelName": "ITEMINFO_SYN_220",
+      "LabelHash": 1359610711,
+      "OriginalText": "Aumenta un 50 % el Ataque del portador, pero, una vez\nque haya utilizado un movimiento, solo podrá usar\nel mismo hasta que sea cambiado por otro Pokémon.",
+      "TextInfos": [
+        {
+          "Text": "Aumenta un 50 % el Ataque del portador, pero, una vez",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "que haya utilizado un movimiento, solo podrá usar",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "el mismo hasta que sea cambiado por otro Pokémon.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 51,
       "LabelName": "ITEMINFO_SYN_221",
       "LabelHash": -1369272644,
@@ -2920,6 +2978,50 @@
       "StyleCode": 69
     },
     {
+      "Index": 84,
+      "LabelName": "ITEMINFO_SYN_272",
+      "LabelHash": -1772557176,
+      "OriginalText": "Envenena gravemente al portador al final del turno.",
+      "TextInfos": [
+        {
+          "Text": "Envenena gravemente al portador al final del turno.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 85,
+      "LabelName": "ITEMINFO_SYN_273",
+      "LabelHash": -206473235,
+      "OriginalText": "Quema al portador al final del turno.",
+      "TextInfos": [
+        {
+          "Text": "Quema al portador al final del turno.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 86,
       "LabelName": "ITEMINFO_SYN_275",
       "LabelHash": 600095819,
@@ -3499,10 +3601,10 @@
       "Index": 97,
       "LabelName": "ITEMINFO_SYN_295",
       "LabelHash": 600095817,
-      "OriginalText": "Permite que el Pokémon portador pueda ser cambiado\npor otro aunque haya efectos que lo impidan.",
+      "OriginalText": "Permite que el portador pueda ser cambiado por otro\nPokémon aunque haya efectos que lo impidan.",
       "TextInfos": [
         {
-          "Text": "Permite que el Pokémon portador pueda ser cambiado",
+          "Text": "Permite que el portador pueda ser cambiado por otro",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3520,7 +3622,7 @@
           }
         },
         {
-          "Text": "por otro aunque haya efectos que lo impidan.",
+          "Text": "Pokémon aunque haya efectos que lo impidan.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3579,6 +3681,82 @@
         },
         {
           "Text": "Absorbefuerza o Arraigo.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 99,
+      "LabelName": "ITEMINFO_SYN_297",
+      "LabelHash": 1762895231,
+      "OriginalText": "Aumentan un 50 % el Ataque Especial del portador,\npero, una vez que haya utilizado un movimiento, solo\npodrá usar ese mismo hasta que sea cambiado por\notro Pokémon.",
+      "TextInfos": [
+        {
+          "Text": "Aumentan un 50 % el Ataque Especial del portador,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "pero, una vez que haya utilizado un movimiento, solo",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "podrá usar ese mismo hasta que sea cambiado por",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "otro Pokémon.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3963,6 +4141,104 @@
         },
         {
           "Text": "por combate.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 128,
+      "LabelName": "ITEMINFO_SYN_639",
+      "LabelHash": -1160853001,
+      "OriginalText": "Aumenta dos niveles el Ataque y el Ataque Especial del\nportador si recibe un ataque supereficaz. Se puede usar\nuna vez por combate.",
+      "TextInfos": [
+        {
+          "Text": "Aumenta dos niveles el Ataque y el Ataque Especial del",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "portador si recibe un ataque supereficaz. Se puede usar",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "una vez por combate.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 129,
+      "LabelName": "ITEMINFO_SYN_640",
+      "LabelHash": 1924260713,
+      "OriginalText": "Aumenta un 50 % la Defensa Especial del portador,\npero le impide usar movimientos de estado.",
+      "TextInfos": [
+        {
+          "Text": "Aumenta un 50 % la Defensa Especial del portador,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "pero le impide usar movimientos de estado.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4586,6 +4862,50 @@
       "StyleCode": 69
     },
     {
+      "Index": 162,
+      "LabelName": "ITEMINFO_SYN_684",
+      "LabelHash": -45107759,
+      "OriginalText": "Si la lleva Latias, le permite megaevolucionar.",
+      "TextInfos": [
+        {
+          "Text": "Si la lleva Latias, le permite megaevolucionar.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 163,
+      "LabelName": "ITEMINFO_SYN_685",
+      "LabelHash": 1520976182,
+      "OriginalText": "Si la lleva Latios, le permite megaevolucionar.",
+      "TextInfos": [
+        {
+          "Text": "Si la lleva Latios, le permite megaevolucionar.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 164,
       "LabelName": "ITEMINFO_SYN_686",
       "LabelHash": 1117691655,
@@ -5014,6 +5334,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 213,
+      "LabelName": "ITEMINFO_SYN_846",
+      "LabelHash": -1281812527,
+      "OriginalText": "Aumenta un nivel la Velocidad del portador si se siente\nintimidado. Se puede usar una vez por combate.",
+      "TextInfos": [
+        {
+          "Text": "Aumenta un nivel la Velocidad del portador si se siente",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "intimidado. Se puede usar una vez por combate.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 214,
       "LabelName": "ITEMINFO_SYN_879",
       "LabelHash": -166067283,
@@ -5322,6 +5682,64 @@
       "StyleCode": 69
     },
     {
+      "Index": 255,
+      "LabelName": "ITEMINFO_SYN_1883",
+      "LabelHash": -956982719,
+      "OriginalText": "Si el rival aumenta sus características, el portador\naumenta las suyas de igual manera. Se puede usar\nuna vez por combate.",
+      "TextInfos": [
+        {
+          "Text": "Si el rival aumenta sus características, el portador",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "aumenta las suyas de igual manera. Se puede usar",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "una vez por combate.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 259,
       "LabelName": "ITEMINFO_SYN_2401",
       "LabelHash": 985534692,
@@ -5523,6 +5941,28 @@
       "TextInfos": [
         {
           "Text": "Si la lleva Froslass, le permite megaevolucionar.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 271,
+      "LabelName": "ITEMINFO_SYN_2567",
+      "LabelHash": -177264815,
+      "OriginalText": "Si la lleva Heatran, le permite megaevolucionar.",
+      "TextInfos": [
+        {
+          "Text": "Si la lleva Heatran, le permite megaevolucionar.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6291,6 +6731,28 @@
       "TextInfos": [
         {
           "Text": "Si la lleva Baxcalibur, le permite megaevolucionar.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 306,
+      "LabelName": "ITEMINFO_SYN_2649",
+      "LabelHash": -1340064210,
+      "OriginalText": "Si la lleva Tatsugiri, le permite megaevolucionar.",
+      "TextInfos": [
+        {
+          "Text": "Si la lleva Tatsugiri, le permite megaevolucionar.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

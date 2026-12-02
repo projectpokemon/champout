@@ -1305,10 +1305,10 @@
       "Index": 33,
       "LabelName": "BTR_STATE_SYN_18_02",
       "LabelHash": -1529654722,
-      "OriginalText": "El Pokémon no puede usar el mismo movimiento\ndos veces seguidas.",
+      "OriginalText": "No se puede elegir el mismo movimiento\ndos veces seguidas.",
       "TextInfos": [
         {
-          "Text": "El Pokémon no puede usar el mismo movimiento",
+          "Text": "No se puede elegir el mismo movimiento",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3707,10 +3707,10 @@
       "Index": 86,
       "LabelName": "BTR_STATE_SYN_54_02",
       "LabelHash": 1071358470,
-      "OriginalText": "El Pokémon pierde 12.5 % de sus PS máximos al\nfinal de cada turno durante cuatro o cinco turnos\ny no puede ser cambiado por otro.",
+      "OriginalText": "El Pokémon pierde un 12.5 % de sus PS máximos\nal final de cada turno durante cuatro o cinco\nturnos. Además, si no es de tipo Fantasma,\nno puede ser cambiado por otro.",
       "TextInfos": [
         {
-          "Text": "El Pokémon pierde 12.5",
+          "Text": "El Pokémon pierde un 12.5",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3756,7 +3756,7 @@
           }
         },
         {
-          "Text": "% de sus PS máximos al",
+          "Text": "% de sus PS máximos",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3774,7 +3774,7 @@
           }
         },
         {
-          "Text": "final de cada turno durante cuatro o cinco turnos",
+          "Text": "al final de cada turno durante cuatro o cinco",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3792,7 +3792,25 @@
           }
         },
         {
-          "Text": "y no puede ser cambiado por otro.",
+          "Text": "turnos. Además, si no es de tipo Fantasma,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "no puede ser cambiado por otro.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5953,10 +5971,152 @@
       "Index": 153,
       "LabelName": "BTR_STATE_SYN_121_03",
       "LabelHash": 378218492,
-      "OriginalText": "Absorbefuego",
+      "OriginalText": "Fuego avivado",
       "TextInfos": [
         {
-          "Text": "Absorbefuego",
+          "Text": "Fuego avivado",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 154,
+      "LabelName": "BTR_STATE_SYN_122_02",
+      "LabelHash": -1187865484,
+      "OriginalText": "El Pokémon se metió en la boca de\nDondozo y evita todos los movimientos, pero\nno puede realizar ninguna acción.",
+      "TextInfos": [
+        {
+          "Text": "El Pokémon se metió en la boca de",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Dondozo y evita todos los movimientos, pero",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "no puede realizar ninguna acción.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 155,
+      "LabelName": "BTR_STATE_SYN_122_03",
+      "LabelHash": 378218457,
+      "OriginalText": "Comandante",
+      "TextInfos": [
+        {
+          "Text": "Comandante",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 156,
+      "LabelName": "BTR_STATE_SYN_123_02",
+      "LabelHash": -1187865515,
+      "OriginalText": "El Pokémon tiene un Tatsugiri en la boca y\nno puede ser cambiado por otro.",
+      "TextInfos": [
+        {
+          "Text": "El Pokémon tiene un Tatsugiri en la boca y",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "no puede ser cambiado por otro.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 157,
+      "LabelName": "BTR_STATE_SYN_123_03",
+      "LabelHash": 378218426,
+      "OriginalText": "Comandante",
+      "TextInfos": [
+        {
+          "Text": "Comandante",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

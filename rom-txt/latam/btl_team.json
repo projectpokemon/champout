@@ -225,10 +225,28 @@
       "Index": 9,
       "LabelName": "btl_team_ui_syn_error_10",
       "LabelHash": 2116515705,
-      "OriginalText": "Hay demasiados Pokémon restringidos.",
+      "OriginalText": "El número de Pokémon restringidos del equipo supera el\nlímite permitido.",
       "TextInfos": [
         {
-          "Text": "Hay demasiados Pokémon restringidos.",
+          "Text": "El número de Pokémon restringidos del equipo supera el",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "límite permitido.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

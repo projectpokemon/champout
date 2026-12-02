@@ -2072,28 +2072,6 @@
       "StyleCode": 68
     },
     {
-      "Index": 65,
-      "LabelName": "WAZAINFO_SYN_147",
-      "LabelHash": -822075899,
-      "OriginalText": "Duerme al objetivo. No afecta a los Pokémon de tipo Planta.",
-      "TextInfos": [
-        {
-          "Text": "Duerme al objetivo. No afecta a los Pokémon de tipo Planta.",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        }
-      ],
-      "GenderCode": 1,
-      "CountabilityCode": 1,
-      "ArticleCode": 0,
-      "InitialSoundCode": 0,
-      "StyleCode": 68
-    },
-    {
       "Index": 66,
       "LabelName": "WAZAINFO_SYN_151",
       "LabelHash": -1628644952,
@@ -2239,10 +2217,50 @@
       "Index": 71,
       "LabelName": "WAZAINFO_SYN_157",
       "LabelHash": -822075898,
-      "OriginalText": "Tiene una probabilidad del 30 % de atemorizar al objetivo.",
+      "OriginalText": "Tiene una probabilidad del 20 % de atemorizar al objetivo.",
       "TextInfos": [
         {
-          "Text": "Tiene una probabilidad del 30 % de atemorizar al objetivo.",
+          "Text": "Tiene una probabilidad del 20 % de atemorizar al objetivo.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 72,
+      "LabelName": "WAZAINFO_SYN_160",
+      "LabelHash": 1100238400,
+      "OriginalText": "Cambia el tipo del usuario al tipo del primer movimiento\nen su lista.",
+      "TextInfos": [
+        {
+          "Text": "Cambia el tipo del usuario al tipo del primer movimiento",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "en su lista.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2635,10 +2653,10 @@
       "Index": 81,
       "LabelName": "WAZAINFO_SYN_175",
       "LabelHash": 340723514,
-      "OriginalText": "Tiene mayor potencia entre menos PS tenga el usuario,\ncon un rango entre 20 y 200.",
+      "OriginalText": "Tiene mayor potencia entre menos PS le queden al usuario,\ncon un rango entre 20 y 200.",
       "TextInfos": [
         {
-          "Text": "Tiene mayor potencia entre menos PS tenga el usuario,",
+          "Text": "Tiene mayor potencia entre menos PS le queden al usuario,",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2657,6 +2675,64 @@
         },
         {
           "Text": "con un rango entre 20 y 200.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 82,
+      "LabelName": "WAZAINFO_SYN_176",
+      "LabelHash": 1906807455,
+      "OriginalText": "Cambia el tipo del usuario para que el tipo del último\nmovimiento usado por el objetivo resulte poco eficaz\no no tenga efecto.",
+      "TextInfos": [
+        {
+          "Text": "Cambia el tipo del usuario para que el tipo del último",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "movimiento usado por el objetivo resulte poco eficaz",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "o no tenga efecto.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2715,10 +2791,10 @@
       "Index": 85,
       "LabelName": "WAZAINFO_SYN_179",
       "LabelHash": -1272414594,
-      "OriginalText": "Tiene mayor potencia entre menos PS tenga el usuario,\ncon un rango entre 20 y 200.",
+      "OriginalText": "Tiene mayor potencia entre menos PS le queden al usuario,\ncon un rango entre 20 y 200.",
       "TextInfos": [
         {
-          "Text": "Tiene mayor potencia entre menos PS tenga el usuario,",
+          "Text": "Tiene mayor potencia entre menos PS le queden al usuario,",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5669,10 +5745,10 @@
       "Index": 163,
       "LabelName": "WAZAINFO_SYN_284",
       "LabelHash": 2047969953,
-      "OriginalText": "Tiene menor potencia entre menos PS tenga el usuario,\ncon un rango entre 1 y 150.",
+      "OriginalText": "Tiene menor potencia entre menos PS le queden al usuario,\ncon un rango entre 1 y 150.",
       "TextInfos": [
         {
-          "Text": "Tiene menor potencia entre menos PS tenga el usuario,",
+          "Text": "Tiene menor potencia entre menos PS le queden al usuario,",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5775,6 +5851,86 @@
         },
         {
           "Text": "usa este movimiento y ataca en el siguiente.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 168,
+      "LabelName": "WAZAINFO_SYN_295",
+      "LabelHash": 481886013,
+      "OriginalText": "Tiene una probabilidad del 50 % de reducir un nivel\nla Defensa Especial del objetivo.",
+      "TextInfos": [
+        {
+          "Text": "Tiene una probabilidad del 50 % de reducir un nivel",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "la Defensa Especial del objetivo.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 169,
+      "LabelName": "WAZAINFO_SYN_296",
+      "LabelHash": -1084197928,
+      "OriginalText": "Tiene una probabilidad del 50 % de reducir un nivel\nel Ataque Especial del objetivo.",
+      "TextInfos": [
+        {
+          "Text": "Tiene una probabilidad del 50 % de reducir un nivel",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "el Ataque Especial del objetivo.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6401,10 +6557,10 @@
       "Index": 187,
       "LabelName": "WAZAINFO_SYN_323",
       "LabelHash": -183520535,
-      "OriginalText": "Tiene menor potencia entre menos PS tenga el usuario,\ncon un rango entre 1 y 150.",
+      "OriginalText": "Tiene menor potencia entre menos PS le queden al usuario,\ncon un rango entre 1 y 150.",
       "TextInfos": [
         {
-          "Text": "Tiene menor potencia entre menos PS tenga el usuario,",
+          "Text": "Tiene menor potencia entre menos PS le queden al usuario,",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -9469,6 +9625,68 @@
       "TextInfos": [
         {
           "Text": "Ataca dos veces seguidas.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 289,
+      "LabelName": "WAZAINFO_SYN_462",
+      "LabelHash": -801872925,
+      "OriginalText": "Tiene mayor potencia entre más PS le queden al objetivo,\ncon un rango entre 1 y 120.",
+      "TextInfos": [
+        {
+          "Text": "Tiene mayor potencia entre más PS le queden al objetivo,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "con un rango entre 1 y 120.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 290,
+      "LabelName": "WAZAINFO_SYN_463",
+      "LabelHash": 1927010430,
+      "OriginalText": "Provoca el estado Apresado en el objetivo.",
+      "TextInfos": [
+        {
+          "Text": "Provoca el estado Apresado en el objetivo.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -15538,6 +15756,68 @@
       "StyleCode": 68
     },
     {
+      "Index": 579,
+      "LabelName": "WAZAINFO_SYN_819",
+      "LabelHash": 1039629479,
+      "OriginalText": "Provoca el estado Apresado en el objetivo.",
+      "TextInfos": [
+        {
+          "Text": "Provoca el estado Apresado en el objetivo.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 580,
+      "LabelName": "WAZAINFO_SYN_820",
+      "LabelHash": -1333023519,
+      "OriginalText": "Tiene menor potencia entre menos PS le queden al usuario,\ncon un rango entre 1 y 150.",
+      "TextInfos": [
+        {
+          "Text": "Tiene menor potencia entre menos PS le queden al usuario,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "con un rango entre 1 y 150.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 586,
       "LabelName": "WAZAINFO_SYN_826",
       "LabelHash": -526454465,
@@ -16132,6 +16412,64 @@
       "StyleCode": 68
     },
     {
+      "Index": 617,
+      "LabelName": "WAZAINFO_SYN_856",
+      "LabelHash": -526454466,
+      "OriginalText": "Aumenta un nivel el Ataque, la Defensa o la Velocidad del\nusuario. La característica que aumenta viene determinada por\nla forma del Tatsugiri que el usuario lleve en la boca.",
+      "TextInfos": [
+        {
+          "Text": "Aumenta un nivel el Ataque, la Defensa o la Velocidad del",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "usuario. La característica que aumenta viene determinada por",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "la forma del Tatsugiri que el usuario lleve en la boca.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 618,
       "LabelName": "WAZAINFO_SYN_858",
       "LabelHash": -1689253880,
@@ -16219,10 +16557,10 @@
       "Index": 622,
       "LabelName": "WAZAINFO_SYN_862",
       "LabelHash": 1799144359,
-      "OriginalText": "El usuario adquiere el estado Vulnerable hasta que vuelve a\nactuar.",
+      "OriginalText": "El usuario adquiere el estado Vulnerable hasta que vuelve\na actuar.\n",
       "TextInfos": [
         {
-          "Text": "El usuario adquiere el estado Vulnerable hasta que vuelve a",
+          "Text": "El usuario adquiere el estado Vulnerable hasta que vuelve",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -16240,8 +16578,17 @@
           }
         },
         {
-          "Text": "actuar.",
+          "Text": "a actuar.",
           "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
           "TagInfo": {
             "TagGroupId": -1,
             "TagId": 0,
@@ -16361,6 +16708,46 @@
         },
         {
           "Text": "de Rocas en el lado del usuario. Envenena al objetivo.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 627,
+      "LabelName": "WAZAINFO_SYN_867",
+      "LabelHash": -2092538410,
+      "OriginalText": "Sustituye las habilidades del usuario y sus aliados por\nla del objetivo.",
+      "TextInfos": [
+        {
+          "Text": "Sustituye las habilidades del usuario y sus aliados por",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "la del objetivo.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -17325,10 +17712,10 @@
       "Index": 667,
       "LabelName": "WAZAINFO_SYN_912",
       "LabelHash": -1191861015,
-      "OriginalText": "Tiene mayor potencia entre más PS tenga el objetivo,\ncon un rango entre 1 y 100.",
+      "OriginalText": "Tiene mayor potencia entre menos PS le queden al objetivo,\ncon un rango entre 1 y 100.",
       "TextInfos": [
         {
-          "Text": "Tiene mayor potencia entre más PS tenga el objetivo,",
+          "Text": "Tiene mayor potencia entre menos PS le queden al objetivo,",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -17583,10 +17970,10 @@
       "Index": 673,
       "LabelName": "WAZAINFO_SYN_918",
       "LabelHash": -385291961,
-      "OriginalText": "Atemoriza al objetivo. Falla si el objetivo no va a usar\nun ataque de prioridad alta.",
+      "OriginalText": "Atemoriza al objetivo. Falla si el objetivo no seleccionó\nun ataque de prioridad alta o si ya atacó en ese turno.",
       "TextInfos": [
         {
-          "Text": "Atemoriza al objetivo. Falla si el objetivo no va a usar",
+          "Text": "Atemoriza al objetivo. Falla si el objetivo no seleccionó",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -17604,7 +17991,7 @@
           }
         },
         {
-          "Text": "un ataque de prioridad alta.",
+          "Text": "un ataque de prioridad alta o si ya atacó en ese turno.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
