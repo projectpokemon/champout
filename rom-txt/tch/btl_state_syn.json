@@ -1068,10 +1068,10 @@
       "Index": 33,
       "LabelName": "BTR_STATE_SYN_18_02",
       "LabelHash": -1529654722,
-      "OriginalText": "無法連續使出同樣的招式。",
+      "OriginalText": "無法連續選擇同樣的招式。",
       "TextInfos": [
         {
-          "Text": "無法連續使出同樣的招式。",
+          "Text": "無法連續選擇同樣的招式。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2939,7 +2939,7 @@
       "Index": 86,
       "LabelName": "BTR_STATE_SYN_54_02",
       "LabelHash": 1071358470,
-      "OriginalText": "在4～5回合內，回合結束時\n會受到最大HP的1/8的傷害。\n無法替換。",
+      "OriginalText": "在4～5回合內，回合結束時\n會受到最大HP的1/8的傷害。\n無法替換，\n但對幽靈屬性的寶可夢無效。",
       "TextInfos": [
         {
           "Text": "在4～5回合內，回合結束時",
@@ -2978,7 +2978,25 @@
           }
         },
         {
-          "Text": "無法替換。",
+          "Text": "無法替換，",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "但對幽靈屬性的寶可夢無效。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4737,10 +4755,152 @@
       "Index": 153,
       "LabelName": "BTR_STATE_SYN_121_03",
       "LabelHash": 378218492,
-      "OriginalText": "引火狀態",
+      "OriginalText": "火屬性威力提高狀態",
       "TextInfos": [
         {
-          "Text": "引火狀態",
+          "Text": "火屬性威力提高狀態",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 154,
+      "LabelName": "BTR_STATE_SYN_122_02",
+      "LabelHash": -1187865484,
+      "OriginalText": "進入了吃吼霸口中的狀態。\n不會被招式擊中。\n無法行動。",
+      "TextInfos": [
+        {
+          "Text": "進入了吃吼霸口中的狀態。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "不會被招式擊中。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "無法行動。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 155,
+      "LabelName": "BTR_STATE_SYN_122_03",
+      "LabelHash": 378218457,
+      "OriginalText": "發號施令狀態",
+      "TextInfos": [
+        {
+          "Text": "發號施令狀態",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 156,
+      "LabelName": "BTR_STATE_SYN_123_02",
+      "LabelHash": -1187865515,
+      "OriginalText": "讓米立龍進入了口中的狀態。\n無法替換。",
+      "TextInfos": [
+        {
+          "Text": "讓米立龍進入了口中的狀態。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "無法替換。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 157,
+      "LabelName": "BTR_STATE_SYN_123_03",
+      "LabelHash": 378218426,
+      "OriginalText": "發號施令狀態",
+      "TextInfos": [
+        {
+          "Text": "發號施令狀態",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

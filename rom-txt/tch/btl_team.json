@@ -225,10 +225,28 @@
       "Index": 9,
       "LabelName": "btl_team_ui_syn_error_10",
       "LabelHash": 2116515705,
-      "OriginalText": "隊伍中有太多受到限制的寶可夢。",
+      "OriginalText": "隊伍中有太多\n可登錄數量受到限制的寶可夢。",
       "TextInfos": [
         {
-          "Text": "隊伍中有太多受到限制的寶可夢。",
+          "Text": "隊伍中有太多",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "可登錄數量受到限制的寶可夢。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
