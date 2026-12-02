@@ -639,7 +639,7 @@
       "Index": 21,
       "LabelName": "WAZAINFO_SYN_059",
       "LabelHash": -1413577093,
-      "OriginalText": "有10%的机率会让对手陷入冰冻状态。\n下雪状态时，必定会命中对手。",
+      "OriginalText": "有10%的机率会让对手陷入冰冻状态。\n若为下雪状态，则必定会命中对手。",
       "TextInfos": [
         {
           "Text": "有10%的机率会让对手陷入冰冻状态。",
@@ -660,7 +660,7 @@
           }
         },
         {
-          "Text": "下雪状态时，必定会命中对手。",
+          "Text": "若为下雪状态，则必定会命中对手。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2144,46 +2144,6 @@
       "StyleCode": 68
     },
     {
-      "Index": 65,
-      "LabelName": "WAZAINFO_SYN_147",
-      "LabelHash": -822075899,
-      "OriginalText": "会让对手陷入睡眠状态。\n对草属性的宝可梦将无效。",
-      "TextInfos": [
-        {
-          "Text": "会让对手陷入睡眠状态。",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        },
-        {
-          "Text": "{0}",
-          "Type": 4,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        },
-        {
-          "Text": "对草属性的宝可梦将无效。",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        }
-      ],
-      "GenderCode": 0,
-      "CountabilityCode": 0,
-      "ArticleCode": 1,
-      "InitialSoundCode": 0,
-      "StyleCode": 68
-    },
-    {
       "Index": 66,
       "LabelName": "WAZAINFO_SYN_151",
       "LabelHash": -1628644952,
@@ -2311,10 +2271,50 @@
       "Index": 71,
       "LabelName": "WAZAINFO_SYN_157",
       "LabelHash": -822075898,
-      "OriginalText": "有30%的机率会让对手畏缩。",
+      "OriginalText": "有20%的机率会让对手畏缩。",
       "TextInfos": [
         {
-          "Text": "有30%的机率会让对手畏缩。",
+          "Text": "有20%的机率会让对手畏缩。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 72,
+      "LabelName": "WAZAINFO_SYN_160",
+      "LabelHash": 1100238400,
+      "OriginalText": "会让自己的属性变为和\n已学会的招式中最上方的招式相同的属性。",
+      "TextInfos": [
+        {
+          "Text": "会让自己的属性变为和",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "已学会的招式中最上方的招式相同的属性。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2711,6 +2711,64 @@
         },
         {
           "Text": "威力为20～200。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 82,
+      "LabelName": "WAZAINFO_SYN_176",
+      "LabelHash": 1906807455,
+      "OriginalText": "会让自己的属性变为\n对于对手最近一次使用的招式\n效果不好或没有效果的属性。",
+      "TextInfos": [
+        {
+          "Text": "会让自己的属性变为",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "对于对手最近一次使用的招式",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "效果不好或没有效果的属性。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5255,10 +5313,10 @@
       "Index": 154,
       "LabelName": "WAZAINFO_SYN_272",
       "LabelHash": 1241400902,
-      "OriginalText": "会让自己的特性变为和对手相同。",
+      "OriginalText": "会让自己的特性变为和对手相同的特性。",
       "TextInfos": [
         {
-          "Text": "会让自己的特性变为和对手相同。",
+          "Text": "会让自己的特性变为和对手相同的特性。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5703,6 +5761,50 @@
         },
         {
           "Text": "并在下一回合进行攻击。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 168,
+      "LabelName": "WAZAINFO_SYN_295",
+      "LabelHash": 481886013,
+      "OriginalText": "有50%的机率会让对手的特防降低1阶。",
+      "TextInfos": [
+        {
+          "Text": "有50%的机率会让对手的特防降低1阶。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 169,
+      "LabelName": "WAZAINFO_SYN_296",
+      "LabelHash": -1084197928,
+      "OriginalText": "有50%的机率会让对手的特攻降低1阶。",
+      "TextInfos": [
+        {
+          "Text": "有50%的机率会让对手的特攻降低1阶。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -9142,6 +9244,68 @@
       "StyleCode": 68
     },
     {
+      "Index": 289,
+      "LabelName": "WAZAINFO_SYN_462",
+      "LabelHash": -801872925,
+      "OriginalText": "对手的剩余HP越多，威力就会越大。\n威力为1～120。",
+      "TextInfos": [
+        {
+          "Text": "对手的剩余HP越多，威力就会越大。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "威力为1～120。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 290,
+      "LabelName": "WAZAINFO_SYN_463",
+      "LabelHash": 1927010430,
+      "OriginalText": "会让对手陷入束缚状态。",
+      "TextInfos": [
+        {
+          "Text": "会让对手陷入束缚状态。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 294,
       "LabelName": "WAZAINFO_SYN_469",
       "LabelHash": -848927092,
@@ -9931,10 +10095,10 @@
       "Index": 315,
       "LabelName": "WAZAINFO_SYN_494",
       "LabelHash": -1608441980,
-      "OriginalText": "会让对手的特性变为和自己一样的特性。",
+      "OriginalText": "会让对手的特性变为和自己相同的特性。",
       "TextInfos": [
         {
-          "Text": "会让对手的特性变为和自己一样的特性。",
+          "Text": "会让对手的特性变为和自己相同的特性。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -15106,6 +15270,68 @@
       "StyleCode": 68
     },
     {
+      "Index": 579,
+      "LabelName": "WAZAINFO_SYN_819",
+      "LabelHash": 1039629479,
+      "OriginalText": "会让对手陷入束缚状态。",
+      "TextInfos": [
+        {
+          "Text": "会让对手陷入束缚状态。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 580,
+      "LabelName": "WAZAINFO_SYN_820",
+      "LabelHash": -1333023519,
+      "OriginalText": "自己的剩余HP越少，威力就会越小。\n威力为1～150。",
+      "TextInfos": [
+        {
+          "Text": "自己的剩余HP越少，威力就会越小。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "威力为1～150。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 586,
       "LabelName": "WAZAINFO_SYN_826",
       "LabelHash": -526454465,
@@ -15664,6 +15890,64 @@
       "StyleCode": 68
     },
     {
+      "Index": 617,
+      "LabelName": "WAZAINFO_SYN_856",
+      "LabelHash": -526454466,
+      "OriginalText": "会让自己的攻击、防御、速度之中的\n一种能力提高1阶。提高的能力会\n根据吞下的米立龙的形态而改变。",
+      "TextInfos": [
+        {
+          "Text": "会让自己的攻击、防御、速度之中的",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "一种能力提高1阶。提高的能力会",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "根据吞下的米立龙的形态而改变。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 618,
       "LabelName": "WAZAINFO_SYN_858",
       "LabelHash": -1689253880,
@@ -15929,6 +16213,46 @@
         },
         {
           "Text": "会让对手陷入中毒状态。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 627,
+      "LabelName": "WAZAINFO_SYN_867",
+      "LabelHash": -2092538410,
+      "OriginalText": "会让自己和同伴的特性\n变为和对手相同的特性。",
+      "TextInfos": [
+        {
+          "Text": "会让自己和同伴的特性",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "变为和对手相同的特性。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -17223,10 +17547,10 @@
       "Index": 673,
       "LabelName": "WAZAINFO_SYN_918",
       "LabelHash": -385291961,
-      "OriginalText": "若对手没有使用可抢先攻击的招式，\n则会失败。会让对手畏缩。",
+      "OriginalText": "会让对手畏缩。\n此招式必须在对手已经选择了可抢先攻击的招式，\n且对手在使用此招式的回合内还没有\n进行攻击时使出，否则会失败。",
       "TextInfos": [
         {
-          "Text": "若对手没有使用可抢先攻击的招式，",
+          "Text": "会让对手畏缩。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -17244,7 +17568,43 @@
           }
         },
         {
-          "Text": "则会失败。会让对手畏缩。",
+          "Text": "此招式必须在对手已经选择了可抢先攻击的招式，",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "且对手在使用此招式的回合内还没有",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "进行攻击时使出，否则会失败。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

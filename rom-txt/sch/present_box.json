@@ -580,7 +580,7 @@
       "Index": 18,
       "LabelName": "present_box_47",
       "LabelHash": 2075624617,
-      "OriginalText": "※未读邮件和未领取礼物的邮件\n　不会被删除。",
+      "OriginalText": "※未读邮件和尚未领取礼物的邮件\n　不会被删除。",
       "TextInfos": [
         {
           "Text": "{0}",
@@ -597,7 +597,7 @@
           }
         },
         {
-          "Text": "※未读邮件和未领取礼物的邮件",
+          "Text": "※未读邮件和尚未领取礼物的邮件",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -910,10 +910,10 @@
       "Index": 28,
       "LabelName": "present_box_58",
       "LabelHash": 2122678783,
-      "OriginalText": "过去赛季中未领取的\n对战证的礼物",
+      "OriginalText": "过去赛季中尚未领取的\n对战证的礼物",
       "TextInfos": [
         {
-          "Text": "过去赛季中未领取的",
+          "Text": "过去赛季中尚未领取的",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -950,10 +950,10 @@
       "Index": 29,
       "LabelName": "present_box_59",
       "LabelHash": 556594842,
-      "OriginalText": "已发送过去赛季中未领取的\n对战证的礼物。",
+      "OriginalText": "已发送过去赛季中尚未领取的\n对战证的礼物。",
       "TextInfos": [
         {
-          "Text": "已发送过去赛季中未领取的",
+          "Text": "已发送过去赛季中尚未领取的",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1822,6 +1822,108 @@
     },
     {
       "Index": 55,
+      "LabelName": "present_box_85",
+      "LabelHash": -1056543277,
+      "OriginalText": "关于您所咨询问题的回复",
+      "TextInfos": [
+        {
+          "Text": "关于您所咨询问题的回复",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 42
+    },
+    {
+      "Index": 56,
+      "LabelName": "present_box_86",
+      "LabelHash": -653258750,
+      "OriginalText": "来自运营委员会的联络",
+      "TextInfos": [
+        {
+          "Text": "来自运营委员会的联络",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 42
+    },
+    {
+      "Index": 57,
+      "LabelName": "present_box_87",
+      "LabelHash": 2075624605,
+      "OriginalText": "本次为您带来不便，我们深表歉意。\n作为补偿，我们已为您发送以下物品。\n今后也请继续支持《Pokémon Champions》。",
+      "TextInfos": [
+        {
+          "Text": "本次为您带来不便，我们深表歉意。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "作为补偿，我们已为您发送以下物品。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "今后也请继续支持《Pokémon Champions》。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 111
+    },
+    {
+      "Index": 58,
       "LabelName": "result_vp",
       "LabelHash": 1682290650,
       "OriginalText": "{0}VP",
@@ -1855,7 +1957,7 @@
       "StyleCode": 11
     },
     {
-      "Index": 56,
+      "Index": 59,
       "LabelName": "result_point",
       "LabelHash": -680874158,
       "OriginalText": "{0}",
@@ -1880,7 +1982,7 @@
       "StyleCode": 8
     },
     {
-      "Index": 57,
+      "Index": 60,
       "LabelName": "result_others",
       "LabelHash": -832846503,
       "OriginalText": "×{0}",
@@ -1914,7 +2016,7 @@
       "StyleCode": 10
     },
     {
-      "Index": 58,
+      "Index": 61,
       "LabelName": "present_box_change_vp",
       "LabelHash": 2060552737,
       "OriginalText": "已转换为VP的礼物。",
@@ -1936,7 +2038,7 @@
       "StyleCode": 27
     },
     {
-      "Index": 59,
+      "Index": 62,
       "LabelName": "starter_pack_title",
       "LabelHash": 268456614,
       "OriginalText": "“＋起始包”购买特典",
@@ -1958,7 +2060,7 @@
       "StyleCode": 110
     },
     {
-      "Index": 60,
+      "Index": 63,
       "LabelName": "starter_pack_main",
       "LabelHash": 1588109541,
       "OriginalText": "以下为“＋起始包”的购买特典。\n・能够放进盒子内的宝可梦数量增加50只\n・战斗音乐“对战（VS训练家）”\n　精灵宝可梦 Let's Go！皮卡丘／Let's Go！伊布\n・正式录用券30张\n・训练券50张",
@@ -2055,6 +2157,158 @@
         },
         {
           "Text": "・训练券50张",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 111
+    },
+    {
+      "Index": 64,
+      "LabelName": "beginners_pack_title",
+      "LabelHash": -109120950,
+      "OriginalText": "“新手包”购买特典",
+      "TextInfos": [
+        {
+          "Text": "“新手包”购买特典",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 110
+    },
+    {
+      "Index": 65,
+      "LabelName": "beginners_pack_main",
+      "LabelHash": -1905585233,
+      "OriginalText": "以下为“新手包”的购买特典。\n・能够放进盒子内的宝可梦数量增加20只\n・战斗音乐“对战：洗翠的人”\n　宝可梦传说 阿尔宙斯\n・正式录用券15张\n・训练券20张\n・稀有精灵球保证券5张",
+      "TextInfos": [
+        {
+          "Text": "以下为“新手包”的购买特典。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "・能够放进盒子内的宝可梦数量增加20只",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "・战斗音乐“对战：洗翠的人”",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "　宝可梦传说 阿尔宙斯",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "・正式录用券15张",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "・训练券20张",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "・稀有精灵球保证券5张",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

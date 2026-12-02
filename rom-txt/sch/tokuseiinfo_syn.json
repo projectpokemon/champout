@@ -576,6 +576,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 15,
+      "LabelName": "TOKUSEIINFO_SYN_016",
+      "LabelHash": 2102945867,
+      "OriginalText": "会让自己的属性变为和\n让自己受到伤害的招式相同的属性。",
+      "TextInfos": [
+        {
+          "Text": "会让自己的属性变为和",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "让自己受到伤害的招式相同的属性。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 16,
       "LabelName": "TOKUSEIINFO_SYN_017",
       "LabelHash": 2102945868,
@@ -601,7 +641,7 @@
       "Index": 17,
       "LabelName": "TOKUSEIINFO_SYN_018",
       "LabelHash": 2102945861,
-      "OriginalText": "火属性的招式攻击将无效，\n且自己会变为引火状态。",
+      "OriginalText": "火属性的招式攻击将无效，\n且自己会变为火属性威力提高状态。",
       "TextInfos": [
         {
           "Text": "火属性的招式攻击将无效，",
@@ -622,7 +662,7 @@
           }
         },
         {
-          "Text": "且自己会变为引火状态。",
+          "Text": "且自己会变为火属性威力提高状态。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -747,10 +787,28 @@
       "Index": 22,
       "LabelName": "TOKUSEIINFO_SYN_023",
       "LabelHash": -625937483,
-      "OriginalText": "对手无法进行替换。",
+      "OriginalText": "对手无法进行替换。\n对幽灵属性的宝可梦将无效。",
       "TextInfos": [
         {
           "Text": "对手无法进行替换。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "对幽灵属性的宝可梦将无效。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1315,6 +1373,28 @@
       "TextInfos": [
         {
           "Text": "不会陷入冰冻状态。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 40,
+      "LabelName": "TOKUSEIINFO_SYN_041",
+      "LabelHash": -1432506539,
+      "OriginalText": "不会陷入灼伤状态。",
+      "TextInfos": [
+        {
+          "Text": "不会陷入灼伤状态。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2745,7 +2825,7 @@
       "Index": 83,
       "LabelName": "TOKUSEIINFO_SYN_084",
       "LabelHash": 893092284,
-      "OriginalText": "失去携带的道具时，\n速度会变为2倍。",
+      "OriginalText": "失去携带的道具时，\n速度会变为2倍。\n回到同行队伍后，\n变为2倍的速度会复原。",
       "TextInfos": [
         {
           "Text": "失去携带的道具时，",
@@ -2767,6 +2847,42 @@
         },
         {
           "Text": "速度会变为2倍。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "回到同行队伍后，",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "变为2倍的速度会复原。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2905,6 +3021,64 @@
         },
         {
           "Text": "但大晴天状态时，会在回合结束时减少最大HP的1/8。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 87,
+      "LabelName": "TOKUSEIINFO_SYN_088",
+      "LabelHash": 893092280,
+      "OriginalText": "比较对手的防御和特防的数值，\n若防御更高，则会让自己的特攻提高1阶。\n若特防更高，则会让自己的攻击提高1阶。",
+      "TextInfos": [
+        {
+          "Text": "比较对手的防御和特防的数值，",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "若防御更高，则会让自己的特攻提高1阶。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "若特防更高，则会让自己的攻击提高1阶。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3688,6 +3862,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 111,
+      "LabelName": "TOKUSEIINFO_SYN_112",
+      "LabelHash": 2102945968,
+      "OriginalText": "自出场时起，在5回合内\n攻击和速度会变为1/2。",
+      "TextInfos": [
+        {
+          "Text": "自出场时起，在5回合内",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "攻击和速度会变为1/2。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 112,
       "LabelName": "TOKUSEIINFO_SYN_113",
       "LabelHash": 2102945967,
@@ -3731,6 +3945,46 @@
         },
         {
           "Text": "威吓也将无效。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 113,
+      "LabelName": "TOKUSEIINFO_SYN_114",
+      "LabelHash": 2102945962,
+      "OriginalText": "将水属性的招式吸引到自己身上。\n该招式将无效，且特攻会提高1阶。",
+      "TextInfos": [
+        {
+          "Text": "将水属性的招式吸引到自己身上。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "该招式将无效，且特攻会提高1阶。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3891,10 +4145,10 @@
       "Index": 119,
       "LabelName": "TOKUSEIINFO_SYN_120",
       "LabelHash": -625937389,
-      "OriginalText": "会让自己也受到伤害的\n招式的威力会变为1.2倍。",
+      "OriginalText": "自己也会受到伤害的招式或是\n落空时会受到伤害的招式的\n威力会变为1.2倍。",
       "TextInfos": [
         {
-          "Text": "会让自己也受到伤害的",
+          "Text": "自己也会受到伤害的招式或是",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3912,7 +4166,25 @@
           }
         },
         {
-          "Text": "招式的威力会变为1.2倍。",
+          "Text": "落空时会受到伤害的招式的",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "威力会变为1.2倍。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4375,6 +4647,46 @@
         },
         {
           "Text": "受到的伤害会减半。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 136,
+      "LabelName": "TOKUSEIINFO_SYN_137",
+      "LabelHash": 940146549,
+      "OriginalText": "陷入中毒、剧毒状态时，\n物理招式的威力会变为2倍。",
+      "TextInfos": [
+        {
+          "Text": "陷入中毒、剧毒状态时，",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "物理招式的威力会变为2倍。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6078,6 +6390,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 194,
+      "LabelName": "TOKUSEIINFO_SYN_195",
+      "LabelHash": -1835790975,
+      "OriginalText": "受到水属性招式的伤害时，\n防御会提高2阶。",
+      "TextInfos": [
+        {
+          "Text": "受到水属性招式的伤害时，",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "防御会提高2阶。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 195,
       "LabelName": "TOKUSEIINFO_SYN_196",
       "LabelHash": -1835790972,
@@ -6402,6 +6754,64 @@
       "StyleCode": 69
     },
     {
+      "Index": 209,
+      "LabelName": "TOKUSEIINFO_SYN_210",
+      "LabelHash": 2102945935,
+      "OriginalText": "用攻击打倒对手时，\n攻击、特攻、速度会提高1阶。\n在1场战斗中只会发动1次。",
+      "TextInfos": [
+        {
+          "Text": "用攻击打倒对手时，",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "攻击、特攻、速度会提高1阶。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "在1场战斗中只会发动1次。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 211,
       "LabelName": "TOKUSEIINFO_SYN_212",
       "LabelHash": 2102945933,
@@ -6587,10 +6997,28 @@
       "Index": 221,
       "LabelName": "TOKUSEIINFO_SYN_222",
       "LabelHash": -625937422,
-      "OriginalText": "会变为和被打倒的同伴相同的特性。",
+      "OriginalText": "场上的同伴被打倒时，\n会变为和该同伴相同的特性。",
       "TextInfos": [
         {
-          "Text": "会变为和被打倒的同伴相同的特性。",
+          "Text": "场上的同伴被打倒时，",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "会变为和该同伴相同的特性。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6827,7 +7255,7 @@
       "Index": 241,
       "LabelName": "TOKUSEIINFO_SYN_242",
       "LabelHash": -1432506476,
-      "OriginalText": "会无视具有吸引招式效果的\n特性或招式的影响。",
+      "OriginalText": "会无视具有吸引招式效果的\n特性或招式的影响。\n能无视对手的替身使用招式。",
       "TextInfos": [
         {
           "Text": "会无视具有吸引招式效果的",
@@ -6849,6 +7277,24 @@
         },
         {
           "Text": "特性或招式的影响。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "能无视对手的替身使用招式。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7286,6 +7732,50 @@
       "StyleCode": 69
     },
     {
+      "Index": 261,
+      "LabelName": "TOKUSEIINFO_SYN_262",
+      "LabelHash": 1699661406,
+      "OriginalText": "电属性招式的威力会变为1.3倍。",
+      "TextInfos": [
+        {
+          "Text": "电属性招式的威力会变为1.3倍。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 262,
+      "LabelName": "TOKUSEIINFO_SYN_263",
+      "LabelHash": 1699661407,
+      "OriginalText": "龙属性招式的威力会变为1.5倍。",
+      "TextInfos": [
+        {
+          "Text": "龙属性招式的威力会变为1.5倍。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 268,
       "LabelName": "TOKUSEIINFO_SYN_269",
       "LabelHash": 1699661401,
@@ -7471,6 +7961,64 @@
       "TextInfos": [
         {
           "Text": "回到同行队伍后，会变为全能形态。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 278,
+      "LabelName": "TOKUSEIINFO_SYN_279",
+      "LabelHash": -1029221954,
+      "OriginalText": "出场时，若同伴为吃吼霸，\n则会进入其口中，让吃吼霸的\n攻击、防御、特攻、特防、速度提高2阶。",
+      "TextInfos": [
+        {
+          "Text": "出场时，若同伴为吃吼霸，",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "则会进入其口中，让吃吼霸的",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "攻击、防御、特攻、特防、速度提高2阶。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7693,6 +8241,28 @@
         },
         {
           "Text": "最多会提高至50%。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 293,
+      "LabelName": "TOKUSEIINFO_SYN_294",
+      "LabelHash": -1835791005,
+      "OriginalText": "出场时，会让自己获得与同伴相同的能力变化。",
+      "TextInfos": [
+        {
+          "Text": "出场时，会让自己获得与同伴相同的能力变化。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -8209,6 +8779,28 @@
       "TextInfos": [
         {
           "Text": "因接触类招式而受到的伤害会减半。",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 0,
+      "ArticleCode": 1,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 319,
+      "LabelName": "TOKUSEIINFO_SYN_320",
+      "LabelHash": -625937323,
+      "OriginalText": "出场时，特攻会提高1阶。",
+      "TextInfos": [
+        {
+          "Text": "出场时，特攻会提高1阶。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

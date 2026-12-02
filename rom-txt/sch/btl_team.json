@@ -225,10 +225,28 @@
       "Index": 9,
       "LabelName": "btl_team_ui_syn_error_10",
       "LabelHash": 2116515705,
-      "OriginalText": "受限宝可梦过多。",
+      "OriginalText": "队伍中有太多\n在组建时有限制的宝可梦。",
       "TextInfos": [
         {
-          "Text": "受限宝可梦过多。",
+          "Text": "队伍中有太多",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "在组建时有限制的宝可梦。",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
