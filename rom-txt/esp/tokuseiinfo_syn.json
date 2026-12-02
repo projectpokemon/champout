@@ -576,6 +576,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 15,
+      "LabelName": "TOKUSEIINFO_SYN_016",
+      "LabelHash": 2102945867,
+      "OriginalText": "Cambia el tipo del Pokémon al tipo del movimiento del que\nrecibe daño.",
+      "TextInfos": [
+        {
+          "Text": "Cambia el tipo del Pokémon al tipo del movimiento del que",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "recibe daño.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 16,
       "LabelName": "TOKUSEIINFO_SYN_017",
       "LabelHash": 2102945868,
@@ -619,7 +659,7 @@
       "Index": 17,
       "LabelName": "TOKUSEIINFO_SYN_018",
       "LabelHash": 2102945861,
-      "OriginalText": "Hace al Pokémon inmune a los movimientos de tipo Fuego\ny le provoca el estado Absorbe Fuego si recibe uno.",
+      "OriginalText": "Hace al Pokémon inmune a los movimientos de tipo Fuego\ny le provoca el estado Fuego avivado si recibe uno.",
       "TextInfos": [
         {
           "Text": "Hace al Pokémon inmune a los movimientos de tipo Fuego",
@@ -640,7 +680,7 @@
           }
         },
         {
-          "Text": "y le provoca el estado Absorbe Fuego si recibe uno.",
+          "Text": "y le provoca el estado Fuego avivado si recibe uno.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -819,10 +859,28 @@
       "Index": 22,
       "LabelName": "TOKUSEIINFO_SYN_023",
       "LabelHash": -625937483,
-      "OriginalText": "Impide que el rival sea cambiado por otro Pokémon.",
+      "OriginalText": "Impide que el rival sea cambiado por otro Pokémon.\nNo afecta a los Pokémon de tipo Fantasma.",
       "TextInfos": [
         {
           "Text": "Impide que el rival sea cambiado por otro Pokémon.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "No afecta a los Pokémon de tipo Fantasma.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1441,6 +1499,28 @@
       "TextInfos": [
         {
           "Text": "Evita que el Pokémon pueda ser congelado.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 40,
+      "LabelName": "TOKUSEIINFO_SYN_041",
+      "LabelHash": -1432506539,
+      "OriginalText": "Evita que el Pokémon pueda ser quemado.",
+      "TextInfos": [
+        {
+          "Text": "Evita que el Pokémon pueda ser quemado.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3007,10 +3087,10 @@
       "Index": 81,
       "LabelName": "TOKUSEIINFO_SYN_082",
       "LabelHash": 893092290,
-      "OriginalText": "Permite que el Pokémon consuma la baya que lleva cuando\nsus PS máximos se ven reducidos a la mitad o menos en vez\nde esperar a que le queden 1/4 o menos.",
+      "OriginalText": "Hace que el Pokémon consuma la baya que lleva cuando\nsus PS máximos se ven reducidos a la mitad o menos en vez\nde esperar a que le queden 1/4 o menos.",
       "TextInfos": [
         {
-          "Text": "Permite que el Pokémon consuma la baya que lleva cuando",
+          "Text": "Hace que el Pokémon consuma la baya que lleva cuando",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3105,7 +3185,7 @@
       "Index": 83,
       "LabelName": "TOKUSEIINFO_SYN_084",
       "LabelHash": 893092284,
-      "OriginalText": "Duplica la Velocidad del Pokémon si consume o pierde\nel objeto que lleva.",
+      "OriginalText": "Duplica la Velocidad del Pokémon si consume o pierde\nel objeto que lleva. La Velocidad duplicada vuelve a su valor\noriginal cuando se retira del combate.",
       "TextInfos": [
         {
           "Text": "Duplica la Velocidad del Pokémon si consume o pierde",
@@ -3126,7 +3206,25 @@
           }
         },
         {
-          "Text": "el objeto que lleva.",
+          "Text": "el objeto que lleva. La Velocidad duplicada vuelve a su valor",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "original cuando se retira del combate.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3301,6 +3399,82 @@
         },
         {
           "Text": "cuando hace sol.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 87,
+      "LabelName": "TOKUSEIINFO_SYN_088",
+      "LabelHash": 893092280,
+      "OriginalText": "Compara los valores de la Defensa y la Defensa Especial\ndel rival. Si el valor de la Defensa es más alto, aumenta\nun nivel el Ataque Especial del Pokémon. Si es más alto\nel de la Defensa Especial, aumenta un nivel su Ataque.",
+      "TextInfos": [
+        {
+          "Text": "Compara los valores de la Defensa y la Defensa Especial",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "del rival. Si el valor de la Defensa es más alto, aumenta",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "un nivel el Ataque Especial del Pokémon. Si es más alto",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "el de la Defensa Especial, aumenta un nivel su Ataque.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4192,6 +4366,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 111,
+      "LabelName": "TOKUSEIINFO_SYN_112",
+      "LabelHash": 2102945968,
+      "OriginalText": "Reduce a la mitad el Ataque y la Velocidad del Pokémon\ndurante cinco turnos cuando entra en combate.",
+      "TextInfos": [
+        {
+          "Text": "Reduce a la mitad el Ataque y la Velocidad del Pokémon",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "durante cinco turnos cuando entra en combate.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 112,
       "LabelName": "TOKUSEIINFO_SYN_113",
       "LabelHash": 2102945967,
@@ -4235,6 +4449,64 @@
         },
         {
           "Text": "sienta intimidado.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 113,
+      "LabelName": "TOKUSEIINFO_SYN_114",
+      "LabelHash": 2102945962,
+      "OriginalText": "Atrae hacia el Pokémon los movimientos de tipo Agua y lo hace\ninmune a ellos. Además, aumenta un nivel su Ataque Especial si\nrecibe uno.",
+      "TextInfos": [
+        {
+          "Text": "Atrae hacia el Pokémon los movimientos de tipo Agua y lo hace",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "inmune a ellos. Además, aumenta un nivel su Ataque Especial si",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "recibe uno.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4413,7 +4685,7 @@
       "Index": 119,
       "LabelName": "TOKUSEIINFO_SYN_120",
       "LabelHash": -625937389,
-      "OriginalText": "Aumenta un 20 % la potencia de los movimientos del Pokémon\nque también hieren al usuario.",
+      "OriginalText": "Aumenta un 20 % la potencia de los movimientos del Pokémon\nque hieren al usuario, ya sea al usarlos o al fallar.",
       "TextInfos": [
         {
           "Text": "Aumenta un 20 % la potencia de los movimientos del Pokémon",
@@ -4434,7 +4706,7 @@
           }
         },
         {
-          "Text": "que también hieren al usuario.",
+          "Text": "que hieren al usuario, ya sea al usarlos o al fallar.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4861,6 +5133,46 @@
         },
         {
           "Text": "PS están al máximo.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 136,
+      "LabelName": "TOKUSEIINFO_SYN_137",
+      "LabelHash": 940146549,
+      "OriginalText": "Duplica la potencia de los ataques físicos del Pokémon\ncuando está envenenado o gravemente envenenado.",
+      "TextInfos": [
+        {
+          "Text": "Duplica la potencia de los ataques físicos del Pokémon",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "cuando está envenenado o gravemente envenenado.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6762,6 +7074,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 194,
+      "LabelName": "TOKUSEIINFO_SYN_195",
+      "LabelHash": -1835790975,
+      "OriginalText": "Aumenta dos niveles la Defensa del Pokémon si recibe daño\nde un movimiento de tipo Agua.",
+      "TextInfos": [
+        {
+          "Text": "Aumenta dos niveles la Defensa del Pokémon si recibe daño",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "de un movimiento de tipo Agua.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 195,
       "LabelName": "TOKUSEIINFO_SYN_196",
       "LabelHash": -1835790972,
@@ -7176,6 +7528,64 @@
       "StyleCode": 69
     },
     {
+      "Index": 209,
+      "LabelName": "TOKUSEIINFO_SYN_210",
+      "LabelHash": 2102945935,
+      "OriginalText": "Aumenta un nivel el Ataque, el Ataque Especial y la Velocidad\ndel Pokémon cuando debilita a un objetivo con un ataque.\nSolo tiene efecto una vez por combate.",
+      "TextInfos": [
+        {
+          "Text": "Aumenta un nivel el Ataque, el Ataque Especial y la Velocidad",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "del Pokémon cuando debilita a un objetivo con un ataque.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Solo tiene efecto una vez por combate.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 211,
       "LabelName": "TOKUSEIINFO_SYN_212",
       "LabelHash": 2102945933,
@@ -7397,10 +7807,10 @@
       "Index": 221,
       "LabelName": "TOKUSEIINFO_SYN_222",
       "LabelHash": -625937422,
-      "OriginalText": "Hace que el Pokémon adquiera la habilidad de un aliado\ndebilitado.",
+      "OriginalText": "Sustituye la habilidad del Pokémon por la de un aliado\npresente en combate cuando este se debilita.",
       "TextInfos": [
         {
-          "Text": "Hace que el Pokémon adquiera la habilidad de un aliado",
+          "Text": "Sustituye la habilidad del Pokémon por la de un aliado",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7418,7 +7828,7 @@
           }
         },
         {
-          "Text": "debilitado.",
+          "Text": "presente en combate cuando este se debilita.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7637,7 +8047,7 @@
       "Index": 241,
       "LabelName": "TOKUSEIINFO_SYN_242",
       "LabelHash": -1432506476,
-      "OriginalText": "Ignora los efectos de las habilidades o los movimientos que\npermiten a un Pokémon centrar la atención sobre sí.",
+      "OriginalText": "Ignora los efectos de las habilidades o los movimientos que\npermiten a un Pokémon centrar la atención sobre sí. Cuando\nel Pokémon usa un movimiento, ignora el sustituto del objetivo.",
       "TextInfos": [
         {
           "Text": "Ignora los efectos de las habilidades o los movimientos que",
@@ -7658,7 +8068,25 @@
           }
         },
         {
-          "Text": "permiten a un Pokémon centrar la atención sobre sí.",
+          "Text": "permiten a un Pokémon centrar la atención sobre sí. Cuando",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "el Pokémon usa un movimiento, ignora el sustituto del objetivo.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -8186,6 +8614,86 @@
       "StyleCode": 69
     },
     {
+      "Index": 261,
+      "LabelName": "TOKUSEIINFO_SYN_262",
+      "LabelHash": 1699661406,
+      "OriginalText": "Aumenta un 30 % la potencia de los movimientos de tipo\nEléctrico del Pokémon.",
+      "TextInfos": [
+        {
+          "Text": "Aumenta un 30 % la potencia de los movimientos de tipo",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Eléctrico del Pokémon.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 262,
+      "LabelName": "TOKUSEIINFO_SYN_263",
+      "LabelHash": 1699661407,
+      "OriginalText": "Aumenta un 50 % la potencia de los movimientos de tipo\nDragón del Pokémon.",
+      "TextInfos": [
+        {
+          "Text": "Aumenta un 50 % la potencia de los movimientos de tipo",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Dragón del Pokémon.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 268,
       "LabelName": "TOKUSEIINFO_SYN_269",
       "LabelHash": 1699661401,
@@ -8440,6 +8948,82 @@
       "StyleCode": 69
     },
     {
+      "Index": 278,
+      "LabelName": "TOKUSEIINFO_SYN_279",
+      "LabelHash": -1029221954,
+      "OriginalText": "Cuando el Pokémon entra en combate y coincide con un\nDondozo aliado, se cuela en el interior de su boca.\nAumenta dos niveles el Ataque, la Defensa, el Ataque Especial,\nla Defensa Especial y la Velocidad del Dondozo.",
+      "TextInfos": [
+        {
+          "Text": "Cuando el Pokémon entra en combate y coincide con un",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Dondozo aliado, se cuela en el interior de su boca.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Aumenta dos niveles el Ataque, la Defensa, el Ataque Especial,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "la Defensa Especial y la Velocidad del Dondozo.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 279,
       "LabelName": "TOKUSEIINFO_SYN_280",
       "LabelHash": 893092354,
@@ -8665,6 +9249,46 @@
         },
         {
           "Text": "que se haya debilitado, hasta un máximo del 50 %.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 293,
+      "LabelName": "TOKUSEIINFO_SYN_294",
+      "LabelHash": -1835791005,
+      "OriginalText": "El Pokémon copia los cambios en las características de\nun aliado cuando entra en combate.",
+      "TextInfos": [
+        {
+          "Text": "El Pokémon copia los cambios en las características de",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "un aliado cuando entra en combate.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -9271,6 +9895,46 @@
         },
         {
           "Text": "movimientos de contacto.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 319,
+      "LabelName": "TOKUSEIINFO_SYN_320",
+      "LabelHash": -625937323,
+      "OriginalText": "Aumenta un nivel el Ataque Especial del Pokémon cuando entra\nen combate.",
+      "TextInfos": [
+        {
+          "Text": "Aumenta un nivel el Ataque Especial del Pokémon cuando entra",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "en combate.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

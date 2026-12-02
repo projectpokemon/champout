@@ -1789,7 +1789,7 @@
       "Index": 29,
       "LabelName": "achive_info_9010_5",
       "LabelHash": 1651536670,
-      "OriginalText": "Consigue {0} sobreprenda.\n(Las prendas superiores no cuentan).",
+      "OriginalText": "Consigue {0} sobreprenda o capa intermedia.\n(Las prendas superiores no cuentan).",
       "TextInfos": [
         {
           "Text": "Consigue ",
@@ -1814,6 +1814,60 @@
         },
         {
           "Text": " sobreprenda",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 23,
+            "TagId": 1,
+            "Params": [
+              0,
+              205,
+              0,
+              0,
+              2,
+              0,
+              115,
+              0
+            ]
+          }
+        },
+        {
+          "Text": " o capa",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 2,
+          "TagInfo": {
+            "TagGroupId": 23,
+            "TagId": 1,
+            "Params": [
+              0,
+              205,
+              0,
+              0,
+              2,
+              0,
+              115,
+              0
+            ]
+          }
+        },
+        {
+          "Text": " intermedia",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
