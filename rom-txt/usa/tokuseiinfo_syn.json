@@ -540,6 +540,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 15,
+      "LabelName": "TOKUSEIINFO_SYN_016",
+      "LabelHash": 2102945867,
+      "OriginalText": "The Pokémon becomes the same type as the move that it\ntook damage from.",
+      "TextInfos": [
+        {
+          "Text": "The Pokémon becomes the same type as the move that it",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "took damage from.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 16,
       "LabelName": "TOKUSEIINFO_SYN_017",
       "LabelHash": 2102945868,
@@ -565,7 +605,7 @@
       "Index": 17,
       "LabelName": "TOKUSEIINFO_SYN_018",
       "LabelHash": 2102945861,
-      "OriginalText": "Fire-type moves do not work on the Pokémon. Instead, they\ngive the Pokémon the Flash Fire status.",
+      "OriginalText": "Fire-type moves do not work on the Pokémon. Instead, they\ngive the Pokémon the Fire Boost status.",
       "TextInfos": [
         {
           "Text": "Fire-type moves do not work on the Pokémon. Instead, they",
@@ -586,7 +626,7 @@
           }
         },
         {
-          "Text": "give the Pokémon the Flash Fire status.",
+          "Text": "give the Pokémon the Fire Boost status.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -747,10 +787,28 @@
       "Index": 22,
       "LabelName": "TOKUSEIINFO_SYN_023",
       "LabelHash": -625937483,
-      "OriginalText": "Opponents cannot be switched out of battle.",
+      "OriginalText": "Opponents cannot be switched out of battle. Ghost-type\nPokémon are unaffected.",
       "TextInfos": [
         {
-          "Text": "Opponents cannot be switched out of battle.",
+          "Text": "Opponents cannot be switched out of battle. Ghost-type",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Pokémon are unaffected.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1351,6 +1409,28 @@
       "TextInfos": [
         {
           "Text": "The Pokémon cannot be frozen.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 40,
+      "LabelName": "TOKUSEIINFO_SYN_041",
+      "LabelHash": -1432506539,
+      "OriginalText": "The Pokémon cannot be burned.",
+      "TextInfos": [
+        {
+          "Text": "The Pokémon cannot be burned.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2925,7 +3005,7 @@
       "Index": 83,
       "LabelName": "TOKUSEIINFO_SYN_084",
       "LabelHash": 893092284,
-      "OriginalText": "Doubles the Pokémon’s Speed stat when its held item is\nconsumed or lost.",
+      "OriginalText": "Doubles the Pokémon’s Speed stat when its held item is\nconsumed or lost. If the Pokémon switches out of battle, its\ndoubled Speed stat returns to its usual value.",
       "TextInfos": [
         {
           "Text": "Doubles the Pokémon’s Speed stat when its held item is",
@@ -2946,7 +3026,25 @@
           }
         },
         {
-          "Text": "consumed or lost.",
+          "Text": "consumed or lost. If the Pokémon switches out of battle, its",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "doubled Speed stat returns to its usual value.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3103,6 +3201,82 @@
         },
         {
           "Text": "1/8 of its max HP at the end of every turn in harsh sunlight.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 87,
+      "LabelName": "TOKUSEIINFO_SYN_088",
+      "LabelHash": 893092280,
+      "OriginalText": "Boosts the Pokémon’s Sp. Atk stat by 1 stage if opponents’\nDefense stats are higher than their Sp. Def stats. Boosts the\nPokémon’s Attack stat by 1 stage if opponents’ Sp. Def stats\nare higher than their Defense stats.",
+      "TextInfos": [
+        {
+          "Text": "Boosts the Pokémon’s Sp. Atk stat by 1 stage if opponents’",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Defense stats are higher than their Sp. Def stats. Boosts the",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Pokémon’s Attack stat by 1 stage if opponents’ Sp. Def stats",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "are higher than their Defense stats.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3904,6 +4078,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 111,
+      "LabelName": "TOKUSEIINFO_SYN_112",
+      "LabelHash": 2102945968,
+      "OriginalText": "Halves the Pokémon’s Attack and Speed stats for 5 turns when\nthe Pokémon enters a battle.",
+      "TextInfos": [
+        {
+          "Text": "Halves the Pokémon’s Attack and Speed stats for 5 turns when",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "the Pokémon enters a battle.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 112,
       "LabelName": "TOKUSEIINFO_SYN_113",
       "LabelHash": 2102945967,
@@ -3929,6 +4143,64 @@
         },
         {
           "Text": "Fighting-type moves. It is also unaffected by Intimidate.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 113,
+      "LabelName": "TOKUSEIINFO_SYN_114",
+      "LabelHash": 2102945962,
+      "OriginalText": "The Pokémon draws in all Water-type moves. These moves do\nnot work on the Pokémon. Instead, they boost its Sp. Atk stat by\n1 stage.",
+      "TextInfos": [
+        {
+          "Text": "The Pokémon draws in all Water-type moves. These moves do",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "not work on the Pokémon. Instead, they boost its Sp. Atk stat by",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "1 stage.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -4537,6 +4809,46 @@
       "TextInfos": [
         {
           "Text": "Halves the damage the Pokémon takes while its HP is full.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 136,
+      "LabelName": "TOKUSEIINFO_SYN_137",
+      "LabelHash": 940146549,
+      "OriginalText": "Doubles the power of the Pokémon’s physical moves if the\nPokémon is poisoned or badly poisoned.",
+      "TextInfos": [
+        {
+          "Text": "Doubles the power of the Pokémon’s physical moves if the",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Pokémon is poisoned or badly poisoned.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6312,6 +6624,46 @@
       "StyleCode": 69
     },
     {
+      "Index": 194,
+      "LabelName": "TOKUSEIINFO_SYN_195",
+      "LabelHash": -1835790975,
+      "OriginalText": "When the Pokémon takes damage from a Water-type move, its\nDefense stat is boosted by 2 stages.",
+      "TextInfos": [
+        {
+          "Text": "When the Pokémon takes damage from a Water-type move, its",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Defense stat is boosted by 2 stages.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 195,
       "LabelName": "TOKUSEIINFO_SYN_196",
       "LabelHash": -1835790972,
@@ -6654,6 +7006,64 @@
       "StyleCode": 69
     },
     {
+      "Index": 209,
+      "LabelName": "TOKUSEIINFO_SYN_210",
+      "LabelHash": 2102945935,
+      "OriginalText": "When the Pokémon knocks out a target with an attack, its\nAttack, Sp. Atk, and Speed stats are boosted by 1 stage.\nThis Ability is triggered only once per battle.",
+      "TextInfos": [
+        {
+          "Text": "When the Pokémon knocks out a target with an attack, its",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Attack, Sp. Atk, and Speed stats are boosted by 1 stage.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "This Ability is triggered only once per battle.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 211,
       "LabelName": "TOKUSEIINFO_SYN_212",
       "LabelHash": 2102945933,
@@ -6857,10 +7267,10 @@
       "Index": 221,
       "LabelName": "TOKUSEIINFO_SYN_222",
       "LabelHash": -625937422,
-      "OriginalText": "The Pokémon changes its Ability to match that of a\ndefeated ally.",
+      "OriginalText": "When an ally on the field is defeated, the Pokémon changes its\nAbility to match that of its ally.",
       "TextInfos": [
         {
-          "Text": "The Pokémon changes its Ability to match that of a",
+          "Text": "When an ally on the field is defeated, the Pokémon changes its",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6878,7 +7288,7 @@
           }
         },
         {
-          "Text": "defeated ally.",
+          "Text": "Ability to match that of its ally.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7115,7 +7525,7 @@
       "Index": 241,
       "LabelName": "TOKUSEIINFO_SYN_242",
       "LabelHash": -1432506476,
-      "OriginalText": "The Pokémon ignores the effects of Abilities and moves that\ndraw in moves.",
+      "OriginalText": "The Pokémon ignores the effects of Abilities and moves that\ndraw in moves. When using its moves, the Pokémon ignores the\neffects of targets’ substitutes.",
       "TextInfos": [
         {
           "Text": "The Pokémon ignores the effects of Abilities and moves that",
@@ -7136,7 +7546,25 @@
           }
         },
         {
-          "Text": "draw in moves.",
+          "Text": "draw in moves. When using its moves, the Pokémon ignores the",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "effects of targets’ substitutes.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -7610,6 +8038,50 @@
       "StyleCode": 69
     },
     {
+      "Index": 261,
+      "LabelName": "TOKUSEIINFO_SYN_262",
+      "LabelHash": 1699661406,
+      "OriginalText": "Boosts the power of the Pokémon’s Electric-type moves by 30%.",
+      "TextInfos": [
+        {
+          "Text": "Boosts the power of the Pokémon’s Electric-type moves by 30%.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 262,
+      "LabelName": "TOKUSEIINFO_SYN_263",
+      "LabelHash": 1699661407,
+      "OriginalText": "Boosts the power of the Pokémon’s Dragon-type moves by 50%.",
+      "TextInfos": [
+        {
+          "Text": "Boosts the power of the Pokémon’s Dragon-type moves by 50%.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 268,
       "LabelName": "TOKUSEIINFO_SYN_269",
       "LabelHash": 1699661401,
@@ -7864,6 +8336,82 @@
       "StyleCode": 69
     },
     {
+      "Index": 278,
+      "LabelName": "TOKUSEIINFO_SYN_279",
+      "LabelHash": -1029221954,
+      "OriginalText": "When the Pokémon enters a battle, it goes inside the mouth of\nan ally Dondozo if one is on the field. The Dondozo’s Attack,\nDefense, Sp. Atk, Sp. Def, and Speed stats are boosted by 2\nstages.",
+      "TextInfos": [
+        {
+          "Text": "When the Pokémon enters a battle, it goes inside the mouth of",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "an ally Dondozo if one is on the field. The Dondozo’s Attack,",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Defense, Sp. Atk, Sp. Def, and Speed stats are boosted by 2",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "stages.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
       "Index": 279,
       "LabelName": "TOKUSEIINFO_SYN_280",
       "LabelHash": 893092354,
@@ -8071,6 +8619,46 @@
         },
         {
           "Text": "defeated in the battle already. The maximum boost is 50%.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 293,
+      "LabelName": "TOKUSEIINFO_SYN_294",
+      "LabelHash": -1835791005,
+      "OriginalText": "When the Pokémon enters a battle, it copies an ally’s stat\nchanges.",
+      "TextInfos": [
+        {
+          "Text": "When the Pokémon enters a battle, it copies an ally’s stat",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "changes.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -8587,6 +9175,46 @@
       "TextInfos": [
         {
           "Text": "Halves the damage the Pokémon takes from contact moves.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 69
+    },
+    {
+      "Index": 319,
+      "LabelName": "TOKUSEIINFO_SYN_320",
+      "LabelHash": -625937323,
+      "OriginalText": "When the Pokémon enters a battle, its Sp. Atk stat is boosted\nby 1 stage.",
+      "TextInfos": [
+        {
+          "Text": "When the Pokémon enters a battle, its Sp. Atk stat is boosted",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "by 1 stage.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

@@ -1197,10 +1197,10 @@
       "Index": 33,
       "LabelName": "BTR_STATE_SYN_18_02",
       "LabelHash": -1529654722,
-      "OriginalText": "The Pokémon cannot use the same move twice\nin a row.",
+      "OriginalText": "The Pokémon cannot have the same move chosen\nfor it twice in a row.",
       "TextInfos": [
         {
-          "Text": "The Pokémon cannot use the same move twice",
+          "Text": "The Pokémon cannot have the same move chosen",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1218,7 +1218,7 @@
           }
         },
         {
-          "Text": "in a row.",
+          "Text": "for it twice in a row.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3185,7 +3185,7 @@
       "Index": 86,
       "LabelName": "BTR_STATE_SYN_54_02",
       "LabelHash": 1071358470,
-      "OriginalText": "For 4–5 turns, the Pokémon takes damage equal\nto 1/8 of its max HP at the end of every turn. It\ncannot be switched out of battle.",
+      "OriginalText": "For 4–5 turns, the Pokémon takes damage equal\nto 1/8 of its max HP at the end of every turn. It\nalso cannot be switched out of battle (unless it is\na Ghost-type Pokémon).",
       "TextInfos": [
         {
           "Text": "For 4–5 turns, the Pokémon takes damage equal",
@@ -3224,7 +3224,25 @@
           }
         },
         {
-          "Text": "cannot be switched out of battle.",
+          "Text": "also cannot be switched out of battle (unless it is",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "a Ghost-type Pokémon).",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5037,10 +5055,134 @@
       "Index": 153,
       "LabelName": "BTR_STATE_SYN_121_03",
       "LabelHash": 378218492,
-      "OriginalText": "Flash Fire",
+      "OriginalText": "Fire Boost",
       "TextInfos": [
         {
-          "Text": "Flash Fire",
+          "Text": "Fire Boost",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 154,
+      "LabelName": "BTR_STATE_SYN_122_02",
+      "LabelHash": -1187865484,
+      "OriginalText": "The Pokémon is inside a Dondozo’s mouth and\ncannot be hit by moves or take any actions.",
+      "TextInfos": [
+        {
+          "Text": "The Pokémon is inside a Dondozo’s mouth and",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "cannot be hit by moves or take any actions.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 155,
+      "LabelName": "BTR_STATE_SYN_122_03",
+      "LabelHash": 378218457,
+      "OriginalText": "Commander",
+      "TextInfos": [
+        {
+          "Text": "Commander",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 156,
+      "LabelName": "BTR_STATE_SYN_123_02",
+      "LabelHash": -1187865515,
+      "OriginalText": "The Pokémon has a Tatsugiri inside its mouth and\ncannot be switched out of battle.",
+      "TextInfos": [
+        {
+          "Text": "The Pokémon has a Tatsugiri inside its mouth and",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "cannot be switched out of battle.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 157,
+      "LabelName": "BTR_STATE_SYN_123_03",
+      "LabelHash": 378218426,
+      "OriginalText": "Commander",
+      "TextInfos": [
+        {
+          "Text": "Commander",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

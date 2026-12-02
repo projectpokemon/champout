@@ -297,10 +297,28 @@
       "Index": 9,
       "LabelName": "btl_team_ui_syn_error_10",
       "LabelHash": 2116515705,
-      "OriginalText": "Your team contains too many restricted Pokémon.",
+      "OriginalText": "Your team contains more than the allowable number of\nrestricted Pokémon.",
       "TextInfos": [
         {
-          "Text": "Your team contains too many restricted Pokémon.",
+          "Text": "Your team contains more than the allowable number of",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "restricted Pokémon.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

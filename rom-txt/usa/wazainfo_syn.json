@@ -2036,28 +2036,6 @@
       "StyleCode": 68
     },
     {
-      "Index": 65,
-      "LabelName": "WAZAINFO_SYN_147",
-      "LabelHash": -822075899,
-      "OriginalText": "Puts the target to sleep. Grass-type Pokémon are unaffected.",
-      "TextInfos": [
-        {
-          "Text": "Puts the target to sleep. Grass-type Pokémon are unaffected.",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        }
-      ],
-      "GenderCode": 0,
-      "CountabilityCode": 1,
-      "ArticleCode": 0,
-      "InitialSoundCode": 0,
-      "StyleCode": 68
-    },
-    {
       "Index": 66,
       "LabelName": "WAZAINFO_SYN_151",
       "LabelHash": -1628644952,
@@ -2185,10 +2163,50 @@
       "Index": 71,
       "LabelName": "WAZAINFO_SYN_157",
       "LabelHash": -822075898,
-      "OriginalText": "Has a 30% chance of making targets flinch.",
+      "OriginalText": "Has a 20% chance of making targets flinch.",
       "TextInfos": [
         {
-          "Text": "Has a 30% chance of making targets flinch.",
+          "Text": "Has a 20% chance of making targets flinch.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 72,
+      "LabelName": "WAZAINFO_SYN_160",
+      "LabelHash": 1100238400,
+      "OriginalText": "The user becomes the same type as the move at the top of the\nlist of moves it knows.",
+      "TextInfos": [
+        {
+          "Text": "The user becomes the same type as the move at the top of the",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "list of moves it knows.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2567,6 +2585,64 @@
         },
         {
           "Text": "(ranging between 20 and 200).",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 82,
+      "LabelName": "WAZAINFO_SYN_176",
+      "LabelHash": 1906807455,
+      "OriginalText": "Changes the user’s type so that the type of move last used by\nthe target will either be not very effective or have no effect\non the user.",
+      "TextInfos": [
+        {
+          "Text": "Changes the user’s type so that the type of move last used by",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "the target will either be not very effective or have no effect",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "on the user.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5487,6 +5563,86 @@
         },
         {
           "Text": "used, then attacks on the following turn.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 168,
+      "LabelName": "WAZAINFO_SYN_295",
+      "LabelHash": 481886013,
+      "OriginalText": "Has a 50% chance of lowering the target’s Sp. Def stat by\n1 stage.",
+      "TextInfos": [
+        {
+          "Text": "Has a 50% chance of lowering the target’s Sp. Def stat by",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "1 stage.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 169,
+      "LabelName": "WAZAINFO_SYN_296",
+      "LabelHash": -1084197928,
+      "OriginalText": "Has a 50% chance of lowering the target’s Sp. Atk stat by\n1 stage.",
+      "TextInfos": [
+        {
+          "Text": "Has a 50% chance of lowering the target’s Sp. Atk stat by",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "1 stage.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -8767,6 +8923,68 @@
       "TextInfos": [
         {
           "Text": "The user attacks twice in a row.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 289,
+      "LabelName": "WAZAINFO_SYN_462",
+      "LabelHash": -801872925,
+      "OriginalText": "The more HP the target has left, the greater this move’s power\n(ranging between 1 and 120).",
+      "TextInfos": [
+        {
+          "Text": "The more HP the target has left, the greater this move’s power",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "(ranging between 1 and 120).",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 290,
+      "LabelName": "WAZAINFO_SYN_463",
+      "LabelHash": 1927010430,
+      "OriginalText": "Gives the target the Bound status.",
+      "TextInfos": [
+        {
+          "Text": "Gives the target the Bound status.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -14422,6 +14640,68 @@
       "StyleCode": 68
     },
     {
+      "Index": 579,
+      "LabelName": "WAZAINFO_SYN_819",
+      "LabelHash": 1039629479,
+      "OriginalText": "Gives the target the Bound status.",
+      "TextInfos": [
+        {
+          "Text": "Gives the target the Bound status.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 580,
+      "LabelName": "WAZAINFO_SYN_820",
+      "LabelHash": -1333023519,
+      "OriginalText": "The less HP the user has left, the lower this move’s power\n(ranging between 1 and 150).",
+      "TextInfos": [
+        {
+          "Text": "The less HP the user has left, the lower this move’s power",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "(ranging between 1 and 150).",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 586,
       "LabelName": "WAZAINFO_SYN_826",
       "LabelHash": -526454465,
@@ -14944,6 +15224,64 @@
       "StyleCode": 68
     },
     {
+      "Index": 617,
+      "LabelName": "WAZAINFO_SYN_856",
+      "LabelHash": -526454466,
+      "OriginalText": "Boosts the user’s Attack, Defense, or Speed stat by 1 stage.\nWhich stat is boosted depends on the form of the Tatsugiri\nin the user’s mouth.",
+      "TextInfos": [
+        {
+          "Text": "Boosts the user’s Attack, Defense, or Speed stat by 1 stage.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Which stat is boosted depends on the form of the Tatsugiri",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "in the user’s mouth.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 618,
       "LabelName": "WAZAINFO_SYN_858",
       "LabelHash": -1689253880,
@@ -15191,6 +15529,46 @@
         },
         {
           "Text": "Spikes statuses from the user’s side. Poisons targets.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 0,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 627,
+      "LabelName": "WAZAINFO_SYN_867",
+      "LabelHash": -2092538410,
+      "OriginalText": "The Abilities of the user and its ally become the same as\nthe target’s.",
+      "TextInfos": [
+        {
+          "Text": "The Abilities of the user and its ally become the same as",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "the target’s.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -16323,10 +16701,10 @@
       "Index": 673,
       "LabelName": "WAZAINFO_SYN_918",
       "LabelHash": -385291961,
-      "OriginalText": "Makes the target flinch. This move fails if the target isn’t about\nto use a priority attack.",
+      "OriginalText": "Makes the target flinch. This move fails unless the target has\nchosen a priority attack and has not yet attacked during the turn\nthis move is used.",
       "TextInfos": [
         {
-          "Text": "Makes the target flinch. This move fails if the target isn’t about",
+          "Text": "Makes the target flinch. This move fails unless the target has",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -16344,7 +16722,25 @@
           }
         },
         {
-          "Text": "to use a priority attack.",
+          "Text": "chosen a priority attack and has not yet attacked during the turn",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "this move is used.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
