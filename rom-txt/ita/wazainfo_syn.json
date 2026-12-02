@@ -2396,46 +2396,6 @@
       "StyleCode": 68
     },
     {
-      "Index": 65,
-      "LabelName": "WAZAINFO_SYN_147",
-      "LabelHash": -822075899,
-      "OriginalText": "Il Pokémon causa lo stato Sonno al bersaglio.\nNon ha effetto sui Pokémon di tipo Erba.",
-      "TextInfos": [
-        {
-          "Text": "Il Pokémon causa lo stato Sonno al bersaglio.",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        },
-        {
-          "Text": "{0}",
-          "Type": 4,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        },
-        {
-          "Text": "Non ha effetto sui Pokémon di tipo Erba.",
-          "Type": 3,
-          "TagInfo": {
-            "TagGroupId": -1,
-            "TagId": 0,
-            "Params": []
-          }
-        }
-      ],
-      "GenderCode": 1,
-      "CountabilityCode": 1,
-      "ArticleCode": 0,
-      "InitialSoundCode": 0,
-      "StyleCode": 68
-    },
-    {
       "Index": 66,
       "LabelName": "WAZAINFO_SYN_151",
       "LabelHash": -1628644952,
@@ -2563,10 +2523,10 @@
       "Index": 71,
       "LabelName": "WAZAINFO_SYN_157",
       "LabelHash": -822075898,
-      "OriginalText": "Il Pokémon ha il 30% di probabilità di far tentennare\nil bersaglio.",
+      "OriginalText": "Il Pokémon ha il 20% di probabilità di far tentennare\nil bersaglio.",
       "TextInfos": [
         {
-          "Text": "Il Pokémon ha il 30% di probabilità di far tentennare",
+          "Text": "Il Pokémon ha il 20% di probabilità di far tentennare",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2585,6 +2545,46 @@
         },
         {
           "Text": "il bersaglio.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 72,
+      "LabelName": "WAZAINFO_SYN_160",
+      "LabelHash": 1100238400,
+      "OriginalText": "Il Pokémon cambia il proprio tipo in quello della prima mossa\nche ha nella sua lista.",
+      "TextInfos": [
+        {
+          "Text": "Il Pokémon cambia il proprio tipo in quello della prima mossa",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "che ha nella sua lista.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -2999,6 +2999,46 @@
         },
         {
           "Text": "della mossa, da un minimo di 20 a un massimo di 200.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 82,
+      "LabelName": "WAZAINFO_SYN_176",
+      "LabelHash": 1906807455,
+      "OriginalText": "Il Pokémon cambia il proprio tipo in uno che lo rende\nresistente o immune all’ultima mossa usata dall’avversario.",
+      "TextInfos": [
+        {
+          "Text": "Il Pokémon cambia il proprio tipo in uno che lo rende",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "resistente o immune all’ultima mossa usata dall’avversario.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -6315,6 +6355,86 @@
         },
         {
           "Text": "la mossa e attacca in quello seguente.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 168,
+      "LabelName": "WAZAINFO_SYN_295",
+      "LabelHash": 481886013,
+      "OriginalText": "Il Pokémon ha il 50% di probabilità di ridurre di 1 grado\nla Difesa Speciale del bersaglio.",
+      "TextInfos": [
+        {
+          "Text": "Il Pokémon ha il 50% di probabilità di ridurre di 1 grado",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "la Difesa Speciale del bersaglio.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 169,
+      "LabelName": "WAZAINFO_SYN_296",
+      "LabelHash": -1084197928,
+      "OriginalText": "Il Pokémon ha il 50% di probabilità di ridurre di 1 grado\nl’Attacco Speciale del bersaglio.",
+      "TextInfos": [
+        {
+          "Text": "Il Pokémon ha il 50% di probabilità di ridurre di 1 grado",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "l’Attacco Speciale del bersaglio.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -10207,6 +10327,68 @@
       "TextInfos": [
         {
           "Text": "Il Pokémon colpisce 2 volte di fila.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 289,
+      "LabelName": "WAZAINFO_SYN_462",
+      "LabelHash": -801872925,
+      "OriginalText": "Più alti sono i PS residui del bersaglio, maggiore è la potenza\ndella mossa, da un minimo di 1 a un massimo di 120.",
+      "TextInfos": [
+        {
+          "Text": "Più alti sono i PS residui del bersaglio, maggiore è la potenza",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "della mossa, da un minimo di 1 a un massimo di 120.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 290,
+      "LabelName": "WAZAINFO_SYN_463",
+      "LabelHash": 1927010430,
+      "OriginalText": "Il Pokémon causa lo stato Imprigionamento al bersaglio.",
+      "TextInfos": [
+        {
+          "Text": "Il Pokémon causa lo stato Imprigionamento al bersaglio.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -16609,6 +16791,68 @@
       "StyleCode": 68
     },
     {
+      "Index": 579,
+      "LabelName": "WAZAINFO_SYN_819",
+      "LabelHash": 1039629479,
+      "OriginalText": "Il Pokémon causa lo stato Imprigionamento al bersaglio.",
+      "TextInfos": [
+        {
+          "Text": "Il Pokémon causa lo stato Imprigionamento al bersaglio.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 580,
+      "LabelName": "WAZAINFO_SYN_820",
+      "LabelHash": -1333023519,
+      "OriginalText": "Più bassi sono i PS residui del Pokémon, minore è la potenza\ndella mossa, da un minimo di 1 a un massimo di 150.",
+      "TextInfos": [
+        {
+          "Text": "Più bassi sono i PS residui del Pokémon, minore è la potenza",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "della mossa, da un minimo di 1 a un massimo di 150.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 586,
       "LabelName": "WAZAINFO_SYN_826",
       "LabelHash": -526454465,
@@ -17311,6 +17555,46 @@
       "StyleCode": 68
     },
     {
+      "Index": 617,
+      "LabelName": "WAZAINFO_SYN_856",
+      "LabelHash": -526454466,
+      "OriginalText": "Il Pokémon aumenta di 1 grado l’Attacco, la Difesa o la Velocità\na seconda della forma del Tatsugiri che ha in bocca.",
+      "TextInfos": [
+        {
+          "Text": "Il Pokémon aumenta di 1 grado l’Attacco, la Difesa o la Velocità",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "a seconda della forma del Tatsugiri che ha in bocca.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
       "Index": 618,
       "LabelName": "WAZAINFO_SYN_858",
       "LabelHash": -1689253880,
@@ -17576,6 +17860,46 @@
         },
         {
           "Text": "Causa inoltre lo stato Avvelenamento al bersaglio.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 68
+    },
+    {
+      "Index": 627,
+      "LabelName": "WAZAINFO_SYN_867",
+      "LabelHash": -2092538410,
+      "OriginalText": "Il Pokémon cambia la propria abilità e quella dell’alleato\nin quella del bersaglio.",
+      "TextInfos": [
+        {
+          "Text": "Il Pokémon cambia la propria abilità e quella dell’alleato",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "in quella del bersaglio.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -18870,10 +19194,10 @@
       "Index": 673,
       "LabelName": "WAZAINFO_SYN_918",
       "LabelHash": -385291961,
-      "OriginalText": "Il Pokémon fa tentennare il bersaglio. Questa mossa fallisce\nse il bersaglio non ha scelto di usare un attacco ad alta priorità.",
+      "OriginalText": "Il Pokémon fa tentennare il bersaglio. Questa mossa va a segno\nsolo se nel turno in corso il bersaglio ha scelto di usare\nun attacco con priorità alta e non l’ha ancora sferrato.",
       "TextInfos": [
         {
-          "Text": "Il Pokémon fa tentennare il bersaglio. Questa mossa fallisce",
+          "Text": "Il Pokémon fa tentennare il bersaglio. Questa mossa va a segno",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -18891,7 +19215,25 @@
           }
         },
         {
-          "Text": "se il bersaglio non ha scelto di usare un attacco ad alta priorità.",
+          "Text": "solo se nel turno in corso il bersaglio ha scelto di usare",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "un attacco con priorità alta e non l’ha ancora sferrato.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

@@ -1284,10 +1284,10 @@
       "Index": 33,
       "LabelName": "BTR_STATE_SYN_18_02",
       "LabelHash": -1529654722,
-      "OriginalText": "Fa sì che il Pokémon non possa usare la stessa\nmossa più volte di seguito.",
+      "OriginalText": "Impedisce al Pokémon di usare la stessa mossa\npiù volte di seguito.",
       "TextInfos": [
         {
-          "Text": "Fa sì che il Pokémon non possa usare la stessa",
+          "Text": "Impedisce al Pokémon di usare la stessa mossa",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -1305,7 +1305,7 @@
           }
         },
         {
-          "Text": "mossa più volte di seguito.",
+          "Text": "più volte di seguito.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -3410,7 +3410,7 @@
       "Index": 86,
       "LabelName": "BTR_STATE_SYN_54_02",
       "LabelHash": 1071358470,
-      "OriginalText": "Alla fine di ogni turno per 4 o 5 turni, infligge\ndanni al Pokémon pari a 1/8 dei suoi PS massimi\ne impedisce inoltre la sostituzione.",
+      "OriginalText": "Alla fine di ogni turno per 4 o 5 turni, infligge\ndanni al Pokémon pari a 1/8 dei suoi PS massimi\ne impedisce inoltre la sostituzione.\nNon ha effetto sui Pokémon di tipo Spettro.",
       "TextInfos": [
         {
           "Text": "Alla fine di ogni turno per 4 o 5 turni, infligge",
@@ -3450,6 +3450,24 @@
         },
         {
           "Text": "e impedisce inoltre la sostituzione.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "Non ha effetto sui Pokémon di tipo Spettro.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
@@ -5388,10 +5406,152 @@
       "Index": 153,
       "LabelName": "BTR_STATE_SYN_121_03",
       "LabelHash": 378218492,
-      "OriginalText": "Fuocardore",
+      "OriginalText": "Carica infuocata",
       "TextInfos": [
         {
-          "Text": "Fuocardore",
+          "Text": "Carica infuocata",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 154,
+      "LabelName": "BTR_STATE_SYN_122_02",
+      "LabelHash": -1187865484,
+      "OriginalText": "Fa sì che il Pokémon entri nella bocca\ndi Dondozo e non venga colpito dalle\nmosse, ma non possa nemmeno agire.",
+      "TextInfos": [
+        {
+          "Text": "Fa sì che il Pokémon entri nella bocca",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "di Dondozo e non venga colpito dalle",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "mosse, ma non possa nemmeno agire.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 155,
+      "LabelName": "BTR_STATE_SYN_122_03",
+      "LabelHash": 378218457,
+      "OriginalText": "Torre di comando",
+      "TextInfos": [
+        {
+          "Text": "Torre di comando",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 14
+    },
+    {
+      "Index": 156,
+      "LabelName": "BTR_STATE_SYN_123_02",
+      "LabelHash": -1187865515,
+      "OriginalText": "Fa sì che il Pokémon accolga un Tatsugiri\ndentro la sua bocca. Impedisce la sostituzione.",
+      "TextInfos": [
+        {
+          "Text": "Fa sì che il Pokémon accolga un Tatsugiri",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "dentro la sua bocca. Impedisce la sostituzione.",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        }
+      ],
+      "GenderCode": 1,
+      "CountabilityCode": 1,
+      "ArticleCode": 0,
+      "InitialSoundCode": 0,
+      "StyleCode": 47
+    },
+    {
+      "Index": 157,
+      "LabelName": "BTR_STATE_SYN_123_03",
+      "LabelHash": 378218426,
+      "OriginalText": "Torre di comando",
+      "TextInfos": [
+        {
+          "Text": "Torre di comando",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,

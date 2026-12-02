@@ -225,10 +225,28 @@
       "Index": 9,
       "LabelName": "btl_team_ui_syn_error_10",
       "LabelHash": 2116515705,
-      "OriginalText": "Hai incluso troppi Pokémon con restrizioni.",
+      "OriginalText": "La squadra include un numero di Pokémon con restrizioni\nsuperiore a quello consentito.",
       "TextInfos": [
         {
-          "Text": "Hai incluso troppi Pokémon con restrizioni.",
+          "Text": "La squadra include un numero di Pokémon con restrizioni",
+          "Type": 3,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "{0}",
+          "Type": 4,
+          "TagInfo": {
+            "TagGroupId": -1,
+            "TagId": 0,
+            "Params": []
+          }
+        },
+        {
+          "Text": "superiore a quello consentito.",
           "Type": 3,
           "TagInfo": {
             "TagGroupId": -1,
